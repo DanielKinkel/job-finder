@@ -1,0 +1,173 @@
+{
+ "key": "gesundheitskoordination|kreisausschuss des rheingau taunus kreis",
+ "title": "Gesundheitskoordination (m/w/d)",
+ "employer": "Kreisausschuss des Rheingau-Taunus-Kreises",
+ "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19994-bi3pjw2x0r-S",
+ "score": 75,
+ "generated": "2026-12-06",
+ "language": "de",
+ "model": "claude-opus-5-5",
+ "files": [
+  "Hamilton_Anschreiben_Kreisausschuss_des_Rheingau_Taunus_Kreis.docx",
+  "Hamilton_Anschreiben_Kreisausschuss_des_Rheingau_Taunus_Kreis.pdf",
+  "Hamilton_Lebenslauf_Kreisausschuss_des_Rheingau_Taunus_Kreis.docx",
+  "Hamilton_Lebenslauf_Kreisausschuss_des_Rheingau_Taunus_Kreis.pdf"
+ ],
+ "review": {
+  "fit_summary": "Your county-level CHA/CHIP leadership, working-group facilitation with elected officials and partners, and grant-compliant programme work map well onto the networking, strategy and project-coordination core of this role. The main risks are the explicit requirement for German suitable for complex negotiations and legally sound documents, and the expected knowledge of German health-system structures, contract law and Hessian/federal funding programmes.",
+  "keywords_mirrored": [
+   "Gesundheitskoordination",
+   "Public Health",
+   "gesundheitliche Versorgung",
+   "Strategien",
+   "Vernetzung",
+   "Expertengruppen",
+   "Politik, Verwaltung und Leistungserbringer",
+   "kommunale Gremien",
+   "sektorenübergreifend",
+   "Prävention",
+   "Gesundheitsförderung",
+   "kommunale Gesundheitsprojekte",
+   "Gesundheitsberichterstattung",
+   "Förderrichtlinien",
+   "Moderation",
+   "wohnortnah",
+   "zukunftsfähig",
+   "Entscheidungsträger"
+  ],
+  "requirements_not_met": [
+   "German suitable for complex negotiations and drafting legally sound documents (you have B2)",
+   "Good knowledge of German health-system structures and contractual foundations of health care (e.g. KV/ambulatory care contracting) – not evidenced in MASTER",
+   "Comprehensive knowledge of health funding programmes in Hesse and at federal level – not evidenced in MASTER",
+   "Driving licence class B and own car – not stated in MASTER",
+   "Experience with KVH, Regionale Gesundheitskonferenz or physician/nursing shortage concepts in Germany – not evidenced"
+  ],
+  "please_check": [
+   "Obtain/attach the ZAB credential evaluation (Zeugnisbewertung) for your US degrees – it is required",
+   "Confirm you hold a class B licence valid in Germany and have your own car; add to CV if true",
+   "Application must be submitted via the online form, not by post or e-mail; deadline 13.12.2026",
+   "Several contacts are named (Frau Schmidt, Frau Ehrenhart-Rosenberger, Frau de Vries); the letter addresses the Fachdienstleitung – adjust if you prefer HR (Frau de Vries)",
+   "Confirm you are available from 01.04.2027 and for interviews on 14.01.2027; state Vollzeit or Teilzeit preference if relevant",
+   "If you have taken any course on the German health system or funding programmes, add it, as this is an explicit requirement",
+   "Check the volunteer start date (06/2026) is correct"
+  ]
+ },
+ "tailored": {
+  "language": "de",
+  "employer_name": "Kreisausschuss des Rheingau-Taunus-Kreises",
+  "employer_address_lines": [
+   "Kreisausschuss des Rheingau-Taunus-Kreises",
+   "Fachdienst II.2 Gesundheitsförderung, Familie und Gleichstellung",
+   "Heimbacher Straße 7",
+   "65307 Bad Schwalbach"
+  ],
+  "contact_person": "Frau Ehrenhart-Rosenberger",
+  "job_reference": "",
+  "cv": {
+   "headline": "Public Health (MPH) | Gesundheitskoordination und kommunale Gesundheitsplanung",
+   "summary": "Als Master of Public Health (MPH) habe ich auf Kreisebene den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) eines US-Gesundheitsamts geleitet und dabei Politik, Verwaltung und Partnerorganisationen in einer 20-köpfigen Arbeitsgruppe vernetzt. Meine Stärken liegen in der datenbasierten Strategieentwicklung zur gesundheitlichen Versorgung, der Moderation sektorenübergreifender Gremien und der verständlichen Aufbereitung von Ergebnissen für Entscheidungsträger. Zudem bringe ich Erfahrung in der Koordination von Projekten der Gesundheitsförderung und Prävention, im Budgetmanagement und in der Einhaltung von Förderauflagen mit. Nach meinem Umzug aus den USA nach Deutschland 2025 arbeite ich mit Englisch als Muttersprache und Deutsch auf Niveau B2 (laufende Weiterbildung) bereits ehrenamtlich als Gesundheitslotsin in Offenbach.",
+   "competencies": [
+    "Kommunale Gesundheitsplanung und Gesundheitskoordination",
+    "Strategieentwicklung zur gesundheitlichen Versorgung",
+    "Analyse von Gesundheitsindikatoren und Versorgungslücken",
+    "Vernetzung von Gremien, Politik, Verwaltung und Partnern",
+    "Moderation von Arbeitsgruppen und Netzwerken",
+    "Sektorenübergreifende Zusammenarbeit",
+    "Prävention und Gesundheitsförderung",
+    "Koordination kommunaler Gesundheitsprojekte",
+    "Budgetmanagement und Berichtswesen nach Förderauflagen",
+    "Verständliche Kommunikation von Daten für Entscheidungsträger"
+   ],
+   "experience": [
+    {
+     "id": "kane",
+     "bullets": [
+      "Leitete den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) des Kreisgesundheitsamts als Grundlage der kommunalen Gesundheitsstrategie.",
+      "Moderierte monatlich eine 20-köpfige Arbeitsgruppe aus Führungskräften, gewählten Mandatsträgerinnen und Mandatsträgern sowie Partnerorganisationen zu vier Handlungsfeldern, u. a. Zugang zur Gesundheitsversorgung und psychische Gesundheit.",
+      "Analysierte Gesundheitsindikatoren, Bevölkerungstrends und gesundheitliche Ungleichheiten aus 7+ quantitativen und 4 Primärdatenquellen; deckte Versorgungslücken auf und leitete strategische Prioritäten und Maßnahmen ab.",
+      "Führte 30+ Schulungen für Fachbereiche und Partnerorganisationen durch; präsentierte Ergebnisse, Implikationen und Grenzen der Daten verständlich für Leitung und Partner.",
+      "Organisierte im Mitarbeitendenausschuss jährlich 8+ Veranstaltungen zu Engagement und Wohlbefinden für 70+ Beschäftigte."
+     ]
+    },
+    {
+     "id": "protocall",
+     "bullets": [
+      "Begleitete Menschen unterschiedlicher Herkunft, darunter mehrsprachige und neurodivergente Anrufende, in akuten Krisen; schätzte Risiken ein und intervenierte bei Bedarf in Notfällen.",
+      "Vermittelte bedarfsgerechte weiterführende Angebote, u. a. Rechtsberatung, Finanzberatung und langfristige kostengünstige Beratungsprogramme.",
+      "Passte die Kommunikation (einfache Sprache, Dolmetschende) an belastende Situationen an und dokumentierte alle Kontakte vollständig und präzise."
+     ]
+    },
+    {
+     "id": "mpca",
+     "bullets": [
+      "Setzte mehrere Programme der Gesundheitsförderung und Prävention in der Primärversorgung um, verwaltete Budgets, erstellte monatliche Berichte und sicherte die Einhaltung von Förderauflagen.",
+      "Plante eine zweitägige Veranstaltung zur psychischen Gesundheit mit 200+ Teilnehmenden, 6 Fachvorträgen und Infoständen von 17 sektorenübergreifenden Organisationen mit.",
+      "Begleitete wöchentlich 40+ Patientinnen und Patienten im Gesundheitscoaching mit individuellen Plänen zu Rauchentwöhnung, Prävention chronischer Erkrankungen und Lebensstiländerung."
+     ]
+    }
+   ],
+   "volunteer": [
+    {
+     "id": "lotsin",
+     "bullets": [
+      "Unterstütze die Planung und Budgetierung eines öffentlichen Gesundheitstags in Offenbach.",
+      "Gestalte monatlich ein Gesundheitscafé zu Ernährung, Bewegung, Stressbewältigung und Wohlbefinden mit.",
+      "Vertrat das Freiwilligenzentrum Offenbach und die Caritas beim Selbsthilfegruppentag in Offenbach."
+     ]
+    }
+   ],
+   "volunteer_first": false
+  },
+  "letter": {
+   "subject": "Bewerbung als Mitarbeiterin für die Gesundheitskoordination (m/w/d)",
+   "salutation": "Sehr geehrte Frau Ehrenhart-Rosenberger,",
+   "paragraphs": [
+    "die Ausschreibung des Fachdienstes II.2 für die Gesundheitskoordination (m/w/d) beschreibt genau die Schnittstelle, an der ich zuletzt im Kane County Health Department (Illinois, USA) gearbeitet habe: Daten, Gremien und Partner so zusammenzubringen, dass daraus eine tragfähige Strategie für die gesundheitliche Versorgung eines Landkreises entsteht. Als Master of Public Health (MPH) möchte ich diese Erfahrung ab dem 01.04.2027 im Rheingau-Taunus-Kreis einbringen.",
+    "Sie suchen eine Person, die Expertengruppen vernetzt und den engen Austausch mit Politik, Verwaltung und Leistungserbringern pflegt. Als Community Health Planner III habe ich den dreijährigen Zyklus aus Community Health Assessment und Community Health Improvement Plan geleitet und monatlich eine 20-köpfige Arbeitsgruppe aus Führungskräften, gewählten Mandatsträgerinnen und Mandatsträgern sowie Partnerorganisationen moderiert. Gemeinsam haben wir Ziele in vier Handlungsfeldern, darunter der Zugang zur Gesundheitsversorgung, definiert und ihre Umsetzung verfolgt. In über 30 Schulungen habe ich die Ergebnisse für Fachbereiche und Partner verständlich aufbereitet.",
+    "Für die Entwicklung langfristiger Versorgungsstrategien bringe ich fundierte Analysekompetenz mit: Ich habe Gesundheitsindikatoren, Bevölkerungstrends und gesundheitliche Ungleichheiten aus mehr als sieben quantitativen und vier Primärdatenquellen zusammengeführt, Versorgungslücken sichtbar gemacht und daraus Prioritäten für Maßnahmen abgeleitet. Bei der Michigan Primary Care Association habe ich zudem Programme der Gesundheitsförderung umgesetzt, Budgets verwaltet und die Einhaltung von Förderauflagen gesichert. Diese Erfahrung kommt mir bei der Koordination kommunaler Gesundheitsprojekte und der Zusammenarbeit mit der Gesundheitsberichterstattung zugute.",
+    "Mir ist bewusst, dass die Stelle Deutschkenntnisse für komplexe Verhandlungen voraussetzt. Seit meinem Umzug 2025 habe ich Deutsch bis Niveau B2 gelernt, bilde mich kontinuierlich weiter und arbeite als ehrenamtliche Gesundheitslotsin in Offenbach bereits regelmäßig auf Deutsch, etwa bei der Planung eines Gesundheitstags. Als englische Muttersprachlerin kann ich außerdem internationale Ansätze der kommunalen Gesundheitsplanung und englischsprachige Fachliteratur unmittelbar einbringen.",
+    "Gern erläutere ich Ihnen in einem Vorstellungsgespräch, wie ich diese Erfahrung für eine zukunftsfähige, wohnortnahe Versorgung im Rheingau-Taunus-Kreis einsetzen kann."
+   ],
+   "closing": "Mit freundlichen Grüßen"
+  },
+  "review": {
+   "fit_summary": "Your county-level CHA/CHIP leadership, working-group facilitation with elected officials and partners, and grant-compliant programme work map well onto the networking, strategy and project-coordination core of this role. The main risks are the explicit requirement for German suitable for complex negotiations and legally sound documents, and the expected knowledge of German health-system structures, contract law and Hessian/federal funding programmes.",
+   "keywords_mirrored": [
+    "Gesundheitskoordination",
+    "Public Health",
+    "gesundheitliche Versorgung",
+    "Strategien",
+    "Vernetzung",
+    "Expertengruppen",
+    "Politik, Verwaltung und Leistungserbringer",
+    "kommunale Gremien",
+    "sektorenübergreifend",
+    "Prävention",
+    "Gesundheitsförderung",
+    "kommunale Gesundheitsprojekte",
+    "Gesundheitsberichterstattung",
+    "Förderrichtlinien",
+    "Moderation",
+    "wohnortnah",
+    "zukunftsfähig",
+    "Entscheidungsträger"
+   ],
+   "requirements_not_met": [
+    "German suitable for complex negotiations and drafting legally sound documents (you have B2)",
+    "Good knowledge of German health-system structures and contractual foundations of health care (e.g. KV/ambulatory care contracting) – not evidenced in MASTER",
+    "Comprehensive knowledge of health funding programmes in Hesse and at federal level – not evidenced in MASTER",
+    "Driving licence class B and own car – not stated in MASTER",
+    "Experience with KVH, Regionale Gesundheitskonferenz or physician/nursing shortage concepts in Germany – not evidenced"
+   ],
+   "please_check": [
+    "Obtain/attach the ZAB credential evaluation (Zeugnisbewertung) for your US degrees – it is required",
+    "Confirm you hold a class B licence valid in Germany and have your own car; add to CV if true",
+    "Application must be submitted via the online form, not by post or e-mail; deadline 13.12.2026",
+    "Several contacts are named (Frau Schmidt, Frau Ehrenhart-Rosenberger, Frau de Vries); the letter addresses the Fachdienstleitung – adjust if you prefer HR (Frau de Vries)",
+    "Confirm you are available from 01.04.2027 and for interviews on 14.01.2027; state Vollzeit or Teilzeit preference if relevant",
+    "If you have taken any course on the German health system or funding programmes, add it, as this is an explicit requirement",
+    "Check the volunteer start date (06/2026) is correct"
+   ]
+  }
+ }
+}
