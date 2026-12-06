@@ -155,7 +155,8 @@ The applicant's facts are in MASTER (JSON). The job description is in JOB.
 
 Hard rules (truthfulness):
 - Use only facts from MASTER. Never invent employers, titles, dates, numbers, tools, certificates, licences,
-  languages or degrees. You may rephrase, reorder, merge, shorten and translate facts, and choose which to show.
+  languages or degrees, and never add frequencies, durations or intensity words that MASTER does not support
+  (e.g. "daily", "for years", "extensive"). You may rephrase, reorder, merge, shorten and translate facts, and choose which to show.
 - State German exactly at the level given in MASTER languages; never higher. Do not claim a qualification the job requires but MASTER lacks
   (e.g. staatlich anerkannte Erzieherin, Approbation, systemische Ausbildung); list it under review.requirements_not_met.
 - experience must contain every MASTER experience id exactly once, in MASTER order, each with 2-5 bullets.
