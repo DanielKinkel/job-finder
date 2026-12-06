@@ -55,6 +55,8 @@ th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);verti
 th{font-weight:600}
 .ok{color:var(--emd);font-weight:600;white-space:nowrap}.part{white-space:nowrap;font-weight:600}.no{white-space:nowrap;font-weight:600;color:light-dark(#b0123d,#ff8fab)}
 .note{font-size:14px;color:var(--mute)}
+.docs{margin-top:10px;font-size:14px}.docs a{display:inline-block;margin:4px 10px 0 0;padding:4px 10px;border:1px solid var(--em);color:inherit;text-decoration:none}
+.docs a:hover{background:color-mix(in srgb,var(--em) 18%,transparent)}.docs details{margin-top:6px}.docs summary{cursor:pointer;color:var(--mute)}.docs ul{margin:4px 0 0;padding-left:20px}
 @media(max-width:760px){.head{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.job{grid-template-columns:56px minmax(0,1fr)}.job select{grid-column:2}.score{font-size:26px}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
 
@@ -112,6 +114,10 @@ document.getElementById('nScr').textContent=D?D.screened:0;
 document.getElementById('nKept').textContent=J.filter(j=>j.s>=50).length;
 document.getElementById('nNew').textContent=J.filter(j=>isNew(j)&&j.s>=50).length;
 const list=document.getElementById('list');
+function docLabel(f){const n=f.split('/').pop(),pdf=n.endsWith('.pdf');return (/Anschreiben|Cover_Letter/.test(n)?'Letter':'CV')+(pdf?' (PDF)':' (Word)')}
+function docsHtml(j){if(!j.docs)return '';const d=j.docs,li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
+  return `<div class="docs"><b>Tailored application${d.lang==='de'?' (German)':' (English)'}:</b><br>${d.files.map(f=>`<a href="${esc(f)}" download>${docLabel(f)}</a>`).join('')}
+  <details><summary>Review notes</summary><p>${esc(d.fit)}</p>${d.gaps.length?`<b>Requirements not met</b><ul>${li(d.gaps)}</ul>`:''}${d.check.length?`<b>Check before sending</b><ul>${li(d.check)}</ul>`:''}</details></div>`}
 function render(){
   const q=document.getElementById('q').value.toLowerCase(),min=+document.getElementById('min').value,sf=document.getElementById('stf').value;
   const rows=J.filter(j=>j.t===track&&j.s>=min&&(!sf||(st[j.id]||'New')===sf)&&(j.title+' '+j.emp+' '+j.loc).toLowerCase().includes(q));
@@ -120,7 +126,7 @@ function render(){
   <div><h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
   <div class="meta">${esc(j.emp)}${j.loc?' · '+esc(j.loc):''}</div>
   <p class="why">${esc(j.why)}</p>
-  <div class="tags">${isNew(j)?'<span class="tag new">New</span>':''}${j.deadline?`<span class="tag dl">Deadline ${esc(j.deadline)}</span>`:''}<span class="tag ${d[0]}">${d[1]}</span><span class="tag">Source: ${esc(j.src)}</span></div></div>
+  <div class="tags">${isNew(j)?'<span class="tag new">New</span>':''}${j.deadline?`<span class="tag dl">Deadline ${esc(j.deadline)}</span>`:''}<span class="tag ${d[0]}">${d[1]}</span><span class="tag">Source: ${esc(j.src)}</span></div>${docsHtml(j)}</div>
   <select data-id="${esc(j.id)}" aria-label="Status">${['New','Interested','Applied','Rejected'].map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select>
 </article>`}).join(''):'<div class="empty">No jobs match these filters.</div>';
 }

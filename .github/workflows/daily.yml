@@ -40,11 +40,23 @@ jobs:
           MIN_SCORE: ${{ vars.MIN_SCORE || '70' }}
         run: python -m jobfinder.main
 
+      - name: Tailor CV and cover letter for strong matches
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MIN_SCORE: ${{ vars.MIN_SCORE || '70' }}
+          PUBLISH_DOCS: ${{ vars.PUBLISH_DOCS }}
+        run: |
+          if [ "$(python -m jobfinder.apply --pending)" != "0" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libreoffice-writer fonts-liberation >/dev/null
+            python -m jobfinder.apply
+          fi
+          python -m jobfinder.render
+
       - name: Save state
         run: |
           git config user.name "job-finder bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/
+          git add data/ applications/
           git diff --cached --quiet || git commit -m "Daily run $(date -u +%F)"
           git push
 

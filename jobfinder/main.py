@@ -91,8 +91,13 @@ def run():
             merged[k] = {**j, "key": k, "locations": [j["location"]] if j.get("location") else [], "sources": [j["source"]]}
 
     to_score = []
+    by_url = {r.get("url"): kk for kk, r in state.items() if r.get("url")}
     for k, j in merged.items():
         old = state.get(k)
+        if old is None and j["url"] in by_url and by_url[j["url"]] != k:
+            # Same posting under a new key (e.g. employer name now known): keep its history, re-score it.
+            prev = state.pop(by_url[j["url"]])
+            old = {kk: v for kk, v in prev.items() if kk in ("first_seen", "status_hint")}
         rec = old or {"first_seen": now, "status_hint": "new"}
         rec.update({
             "title": j["title"], "employer": j["employer"], "url": j["url"],

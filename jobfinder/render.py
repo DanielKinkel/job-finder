@@ -1,6 +1,8 @@
 """Writes the dashboard: template/dashboard.html with the data embedded as JSON."""
 import datetime as dt
 import json
+import os
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -15,6 +17,28 @@ NOT_AUTOMATED = [
 ]
 
 
+APPS = ROOT / "applications"
+
+
+def _docs(key, out_path):
+    """Copy a job's tailored files into the site and return their links (only when PUBLISH_DOCS=true)."""
+    if os.environ.get("PUBLISH_DOCS", "").lower() != "true":
+        return None
+    import hashlib
+    folder = APPS / hashlib.sha1(key.encode()).hexdigest()[:10]
+    meta_path = folder / "meta.json"
+    if not meta_path.exists():
+        return None
+    meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    dest = out_path.parent / "apps" / folder.name
+    dest.mkdir(parents=True, exist_ok=True)
+    for name in meta["files"]:
+        shutil.copy2(folder / name, dest / name)
+    rv = meta.get("review", {})
+    return {"files": [f"apps/{folder.name}/{n}" for n in meta["files"]], "lang": meta.get("language", ""),
+            "fit": rv.get("fit_summary", ""), "gaps": rv.get("requirements_not_met", []), "check": rv.get("please_check", [])}
+
+
 def render(state, sources_log, out_path):
     rows = []
     for k, r in state.items():
@@ -24,7 +48,7 @@ def render(state, sources_log, out_path):
             "id": k, "title": r["title"], "emp": r["employer"], "loc": r.get("location", ""),
             "url": r["url"], "src": ", ".join(r.get("sources", [])), "s": r["score"], "t": r.get("track", "ph"),
             "de": r.get("german", "mittel"), "why": r.get("reason", ""), "first": r.get("first_seen", ""),
-            "deadline": r.get("deadline", ""),
+            "deadline": r.get("deadline", ""), "docs": _docs(k, out_path),
         })
     rows.sort(key=lambda x: -x["s"])
     payload = {
@@ -40,3 +64,8 @@ def render(state, sources_log, out_path):
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(html.replace("/*__DATA__*/null", data), encoding="utf-8")
     print(f"Dashboard written: {len(rows)} jobs")
+
+
+if __name__ == "__main__":
+    render(json.loads((ROOT / "data" / "jobs.json").read_text(encoding="utf-8")),
+           json.loads((ROOT / "data" / "sources.json").read_text(encoding="utf-8")), ROOT / "site" / "index.html")

@@ -74,20 +74,18 @@ def arbeitsagentur():
         if not items and data and not out:
             print("BA: unexpected response keys", list(data)[:10])
         for j in items:
-            ort = j.get("arbeitsort") or (j.get("arbeitsorte") or [{}])[0] or {}
-            ref = j.get("refnr") or j.get("referenznummer") or j.get("id")
+            locs = j.get("stellenlokationen") or []
+            ort = (locs[0].get("adresse") if locs else None) or j.get("arbeitsort") or {}
+            ref = j.get("referenznummer") or j.get("refnr")
             if not ref:
                 continue
-            emp = j.get("arbeitgeber")
-            if isinstance(emp, dict):
-                emp = emp.get("name") or ""
             out.append({
-                "title": _clean(j.get("titel") or j.get("stellenangebotsTitel") or j.get("beruf")),
-                "employer": _clean(emp),
+                "title": _clean(j.get("stellenangebotsTitel") or j.get("titel") or j.get("hauptberuf")),
+                "employer": _clean(j.get("firma") or j.get("arbeitgeber") or ""),
                 "location": _clean(ort.get("ort") or ""),
                 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/" + ref,
                 "source": "Arbeitsagentur",
-                "posted": j.get("aktuelleVeroeffentlichungsdatum", ""),
+                "posted": j.get("datumErsteVeroeffentlichung") or j.get("aktuelleVeroeffentlichungsdatum", ""),
                 "hint": track,
             })
         time.sleep(1)
