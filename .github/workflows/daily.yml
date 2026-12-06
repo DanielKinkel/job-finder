@@ -1,0 +1,64 @@
+name: Daily job finder
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # 06:00 Berlin (winter), 07:00 (summer)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-job-finder
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      HAS_CF: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Collect, score, render, email
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+          MIN_SCORE: ${{ vars.MIN_SCORE || '70' }}
+        run: python -m jobfinder.main
+
+      - name: Save state
+        run: |
+          git config user.name "job-finder bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Daily run $(date -u +%F)"
+          git push
+
+      - name: Publish dashboard to Cloudflare Pages
+        if: env.HAS_CF == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@3 pages project create job-finder --production-branch main || true
+          npx --yes wrangler@3 pages deploy site --project-name job-finder --branch main
+
+      - name: Keep dashboard as a download (when Cloudflare is not set up yet)
+        uses: actions/upload-artifact@v4
+        with:
+          name: dashboard
+          path: site/index.html

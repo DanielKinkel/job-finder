@@ -1,0 +1,41 @@
+"""Writes the dashboard: template/dashboard.html with the data embedded as JSON."""
+import datetime as dt
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+# Sources the daily run cannot read (JavaScript-only or login), shown so nobody assumes they are covered.
+NOT_AUTOMATED = [
+    ["IQVIA", "Not automated: the site loads jobs only through JavaScript. Check jobs.iqvia.com now and then."],
+    ["WHO", "Not automated: the WHO careers site needs a browser. Check careers.who.int (Bonn) now and then."],
+    ["GIZ", "Not automated: the portal needs a browser. GIZ currently posts almost only internships; a free 'Job Abo' on jobs.giz.de sends alerts."],
+    ["Global Health Hub", "Not automated: needs a login."],
+]
+
+
+def render(state, sources_log, out_path):
+    rows = []
+    for k, r in state.items():
+        if not r.get("active") or r.get("excluded") or "score" not in r or r.get("track") == "none":
+            continue
+        rows.append({
+            "id": k, "title": r["title"], "emp": r["employer"], "loc": r.get("location", ""),
+            "url": r["url"], "src": ", ".join(r.get("sources", [])), "s": r["score"], "t": r.get("track", "ph"),
+            "de": r.get("german", "mittel"), "why": r.get("reason", ""), "first": r.get("first_seen", ""),
+            "deadline": r.get("deadline", ""),
+        })
+    rows.sort(key=lambda x: -x["s"])
+    payload = {
+        "jobs": rows,
+        "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
+        "screened": sum(1 for r in state.values() if r.get("active")),
+        "waiting": sources_log.get("waiting_for_score", 0),
+        "sources": [[name, v["ok"], v["count"], v["error"]] for name, v in sources_log.get("sources", {}).items()],
+        "manual": NOT_AUTOMATED,
+    }
+    html = (ROOT / "template" / "dashboard.html").read_text(encoding="utf-8")
+    data = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(html.replace("/*__DATA__*/null", data), encoding="utf-8")
+    print(f"Dashboard written: {len(rows)} jobs")

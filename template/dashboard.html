@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Job Finder Ranking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm and factual, like a well-kept application tracker
+   IDEA: medicine box label: each job a leaflet with a dose (score)
+   PICTURE: the ranking itself, score as a big bar per card
+   COLOUR and TYPE: white, emerald #00a86b, pink #ffd6e0, black; Schibsted Grotesk
+   LAYOUT: header in two blocks, tabs and card list below, sources at the end */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#e9f5ef);--mute:light-dark(#555,#9fb8ab);--em:#00a86b;--emd:light-dark(#00804f,#3fd49a);--pink:light-dark(#ffd6e0,#3a1d26);--line:light-dark(#e3e3e3,#1d3a2c);--card:light-dark(#fff,#071f15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.head{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0;border:2px solid var(--ink)}
+.head>div{padding:clamp(18px,3vw,32px)}
+.h1{font-size:clamp(28px,4.2vw,46px);line-height:1.05;font-weight:800;margin:0 0 12px;text-wrap:balance}
+.lede{margin:0;max-width:62ch;color:var(--mute)}
+.stats{background:var(--em);color:#04140d;display:grid;gap:14px;align-content:center}
+.stat b{display:block;font-size:clamp(28px,4vw,40px);line-height:1;font-weight:800}
+.stat span{font-size:14px}
+.urgent{background:var(--pink);border:2px solid var(--ink);border-top:0;padding:14px clamp(18px,3vw,32px);font-weight:600}
+.urgent a{color:inherit}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:28px 0 16px}
+.tab{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:0}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.bar input,.bar select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.bar input{flex:1 1 200px}
+:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.list{display:grid;gap:12px}
+.job{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:16px;align-items:start;border:1px solid var(--line);background:var(--card);padding:16px}
+.score{font-size:32px;font-weight:800;line-height:1;text-align:right}
+.meter{height:6px;background:var(--line);margin-top:8px}.meter i{display:block;height:100%;background:var(--em)}
+.job h3{margin:0;font-size:18px;line-height:1.3}
+.job h3 a{color:inherit;text-decoration-color:var(--em);text-underline-offset:3px}
+.meta{font-size:14px;color:var(--mute);margin:2px 0 8px}
+.why{margin:0;font-size:15px;max-width:75ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:13px;padding:2px 8px;border:1px solid var(--line)}
+.tag.de-hoch{background:var(--pink);border-color:transparent}
+.tag.de-ok{background:color-mix(in srgb,var(--em) 22%,transparent);border-color:transparent}
+.job select{font:inherit;font-size:15px;min-height:44px;padding:0 8px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.job.st-rejected{opacity:.45}
+.empty{padding:24px;border:1px dashed var(--line);color:var(--mute)}
+h2{font-size:26px;line-height:1.1;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+.ok{color:var(--emd);font-weight:600;white-space:nowrap}.part{white-space:nowrap;font-weight:600}.no{white-space:nowrap;font-weight:600;color:light-dark(#b0123d,#ff8fab)}
+.note{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.head{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.job{grid-template-columns:56px minmax(0,1fr)}.job select{grid-column:2}.score{font-size:26px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+
+.new{background:var(--em);color:#04140d;border-color:transparent;font-weight:600}
+.dl{background:var(--pink);border-color:transparent}
+@media(prefers-reduced-motion:no-preference){.meter i{transition:width .5s ease}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+  <div class="head">
+    <div>
+      <p class="h1" id="headline">Job finder</p>
+      <p class="lede" id="lede"></p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="nScr">0</b><span>active postings screened</span></div>
+      <div class="stat"><b id="nKept">0</b><span>relevant after scoring</span></div>
+      <div class="stat"><b id="nNew">0</b><span>new in the last 2 days</span></div>
+    </div>
+  </div>
+  <div class="bar" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-track="ph">Public health</button>
+    <button class="tab" role="tab" aria-selected="false" data-track="ub">Transitional (B2-friendly)</button>
+    <input id="q" type="search" placeholder="Search title, employer, place" aria-label="Search">
+    <select id="min" aria-label="Minimum score"><option value="0">All scores</option><option value="50" selected>50+</option><option value="70">70+</option></select>
+    <select id="stf" aria-label="Status filter"><option value="">Any status</option><option>New</option><option>Interested</option><option>Applied</option><option>Rejected</option></select>
+  </div>
+  <div class="list" id="list"></div>
+  <p class="note">Status is saved in this browser only. Scores are Claude's assessment from the posting title, employer and place.</p>
+</div></section>
+<section class="band" style="background:var(--pink)"><div class="wrap">
+  <h2>Sources in the last run</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Source</th><th>Status</th><th>Notes</th></tr></thead>
+    <tbody id="src"></tbody>
+  </table></div>
+</div></section>
+<script>
+{
+const D=/*__DATA__*/null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let st={};try{st=JSON.parse(localStorage.getItem('jf-status-en')||'{}')}catch(e){}
+let track='ph';
+const deLbl={hoch:['de-hoch','German: high level needed'],mittel:['','German: probably good level needed'],ok:['de-ok','German: B2 is enough']};
+const now=new Date();const d2=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1);
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const isNew=j=>j.first>=iso(d2);
+const J=D?D.jobs:[];
+const top=J[0];
+document.getElementById('headline').textContent=top?`Top match: ${top.title} (${top.s})`:'No scored jobs yet';
+const gen=D?new Date(D.generated):null;
+document.getElementById('lede').textContent=gen?`Updated ${gen.toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})}. Refreshed automatically every morning; new strong matches are emailed.${D.waiting?` ${D.waiting} postings are still waiting to be scored.`:''}`:'';
+document.getElementById('nScr').textContent=D?D.screened:0;
+document.getElementById('nKept').textContent=J.filter(j=>j.s>=50).length;
+document.getElementById('nNew').textContent=J.filter(j=>isNew(j)&&j.s>=50).length;
+const list=document.getElementById('list');
+function render(){
+  const q=document.getElementById('q').value.toLowerCase(),min=+document.getElementById('min').value,sf=document.getElementById('stf').value;
+  const rows=J.filter(j=>j.t===track&&j.s>=min&&(!sf||(st[j.id]||'New')===sf)&&(j.title+' '+j.emp+' '+j.loc).toLowerCase().includes(q));
+  list.innerHTML=rows.length?rows.map(j=>{const s=st[j.id]||'New',d=deLbl[j.de]||deLbl.mittel;return `<article class="job st-${s.toLowerCase()}">
+  <div><div class="score">${Number(j.s)}</div><div class="meter"><i style="width:${Math.max(0,Math.min(100,Number(j.s)))}%"></i></div></div>
+  <div><h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
+  <div class="meta">${esc(j.emp)}${j.loc?' · '+esc(j.loc):''}</div>
+  <p class="why">${esc(j.why)}</p>
+  <div class="tags">${isNew(j)?'<span class="tag new">New</span>':''}${j.deadline?`<span class="tag dl">Deadline ${esc(j.deadline)}</span>`:''}<span class="tag ${d[0]}">${d[1]}</span><span class="tag">Source: ${esc(j.src)}</span></div></div>
+  <select data-id="${esc(j.id)}" aria-label="Status">${['New','Interested','Applied','Rejected'].map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select>
+</article>`}).join(''):'<div class="empty">No jobs match these filters.</div>';
+}
+const src=D?D.sources.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td class="${r[1]?'ok':'no'}">${r[1]?'works':'failed'}</td><td>${r[1]?esc(r[2])+' postings found':esc(r[3])}</td></tr>`).concat(D.manual.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td class="part">manual</td><td>${esc(r[1])}</td></tr>`)).join(''):'';
+document.getElementById('src').innerHTML=src;
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{track=b.dataset.track;document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===b));render()}));
+['q','min','stf'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+list.addEventListener('change',e=>{const id=e.target.dataset.id;if(!id)return;st[id]=e.target.value;try{localStorage.setItem('jf-status-en',JSON.stringify(st))}catch(err){}render()});
+render();
+}
+</script>
+</body>
+</html>
