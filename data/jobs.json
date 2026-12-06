@@ -5,14 +5,19 @@
   "employer": "Finanz Informatik GmbH & Co. KG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Internal audit at an IT and finance firm, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "727/B - Mitarbeiter Revision (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20079-l92Lu3Gv-S"
  },
  "761 b cito plattform entwickler|finanz informatik gmbh co kg": {
@@ -401,14 +406,19 @@
   "employer": "Asklepios Kliniken Langen- Selingenstadt GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
+  "reason": "This is a physician role.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Assistenzarzt/Facharzt (w/m/d) mit Zusatzbezeichnung Notfallmedizin auf Abruf - Medizinische Klinik",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2353094-S"
  },
  "assistenzarzt für arbeitsmedizin|helios amags gmbh": {
@@ -438,14 +448,19 @@
   "employer": "Asklepios Kliniken Langen- Selingenstadt GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
+  "reason": "This is a physician role.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Assistenzarzt (w/m/d) Neurologie",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2327104-S"
  },
  "assistenzärztin assistenzarzt in weiterbildung gefäß und endovaskularchirurgie|universitätsklinikum frankfurt": {
@@ -746,14 +761,19 @@
   "employer": "CHECK24 Services Personal GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "An investment and finance role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Associate (m/w/d) Investment Office",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-8f3d67937b9a45ef974-S"
  },
  "ausbildung zum zur mechatroniker|j j": {
@@ -857,14 +877,19 @@
   "employer": "EY Consulting GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
+  "reason": "IT security consulting is outside her field.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Berater - AI Security (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1651470-1-S"
  },
  "bereichsleiter in|sanitätshaus wittlich gmbh": {
@@ -894,14 +919,19 @@
   "employer": "Asklepios Klinik Wiesbaden GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
+  "reason": "This is a nursing leadership role.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Bereichsleitung (m/w/d) Pflege- und Funktionsdienst",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2384889-S"
  },
  "betrieblicher gesundheitsmanager|betriebskrankenkasse linde": {
@@ -1010,14 +1040,19 @@
   "employer": "ED. ZÜBLIN AG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Construction engineering role, which is not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "BIM-Manager:in (m/w/d) für die Standorte Köln, Stuttgart oder Frankfurt",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-836-S"
  },
  "bioinformatiker in mit programmiererfahrung für virale und bakterielle genomanalysen|bayerisches landesamt für gesundheit und": {
@@ -1116,14 +1151,19 @@
   "employer": "adesta GmbH & Co. KG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Neu-Isenburg",
+  "reason": "Requires French, which she does not have.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Call Center Agent Französisch (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-8J95AL8RSJMGOSWM-S"
  },
  "cargo operator|air china limited": {
@@ -1164,14 +1204,19 @@
   "employer": "NetApp Deutschland GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "IT sales role, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Client Executive (m/w/d) Zivile Bundesbehörden",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003897033-S"
  },
  "cloud administrator fokus netzwerk|deutsche wertpapier service bank ag": {
@@ -1270,14 +1315,19 @@
   "employer": "consult16 GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Avionics engineering is not a fit.",
+  "score": 0,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Configuration Manager Avionik Systeme | M/W/D – Ref: F-9779",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002637460-S"
  },
  "consultant commodity trading risk management|pricewaterhousecoopers gmbh wpg": {
@@ -1286,14 +1336,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Finance and commodity risk consulting has no link to her public health background.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Commodity Trading & Risk Management (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961086-S"
  },
  "consultant cyber security financial services|ey consulting gmbh": {
@@ -1302,14 +1357,19 @@
   "employer": "EY Consulting GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
+  "reason": "Cyber security consulting is IT, which is not a fit.",
+  "score": 0,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Cyber Security (Financial Services) (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1422711-3-S"
  },
  "consultant digitalisierungsprojekte public sector|pd berater der öffentlichen hand gmbh": {
@@ -1339,14 +1399,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Infrastructure and construction consulting is unrelated to her experience.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Infrastruktur- und Großbauprojekte (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961018-S"
  },
  "consultant public health schwerpunkt healthcare digitalisierung ki|pricewaterhousecoopers gmbh wpg": {
@@ -1434,14 +1499,19 @@
   "employer": "EY Consulting GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
+  "reason": "General transformation consulting could use her stakeholder and project coordination skills, but it is not health-focused. Fit is unclear from the title alone.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Transformation: Driven by skills, not by job titles (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1654541-1-S"
  },
  "consultant treasury risk accounting advice|pricewaterhousecoopers gmbh wpg": {
@@ -1450,14 +1520,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Treasury and accounting consulting is finance, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Treasury Risk & Accounting Advice (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961100-S"
  },
  "consultant valuation modeling analytics|pricewaterhousecoopers gmbh wpg": {
@@ -1466,14 +1541,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Financial valuation and modelling; her data analysis skills are not financial, so this is not a fit.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Valuation, Modeling & Analytics (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960646-S"
  },
  "cqv project lead|sanofi": {
@@ -1503,14 +1583,19 @@
   "employer": "adesta GmbH & Co. KG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
+  "reason": "Customer service for imports in logistics has little connection to her skills.",
+  "score": 12,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Customer Service Mitarbeiter Import (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-7HYW9HUUIOXKGEUG-S"
  },
  "customer service supervisor|adesta gmbh co kg": {
@@ -1519,14 +1604,19 @@
   "employer": "adesta GmbH & Co. KG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "A logistics customer service supervisor role. Her coordination skills transfer somewhat, but the industry fit is poor and she would need logistics experience.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Customer Service Supervisor (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-KSF2DD7JZ6KKX4ZT-S"
  },
  "das knospe lerncenter team in wiesbaden sucht verstärkung|knospe lerncenter gmbh": {
@@ -1535,14 +1625,19 @@
   "employer": "Knospe-Lerncenter GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
+  "reason": "Likely a tutoring centre, where English tutoring is possible. The posting is unclear and the pay is likely modest.",
+  "score": 45,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Das Knospe-Lerncenter Team in Wiesbaden sucht Verstärkung!",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001754571-S"
  },
  "data science application engineer für den standort wedel oder steinbach|m u t gmbh": {
@@ -1583,14 +1678,19 @@
   "employer": "Universum Verlag GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
+  "reason": "Universum publishes occupational safety and health content, so there is some link to her trainings experience, but German editorial writing is likely central.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Digital Learning Creator (m/w/d) für Redaktion, KI & E-Learning",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004067390-S"
  },
  "digitalisierungsmanagerin digitalisierungsmanager entgeltgruppe 12 tv entgo drv|deutsche rentenversicherung hessen abt p": {
@@ -1876,14 +1976,19 @@
   "employer": "Asklepios Klinik Alsbach GmbH Asklepios Neurologische Klinik Falkenstein",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Königstein im Taunus",
+  "reason": "DRG coding usually requires a nursing or coding background, which she lacks.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "DRG-Manager (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2353066-S"
  },
  "duales studium bwl gesundheitsmanagement b a|j j": {
@@ -1913,14 +2018,19 @@
   "employer": "DWS Beteiligungs GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Financial sales role, which is not a fit.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "DWS - Sales Specialist (Pension Solutions) (m/f/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208451455-S"
  },
  "early childhood educator with excellent english skills|glückskinder gmbh": {
@@ -1929,14 +2039,19 @@
   "employer": "Glückskinder GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Hofheim am Taunus",
+  "reason": "English-focused early childhood role, which suits her native English. The qualification requirement is the main risk.",
+  "score": 55,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Early Childhood Educator (m/f/d) with Excellent English Skills",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003580203-S"
  },
  "einrichtungsleitung hessen 34 65|horus consultants ug haftungsbeschränkt ": {
@@ -1987,14 +2102,19 @@
   "employer": "consult16 GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Technical assembly and testing work, which is not a fit.",
+  "score": 0,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Einzelgerätemonteur / Einzelgeräteprüfer | M/W/D – Ref: F-11694",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003859830-S"
  },
  "elektroinstallateur elektroniker als servicetechniker im bereich e mobility|synfis service gmbh": {
@@ -2077,14 +2197,19 @@
   "employer": "Helen Doron Early English Manuela Weigl Helen Doron Early English",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Haibach, Unterfranken",
+  "reason": "Native-English children's teaching fits her transitional track well. Haibach near Aschaffenburg is reachable from Offenbach, but it is likely part-time or freelance.",
+  "score": 60,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Englischlehrer für Kinder und Jugendliche (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1201982629-S"
  },
  "englischsprachige pädagogische fachkraft|glückskinder gmbh": {
@@ -2093,14 +2218,19 @@
   "employer": "Glückskinder GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Hofheim am Taunus, Schmitten im Taunus",
+  "reason": "The role is explicitly for an English speaker, which fits her native English. The main risk is that recognised Fachkraft status is likely required.",
+  "score": 55,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Englischsprachige pädagogische Fachkraft (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003269543-S"
  },
  "equipment specialist surgical vision dach|j j": {
@@ -2152,14 +2282,19 @@
   "employer": "WISAG Job & Karriere GmbH & Co. KG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Security reception job that requires a §34a certificate she lacks; it is unrelated to her goals.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Erfahrener Empfangsmitarbeiter (m/w/d) Sachkunde nach §34a GewO | 18,06€",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a682ef001-S"
  },
  "ergotherapeut für neurologie in seligenstadt|asklepios mvz hessen gmbh": {
@@ -2232,14 +2367,19 @@
   "employer": "Phorms Hessen gGmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Dreieich",
+  "reason": "Phorms is a bilingual school network near Offenbach, so her English is an asset. The Erzieher title likely requires the state-recognised qualification she lacks.",
+  "score": 42,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Erzieher (m/w/d) im Kindergarten",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003835992-S"
  },
  "erzieher teilzeit vollzeit dreieich kindergarten|phorms": {
@@ -2290,14 +2430,19 @@
   "employer": "Le Jardin Multilinguale Kindereinrichtung gGmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Multilingual Kita in Frankfurt. Including 'Pädagogen' may open the door to non-Erzieher degrees, but recognition of her background is uncertain.",
+  "score": 48,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "ErzieherInnen und PädagogInnen (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206965269-S"
  },
  "executive assistant to chief executive officer|biontech": {
@@ -2528,14 +2673,19 @@
   "employer": "Asklepios MVZ Hessen GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Heusenstamm",
+  "reason": "This is a physician role.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Facharzt (w/m/d) für Allgemeinmedizin oder hausärztlich tätigen Facharzt (w/m/d) für Innere Medizin",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2342206-S"
  },
  "facharzt für arbeitsmedizin oder arzt in weiterbildung arbeitsmedizin|amd der bg bau gmbh": {
@@ -2665,14 +2815,19 @@
   "employer": "Doc-Spezialisten GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Idstein",
+  "reason": "This is a physician role.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Facharzt (m/w/d) Psychiatrie / Psychotherapie",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14977-k62635.1771-S"
  },
  "fachberater in sprache|kreis höxter der landrat": {
@@ -2765,14 +2920,19 @@
   "employer": "Asklepios Klinik Alsbach GmbH Asklepios Neurologische Klinik Falkenstein",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Königstein im Taunus",
+  "reason": "This is a specialist nursing role.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Fachpflegekraft (w/m/d) Intensivpflege und Anästhesie",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2266787-S"
  },
  "fachreferent rehabilitation|bkk firmus kdör": {
@@ -2903,14 +3063,19 @@
   "employer": "Arcadyan Germany Technology GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
+  "reason": "Technical engineering role, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Field Application(s) Manager (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004036854-S"
  },
  "finanz manager|creative change e v": {
@@ -3204,14 +3369,19 @@
   "employer": "Midzic Recruiting Einzelunternehmen",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "An HR/global mobility specialist role that usually needs immigration, tax or payroll expertise she lacks. Her only link is her own relocation experience; judged from the title only.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Global Mobility Specialist (m/w/d) – Center of Expertise (CoE) Europe",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002133238-S"
  },
  "grant writer in bioengineering|helmholtz zentrum münchen deutsches fors": {
@@ -3336,14 +3506,19 @@
   "employer": "Asklepios Psychiatrie Langen GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
+  "reason": "Requires a Heilerziehungspflege qualification, which she lacks.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Heilerziehungspfleger (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2353269-S"
  },
  "hr generalist|hays professional solutions gmbh standor": {
@@ -3352,14 +3527,19 @@
   "employer": "Hays Professional Solutions GmbH Standort Frankfurt",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "HR has a loose link to her employee wellbeing work. It needs HR experience and German she lacks.",
+  "score": 22,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "HR Generalist (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13319-901383/1_6426CS-S"
  },
  "hr leader norderstedt supply chain|j j": {
@@ -3389,14 +3569,19 @@
   "employer": "Samsung SDS Europe Ltd. German Branch",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
+  "reason": "HR may touch on employee wellbeing and engagement, which links to her staff events work. However, it likely needs HR and German labour law experience she lacks.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "HR Manager (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208347030-S"
  },
  "hvac betriebsingenieur|sanofi": {
@@ -3532,14 +3717,19 @@
   "employer": "R+V Allgemeine Versicherung AG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
+  "reason": "This is a finance/real estate controlling role, outside her field.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Investment- und Risikocontroller (m/w/d) illiquider Kapitalanlagen mit Fokus auf Immobilien",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19301-988393795-S"
  },
  "it entwicklerin it entwickler für meteorologische anwendungen|bav dienstsitz aurich": {
@@ -3654,14 +3844,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Accounting and capital markets consulting, which is unrelated to her field.",
+  "score": 4,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Junior Consultant Accounting- und Kapitalmarktberatung (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988203839-S"
  },
  "junior consultant audit|pricewaterhousecoopers gmbh wpg": {
@@ -3670,14 +3865,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Financial audit is entry level but in finance, so it is not a fit.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Junior Consultant Audit (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984518608-S"
  },
  "junior consultant tax global mobility|rödl gmbh rag stbg": {
@@ -3702,14 +3902,19 @@
   "employer": "Credo24 GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "An assistant role at an international firm where her English and organisational skills could help. It is unrelated to public health, and the details are unclear from the title.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Junior Partner Assistant internationales renommiertes Unternehmen",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001200254-S"
  },
  "junior sales manager junior sales engineer verschiedene standorte|hopa talents ug haftungsbeschränkt": {
@@ -3850,14 +4055,19 @@
   "employer": "Le Jardin Multilinguale Kindereinrichtung gGmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Multilingual daycare in Frankfurt where English could help. The role likely requires a Kinderpfleger or Sozialassistent qualification she does not hold.",
+  "score": 40,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "KinderpflegerInnen und SozialassistentInnen (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206965341-S"
  },
  "koordinator betriebliches gesundheitsmanagement bgm|stadt friedberg hessen": {
@@ -4135,14 +4345,19 @@
   "employer": "BAFF-Frauen-Kooperation gGmbH Beschäftigungs Förderung",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Darmstadt",
+  "reason": "This means teaching early childhood pedagogy to adult learners in German. It needs Erzieher expertise and fluent German, which she lacks.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Lernbegleitung/Lehrkraft (TZ) für frühkindliche Pädagogik / Erzieherin mit Lehrerfahrung ab 1.1.2027",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003957973-S"
  },
  "logistikkraft ref f 10073|consult16 gmbh": {
@@ -4151,14 +4366,19 @@
   "employer": "consult16 GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Logistics is excluded in her profile.",
+  "score": 0,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Logistikkraft | M/W/D – Ref: F-10073",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002637502-S"
  },
  "lohn und gehaltsbuchhalter in personalvermittlung|amadeus fire ag accounting": {
@@ -4188,14 +4408,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Finance/controlling role, which is excluded by her profile.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Controlling & Performance Management (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984542014-S"
  },
  "manager corporate development 59476|heraeus quarzglas gmbh co kg hrdirekt": {
@@ -4246,14 +4471,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "IT deals role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Deals IT Solutions (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984546828-S"
  },
  "manager distressed m a mergers acquisitions|pricewaterhousecoopers gmbh wpg": {
@@ -4262,14 +4492,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Finance/M&A role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Distressed M&A / Mergers & Acquisitions (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984546747-S"
  },
  "manager forensic financial crime|pricewaterhousecoopers gmbh wpg": {
@@ -4320,14 +4555,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Corporate operations management at manager level; it is unrelated to health and needs consulting experience she lacks.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Global Business Services (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984546843-S"
  },
  "manager global qms innovation|biontech": {
@@ -4394,14 +4634,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "IT/M&A manager role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager M&A Technology (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984543810-S"
  },
  "manager now business service enablement|biontech": {
@@ -4431,14 +4676,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "A senior M&A consulting role with no fit to her background.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Post Merger Integration / Carve-Out (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984548016-S"
  },
  "manager quantitative analytics financial services|deloitte gmbh": {
@@ -4447,14 +4697,19 @@
   "employer": "Deloitte GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Quantitative finance analytics at manager level; her data skills are health-focused and not this level.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Quantitative Analytics - Financial Services (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471385_50271-1-S"
  },
  "manager service delivery infrastructure services|biontech": {
@@ -4484,14 +4739,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "This is a finance due-diligence role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Transaction Services (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984543093-S"
  },
  "manager transactions spa advice|pricewaterhousecoopers gmbh wpg": {
@@ -4500,14 +4760,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Legal/M&A transaction advisory role; no link to her public health background.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Transactions SPA Advice (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984544204-S"
  },
  "managerin manager für stammdaten und prozesse im einkauf|universitätsklinikum frankfurt": {
@@ -4637,14 +4902,19 @@
   "employer": "Asklepios Kliniken Langen- Selingenstadt GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
+  "reason": "Medical controlling usually needs a clinical or coding background; her data skills only partially fit.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Medizincontroller (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2342118-S"
  },
  "medizinische assistenz für den kinder und jugendgesundheitsdienst in norderstedt|kreis segeberg": {
@@ -4695,14 +4965,19 @@
   "employer": "adesta GmbH & Co. KG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Darmstadt",
+  "reason": "This role requires MFA vocational training, which she lacks.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Medizinische Fachangestellte (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-XGVPIFGNSCEV01YG-S"
  },
  "medizinische fachkraft mfa pflegefachkraft in teilzeit oder auf minijob basis|arbeitsmedizin schüller": {
@@ -4764,14 +5039,19 @@
   "employer": "Asklepios Klinik Alsbach GmbH Asklepios Neurologische Klinik Falkenstein",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Königstein im Taunus",
+  "reason": "A hospital reception job is feasible, but it is far below her level and German-heavy.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Mitarbeiter Empfang / Rezeption (w/m/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2316214-S"
  },
  "mitarbeiter für die gesundheitsberichterstattung der eg 13 tv l|niedersächsisches landesgesundheitsamt": {
@@ -4801,14 +5081,19 @@
   "employer": "Julius Oscar Lorr LORR Personalberatung",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Mainz am Rhein",
+  "reason": "Automotive parts sales role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Mitarbeiter (m/w/d) im Bereich Service-Beratung und Teileverkauf",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18235-k60287.3956-S"
  },
  "mitarbeiter im betrieblichen gesundheitsmanagement 100|hochschule darmstadt": {
@@ -4838,14 +5123,19 @@
   "employer": "Asklepios Kliniken Langen- Selingenstadt GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
+  "reason": "Hospital patient admin is close to home but is administrative, not public health, and needs strong German for patient contact and billing.",
+  "score": 35,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Mitarbeiter (w/m/d) Patientenmanagement und Verwaltung",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2385004-S"
  },
  "mitarbeiter praxiskoordination und kooperationspartnerakquise|apm holding gmbh": {
@@ -4875,14 +5165,19 @@
   "employer": "Asklepios Psychiatrie Langen GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
+  "reason": "Psychiatric social counselling links to her crisis counselling experience, but it likely requires a social work degree (Sozialarbeit/Sozialpädagogik) and fluent German for authorities.",
+  "score": 40,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Mitarbeiter (m/w/d) Sozialberatung",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2376336-S"
  },
  "mitarbeiterin für projektfinanzmanagement und controlling|evaplan gmbh am universitätsklinikum": {
@@ -5017,14 +5312,19 @@
   "employer": "Marsh GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Employee health benefits touches her workplace wellbeing experience. However, it is a lead-level, insurance-oriented role that likely needs benefits/broking expertise and German.",
+  "score": 42,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Multinational Health and Benefits - Lead Consultant, Germany (m/w/d)",
+  "track": "ph",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003849286-S"
  },
  "oberarzt hämatologie und onkologie|ffd fachkräfte für deutschland e v": {
@@ -5054,14 +5354,19 @@
   "employer": "Asklepios Klinik Alsbach GmbH Asklepios Neurologische Klinik Falkenstein",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Königstein im Taunus",
+  "reason": "This is a senior physician role.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Oberarzt Neurologie (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2254539-S"
  },
  "oberarzt onkologie hämatologie palliativmedizin|ki co gmbh": {
@@ -5175,14 +5480,19 @@
   "employer": "adesta GmbH & Co. KG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Darmstadt",
+  "reason": "Her project coordination skills transfer, but this is a part-time admin role at a healthcare staffing firm, and German office communication is likely expected.",
+  "score": 35,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Office- und Projektassistenz (m/w/d) in Teilzeit",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-X4A5EI3MGW1VNC3M-S"
  },
  "onsite it techniker|puro personaldienstleistung gmbh": {
@@ -5265,14 +5575,19 @@
   "employer": "MVG Klinik Wiesbaden GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
+  "reason": "This role requires an orthoptist qualification, which she doesn't have.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Orthoptist/in (w/d/m) Wiesbaden",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004100713-S"
  },
  "personalreferent hr generalist talent acquisition|lindner gmbh fruchtimport und handelsges": {
@@ -5875,14 +6190,19 @@
   "employer": "R+V Allgemeine Versicherung AG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
+  "reason": "This is an IT support role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Professional IT Support Specialist (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19301-987753911-S"
  },
  "projektassistentin projektassistent für die projektgruppe aufbau zmr|bundesinstitut für arzneimittel und medi": {
@@ -5933,14 +6253,19 @@
   "employer": "FERCHAU GmbH Niederlassung Frankfurt",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Electrical engineering role, which is not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Projektingenieur Elektrotechnik (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-330643_JB5305091-S"
  },
  "projektingenieur tga elektrotechnik|hays ag": {
@@ -6117,14 +6442,19 @@
   "employer": "accadis International School gGmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Bad Homburg vor der Höhe",
+  "reason": "International school in Bad Homburg, so an English-speaking environment is likely. 'Fachkraft' usually implies a formal childcare qualification.",
+  "score": 45,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Pädagogische Fachkraft für den U3-Bereich (m | w | d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004039368-S"
  },
  "pädagogische fachkraft ü3|ev kirchengem bockenhm bockenheim": {
@@ -6212,14 +6542,19 @@
   "employer": "Hyundai Marine & Fire Insurance",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "An insurance sales role that requires a sales qualification she lacks; sales is excluded in her profile.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Qualifizierter Versicherungsvermittler (m/w/d)-Frankfurt am Main",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207455257-S"
  },
  "rechtsanwalt außenwirtschafts zollrecht|rödl gmbh rag stbg": {
@@ -6292,14 +6627,19 @@
   "employer": "DIS AG Office & Management",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Requires French, and recruiting is unrelated to her background.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Recruiter mit Französischkenntnissen (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12633-696a2cea_JB5269441-S"
  },
  "refa gutes gehalt homeoffice|mk solutions gmbh": {
@@ -6826,14 +7166,19 @@
   "employer": "adesta GmbH & Co. KG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Order processing clerk role, which is unrelated to her experience.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter Auftragsabwicklung (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-MYSOTKMNDZ3XYYPE-S"
  },
  "sachbearbeiter disposition im containerdienst|walter mandausch gmbh": {
@@ -6842,14 +7187,19 @@
   "employer": "Walter Mandausch GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Logistics dispatch role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter Disposition im Containerdienst",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003271678-S"
  },
  "sachbearbeiter disposition in akten und datenvernichtung|walter mandausch gmbh": {
@@ -6858,14 +7208,19 @@
   "employer": "Walter Mandausch GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Dispatch work at a document destruction company is unrelated to her experience.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter Disposition in Akten- und Datenvernichtung",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208466283-S"
  },
  "sachbearbeiter faktura im containerdienst|walter mandausch gmbh": {
@@ -6874,14 +7229,19 @@
   "employer": "Walter Mandausch GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Invoicing in a container service company is unrelated to her experience.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter FAKTURA im Containerdienst",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003893059-S"
  },
  "sachbearbeiter für die hilfe zum lebensunterhalt|stadt neumünster": {
@@ -6911,14 +7271,19 @@
   "employer": "Pro Volkshochschule - Bildung und Kultur Hochtaunus e.V. und Volkshochschule Hochtaunus",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Oberursel (Taunus)",
+  "reason": "Administrative work at an adult education centre is near her teaching interests and could open doors to English teaching. The main risk is that German admin work needs strong German.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter:in (w/m/d) in der Verwaltung",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208845197-S"
  },
  "sachbearbeiter kundenbetreuung|jobag personal gmbh": {
@@ -6927,14 +7292,19 @@
   "employer": "JOBAG Personal GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Generic customer service clerk role through an agency. It has no link to her health background.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter Kundenbetreuung (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12916-0004X0333049994-S"
  },
  "sachbearbeiter operativer einkauf|i k hofmann gmbh unit 2": {
@@ -7375,14 +7745,19 @@
   "employer": "EY GmbH & Co. KG WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
+  "reason": "Finance accounting consulting, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant - Beratung Financial und Transaction Accounting - FAAS (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1438255-1-S"
  },
  "senior consultant corporate communications mit fokus krisenkommunikation|klenk hoursch ag frankfurt am main": {
@@ -7486,14 +7861,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "IT/M&A consulting is outside her field.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant M&A Technology (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984543714-S"
  },
  "senior consultant microsoft dynamics 365 customer engagement ce|pricewaterhousecoopers gmbh wpg": {
@@ -7502,14 +7882,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Senior IT/CRM consulting, which is not a fit.",
+  "score": 0,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant Microsoft Dynamics 365 Customer Engagement (CE) (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984543957-S"
  },
  "senior consultant transaction services financial services industry|deloitte gmbh": {
@@ -7518,14 +7903,19 @@
   "employer": "Deloitte GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Finance transaction role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant Transaction Services / Financial Services Industry (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-468866_48577-1-S"
  },
  "senior consultant transactions spa advice|pricewaterhousecoopers gmbh wpg": {
@@ -7534,14 +7924,19 @@
   "employer": "PricewaterhouseCoopers GmbH WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Senior transaction and legal advisory work is unrelated to her background.",
+  "score": 0,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant Transactions SPA Advice (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984544933-S"
  },
  "senior consultant transaktionsberatung finance excellence|pricewaterhousecoopers gmbh wpg": {
@@ -7704,14 +8099,19 @@
   "employer": "BearingPoint GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Senior labour law and HR role that needs expertise and German she lacks.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "(Senior) Labour Relations Manager | Germany & Austria (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004053948-S"
  },
  "senior manager ai strategy enterprise transformation|bridgingit gmbh": {
@@ -7720,14 +8120,19 @@
   "employer": "BridgingIT GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Senior IT strategy role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Manager AI Strategy & Enterprise Transformation (w|m|d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15835-000903005de001-S"
  },
  "senior manager beratung financial accounting und transaction|ey gmbh co kg wpg": {
@@ -7736,14 +8141,19 @@
   "employer": "EY GmbH & Co. KG WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
+  "reason": "Senior finance consulting role, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "(Senior) Manager - Beratung Financial Accounting und Transaction (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1403212-3-S"
  },
  "senior manager financial crime compliance governance technology|pricewaterhousecoopers gmbh wpg": {
@@ -7789,14 +8199,19 @@
   "employer": "EY GmbH & Co. KG WPG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
+  "reason": "Senior forensic data analytics in financial services; finance domain and seniority don't match her public health background.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "(Senior) Manager Forensic & Integrity Services Data & Analytics (Financial Services) (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1425781-1-S"
  },
  "senior manager forensic integrity services financial services|ey gmbh co kg wpg": {
@@ -7964,14 +8379,19 @@
   "employer": "secunet Security Networks AG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
+  "reason": "Senior IT security project management, outside her domain and seniority.",
+  "score": 6,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Project Manager (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2377841-S"
  },
  "senior sales manager vertriebsmitarbeiter neukundengewinnung smart grid software remote|venios gmbh": {
@@ -8165,14 +8585,19 @@
   "employer": "WISAG Job & Karriere GmbH & Co. KG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Security control-room job; not a fit.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sicherheitsmitarbeiter (m/w/d) Sicherheitszentrale | 18,56 €",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a682e7001-S"
  },
  "sicherheitsmitarbeiter|hsp sicherheit gmbh co kg": {
@@ -8260,14 +8685,19 @@
   "employer": "Frankfurter Verein für soziale Heimstätten e.V.",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Social work with women and children fits her crisis counselling (including interpersonal violence) and community work. The main risk is that it likely requires a German state-recognised social work degree and fluent German.",
+  "score": 45,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sozialarbeiterin im Haus für Frauen und Kinder",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003981552-S"
  },
  "sozialberatung|karl heinz hohmann maintain": {
@@ -8297,14 +8727,19 @@
   "employer": "Nursen Ak",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Hofheim am Taunus",
+  "reason": "Requires a pedagogical qualification (Sozialpädagoge, Erzieherin or Heilpädagoge) that she doesn't have.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sozialpädagoge/-in (m/w/d), Erzieher/-in (m/w/d), Heilpädagoge/-in (m/w/d), Freiberufler/-in (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208380634-S"
  },
  "sozialpädagogische fachkraft für unser referat arbeitshilfen|caritasverband frankfurt e v": {
@@ -8313,14 +8748,19 @@
   "employer": "Caritasverband Frankfurt e.V.",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Social work with Caritas connects to her counselling and community work and her existing Caritas link. However, it likely requires a German social pedagogy degree and fluent German.",
+  "score": 40,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sozialpädagogische Fachkraft (m/w/d) für unser Referat Arbeitshilfen",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004039382-S"
  },
  "specialist global qa data governance|biontech": {
@@ -8513,14 +8953,19 @@
   "employer": "Asklepios Kliniken Langen- Selingenstadt GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
+  "reason": "This is a nursing leadership role.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Stationsleitung (w/m/d) Chirurgische / Gastroenterologische Station",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2346718-S"
  },
  "stellv stationsleitung kardiologische station|asklepios kliniken langen selingenstadt ": {
@@ -8529,14 +8974,19 @@
   "employer": "Asklepios Kliniken Langen- Selingenstadt GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
+  "reason": "This is a nursing leadership role and requires a nursing qualification.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Stellv. Stationsleitung (w/m/d) kardiologische Station",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2385001-S"
  },
  "stellv stationsleitung station 1a|asklepios klinik alsbach gmbh asklepios ": {
@@ -8830,14 +9280,19 @@
   "employer": "consult16 GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "An IT systems role, which is not a fit.",
+  "score": 0,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Systemmanager Windows Backend-System | M/W/D - Ref: F-2419",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001049402-S"
  },
  "teamassistenz gebäudemanagement assistenz objektleitung|inceptor gmbh": {
@@ -8867,14 +9322,19 @@
   "employer": "Telcas GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Telecom admin assistant role that is unrelated to her field and likely needs good German.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Teamassistenz Mobilfunk (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004084126-S"
  },
  "teamleiter medical operations|hays ag": {
@@ -9289,14 +9749,19 @@
   "employer": "Marsh GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "Requires a full German law qualification, which she does not have.",
+  "score": 0,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Volljurist:in (m/w/d) in Vollzeit",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003988471-S"
  },
  "warehouse operator 2 jahre befristet|sanofi": {
@@ -9427,14 +9892,19 @@
   "employer": "Hays AG",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
+  "reason": "IT role, which is not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Windows Client und Digital Workplace Specialist (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13319-900085/1_5828CS-S"
  },
  "wir suchen eine n physiotherapeut in|drehpunkt gmbh krankengymn prävention sp": {
@@ -9950,14 +10420,19 @@
   "employer": "Healthbridge GmbH",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Hofheim am Taunus",
+  "reason": "This is a physician leadership role.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Ärztliche Leitung Arbeitsmedizin / Standortleitung (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003844509-S"
  }
 }
