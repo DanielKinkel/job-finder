@@ -11,15 +11,27 @@ from urllib.parse import urljoin, quote
 import requests
 from bs4 import BeautifulSoup
 
-UA = {"User-Agent": "Mozilla/5.0 (job-finder; personal job alert)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+      "Accept-Language": "en-US,en;q=0.9,de;q=0.8"}
 TIMEOUT = 30
 
 
-def _get(url, **kw):
+def _request(method, url, tries=4, **kw):
+    """HTTP with retry and backoff on 429/5xx (Workday and BA rate-limit cloud IPs)."""
     headers = {**UA, **kw.pop("headers", {})}
-    r = requests.get(url, headers=headers, timeout=TIMEOUT, **kw)
-    r.raise_for_status()
-    return r
+    for i in range(tries):
+        r = requests.request(method, url, headers=headers, timeout=TIMEOUT, **kw)
+        if r.status_code in (429, 500, 502, 503, 504) and i < tries - 1:
+            wait = int(r.headers.get("Retry-After", "0") or 0) or 5 * 2 ** i
+            time.sleep(min(wait, 60))
+            continue
+        if r.status_code >= 400:
+            raise requests.HTTPError(f"{r.status_code} for {url}: {r.text[:200]}", response=r)
+        return r
+
+
+def _get(url, **kw):
+    return _request("GET", url, **kw)
 
 
 def _clean(s):
@@ -27,7 +39,8 @@ def _clean(s):
 
 
 # ---------------------------------------------------------------- Arbeitsagentur
-BA_API = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs"
+# Path taken from https://www.arbeitsagentur.de/jobsuche/config/config.js (endpoints__stellenangebote)
+BA_API = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs"
 BA_HOME = "Frankfurt am Main"
 BA_QUERIES = [
     # (search term, place or None for nationwide, radius km, track)
@@ -53,14 +66,26 @@ def arbeitsagentur():
         params = {"was": was, "size": 100, "page": 1, "angebotsart": 1, "veroeffentlichtseit": 30}
         if wo:
             params.update({"wo": wo, "umkreis": radius})
-        r = _get(BA_API, params=params, headers={"X-API-Key": "jobboerse-jobsuche"})
-        for j in r.json().get("stellenangebote", []) or []:
-            ort = j.get("arbeitsort") or {}
+        r = _get(BA_API, params=params, headers={"X-API-Key": "jobboerse-jobsuche", "Accept": "application/json",
+                                                 "Origin": "https://www.arbeitsagentur.de",
+                                                 "Referer": "https://www.arbeitsagentur.de/"})
+        data = r.json()
+        items = data.get("stellenangebote") or data.get("ergebnisliste") or data.get("jobs") or []
+        if not items and data and not out:
+            print("BA: unexpected response keys", list(data)[:10])
+        for j in items:
+            ort = j.get("arbeitsort") or (j.get("arbeitsorte") or [{}])[0] or {}
+            ref = j.get("refnr") or j.get("referenznummer") or j.get("id")
+            if not ref:
+                continue
+            emp = j.get("arbeitgeber")
+            if isinstance(emp, dict):
+                emp = emp.get("name") or ""
             out.append({
-                "title": _clean(j.get("titel") or j.get("beruf")),
-                "employer": _clean(j.get("arbeitgeber")),
+                "title": _clean(j.get("titel") or j.get("stellenangebotsTitel") or j.get("beruf")),
+                "employer": _clean(emp),
                 "location": _clean(ort.get("ort") or ""),
-                "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/" + j["refnr"],
+                "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/" + ref,
                 "source": "Arbeitsagentur",
                 "posted": j.get("aktuelleVeroeffentlichungsdatum", ""),
                 "hint": track,
@@ -79,9 +104,12 @@ def bund_de():
     for q in BUND_QUERIES:
         r = _get(base, params={"nn": "4642046", "type": "0", "templateQueryString": q, "resultsPerPage": "100"})
         soup = BeautifulSoup(r.text, "html.parser")
-        for a in soup.select('a[href*="/IMPORTE/Stellenangebote/"]'):
+        links = soup.select('a[href*="IMPORTE/Stellenangebote/"]')
+        if not links:
+            print(f"bund.de: no result links for {q!r} (page title: {soup.title.string if soup.title else '-'})")
+        for a in links:
             text = _clean(a.get_text(" "))
-            m = re.match(r"Stellenbezeichnung (.*?) Arbeitgeber (.*?) Veröffentlicht ([\d.]+)(?: Bewerbungsfrist ([\d.]+))?", text)
+            m = re.search(r"Stellenbezeichnung:? (.*?) Arbeitgeber:? (.*?) Veröffentlicht:? ([\d.]+)(?: Bewerbungsfrist:? ([\d.]+))?", text)
             if not m:
                 continue
             out.append({
@@ -104,16 +132,32 @@ WORKDAY = [
 
 
 def workday():
-    out = []
+    out, errors = [], []
     for name, host, tenant, site, text, keep in WORKDAY:
+        try:
+            out += _workday_one(name, host, tenant, site, text, keep)
+        except Exception as e:  # one tenant failing must not drop the others
+            errors.append(f"{name}: {e}")
+        time.sleep(3)
+    if errors and not out:
+        raise RuntimeError("; ".join(errors))
+    for e in errors:
+        print("Workday partial failure:", e)
+    return out
+
+
+def _workday_one(name, host, tenant, site, text, keep):
+    out = []
+    if True:
         url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
         offset, total = 0, 1
         while offset < total and offset < 400:
-            r = requests.post(url, json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text},
-                              headers={**UA, "Accept": "application/json"}, timeout=TIMEOUT)
-            r.raise_for_status()
+            r = _request("POST", url, json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": text},
+                         headers={"Accept": "application/json", "Content-Type": "application/json",
+                                  "Origin": f"https://{host}", "Referer": f"https://{host}/en-US/{site}"})
             data = r.json()
-            total = data.get("total", 0) or 0
+            if offset == 0:  # Workday only reports the total on the first page
+                total = data.get("total", 0) or 0
             posts = data.get("jobPostings", [])
             if not posts:
                 break
@@ -127,7 +171,7 @@ def workday():
                     "source": name, "posted": p.get("postedOn", ""), "hint": "ph",
                 })
             offset += 20
-            time.sleep(0.5)
+            time.sleep(1.5)
     return out
 
 
