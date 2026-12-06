@@ -38,11 +38,22 @@ def app_id(key):
     return hashlib.sha1(key.encode()).hexdigest()[:10]
 
 
+def _norm(s):
+    from .main import norm
+    return norm(s)
+
+
 def pending(state):
-    out = []
-    for k, r in state.items():
+    out, seen = [], []
+    done = [(_norm(r["title"]), _norm(r.get("employer"))) for k, r in state.items() if (OUT / app_id(k) / "meta.json").exists()]
+    for k, r in sorted(state.items(), key=lambda kr: -kr[1].get("score", 0)):
         if r.get("active") and not r.get("excluded") and r.get("score", 0) >= MIN_SCORE and r.get("track") in ("ph", "ub") \
                 and not r.get("page_hash") and not (OUT / app_id(k) / "meta.json").exists():
+            t, e = _norm(r["title"]), _norm(r.get("employer"))
+            # Same job listed on two portals with differently written employer names: tailor it once.
+            if any(t == t2 and e and e2 and (e in e2 or e2 in e) for t2, e2 in done + seen):
+                continue
+            seen.append((t, e))
             out.append((k, r))
     out.sort(key=lambda kr: -kr[1]["score"])
     return out
@@ -162,8 +173,9 @@ Screening software (ATS) and human readers:
   Put the most important terms in the headline, summary, competencies and first bullet of each role.
 - headline: the target role phrased like the posting's job title family, truthful (e.g. "Public Health (MPH) |
   Gesundheitskoordination und Prävention"). No job title she never held as a claim of past employment.
-- summary: 3-4 sentences, first sentence answers "why her for this role"; mention native English, B2 German and
-  the 2025 relocation to Germany in one natural clause.
+- summary: 3-4 sentences, max ~80 words, first sentence answers "why her for this role"; mention native English,
+  B2 German and the 2025 relocation to Germany in one natural clause. Write it without "I"/"ich" (implicit first
+  person, as usual in CVs; German: Nominalstil or verbs without pronoun).
 - competencies: 8-10 short noun phrases drawn from the posting's requirements that MASTER supports.
 - bullets: start with a strong verb, lead with the result or scope, keep numbers from MASTER, max ~30 words each.
 - No tables, no columns, no graphics: the renderer handles layout.
@@ -184,7 +196,7 @@ Cover letter:
 - closing: "Mit freundlichen Grüßen" or "Kind regards".
 
 Also extract employer_name, employer_address_lines (postal address of the employer or contact from the posting,
-empty list if not given), contact_person (full name or empty) and job_reference (Kennziffer or empty).
+empty list if not given), contact_person (full name or empty) and job_reference (the employer's own Kennziffer/reference code or empty; never a job-board ID or long hash).
 review: fit_summary (2 sentences for the applicant, in English), keywords_mirrored (the posting terms you used),
 requirements_not_met (in English), please_check (anything she should verify or add before sending, in English).
 """
@@ -385,11 +397,24 @@ def _slug(s):
     return s[:40] or "Job"
 
 
+HASH = re.compile(r"(?:,?\s*(?:mit der\s+)?(?:Kennziffer|reference|Ref\.?)\s*:?\s*)?\b[0-9a-f]{20,}\b", re.I)
+
+
+def _strip_portal_ids(t):
+    """Job portals (bund.de) expose long hash IDs that the model may mistake for the employer's reference code."""
+    if HASH.search(t.get("job_reference", "")) or len(t.get("job_reference", "")) > 25:
+        t["job_reference"] = ""
+    L = t["letter"]
+    L["subject"] = HASH.sub("", L["subject"]).strip(" ,")
+    L["paragraphs"] = [re.sub(r"\s+([.,])", r"\1", HASH.sub("", p)) for p in L["paragraphs"]]
+
+
 def generate(key, rec, master):
     desc = fetch_description(rec)
     if len(desc) < 200:
         raise RuntimeError(f"job description too short to tailor ({len(desc)} chars)")
     t = tailor(rec, desc, master)
+    _strip_portal_ids(t)
     have = {e["id"] for e in t["cv"]["experience"]}
     missing = [e["id"] for e in master["experience"] if e["id"] not in have]
     if missing:
