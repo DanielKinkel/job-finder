@@ -1,5 +1,5 @@
 {
- "run": "2026-12-06T15:30+00:00",
+ "run": "2026-12-06T15:54+00:00",
  "sources": {
   "Arbeitsagentur": {
    "ok": true,
@@ -37,6 +37,6 @@
    "error": ""
   }
  },
- "scored_this_run": 0,
- "waiting_for_score": 324
+ "scored_this_run": 150,
+ "waiting_for_score": 174
 }
