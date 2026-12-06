@@ -80,7 +80,7 @@ th{font-weight:600}
   </div>
   <div class="bar" role="tablist">
     <button class="tab" role="tab" aria-selected="true" data-track="ph">Public health</button>
-    <button class="tab" role="tab" aria-selected="false" data-track="ub">Transitional (B2-friendly)</button>
+    <button class="tab" role="tab" aria-selected="false" data-track="ub">Transitional roles</button>
     <input id="q" type="search" placeholder="Search title, employer, place" aria-label="Search">
     <select id="min" aria-label="Minimum score"><option value="0">All scores</option><option value="50" selected>50+</option><option value="70">70+</option></select>
     <select id="stf" aria-label="Status filter"><option value="">Any status</option><option>New</option><option>Interested</option><option>Applied</option><option>Rejected</option></select>
@@ -101,7 +101,7 @@ const D=/*__DATA__*/null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let st={};try{st=JSON.parse(localStorage.getItem('jf-status-en')||'{}')}catch(e){}
 let track='ph';
-const deLbl={hoch:['de-hoch','German: high level needed'],mittel:['','German: probably good level needed'],ok:['de-ok','German: B2 is enough']};
+const deLbl={hoch:['de-hoch','German: high level needed'],mittel:['','German: probably good level needed'],ok:['de-ok','German: C1 or English is enough']};
 const now=new Date();const d2=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1);
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const isNew=j=>j.first>=iso(d2);

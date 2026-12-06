@@ -36,9 +36,9 @@ For each posting return:
 - score 0-100: how worthwhile it is for her to apply. 85+ = near-perfect fit, 70-84 = strong, 50-69 = possible stretch,
   below 40 = not a fit. Penalise distance from Frankfurt/Rhine-Main moderately (far away but excellent can still be 65-75),
   penalise roles that clearly need qualifications she lacks, very senior roles, and internships.
-- track: "ph" (public health / primary goal), "ub" (transitional role workable with B2 German) or "none".
+- track: "ph" (public health / primary goal), "ub" (transitional role outside public health) or "none".
 - german: how much German the job likely needs: "hoch" (fluent/C1+, German-speaking public administration),
-  "mittel" (good German probably expected), "ok" (B2 or English is enough).
+  "mittel" (good German probably expected), "ok" (her C1 German or English is enough).
 - reason: 1-2 plain English sentences on why it fits or not, naming the concrete link to her experience and the main risk.
 
 You only see title, employer, location and source, plus page text for some. Judge from that; say so if unsure.

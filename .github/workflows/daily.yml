@@ -3,7 +3,12 @@ name: Daily job finder
 on:
   schedule:
     - cron: "0 5 * * *"   # 06:00 Berlin (winter), 07:00 (summer)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      skip_email:
+        description: "Do not send the email on this run"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,6 +43,8 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
           DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
           MIN_SCORE: ${{ vars.MIN_SCORE || '70' }}
+          SKIP_EMAIL: ${{ inputs.skip_email }}
+          MAX_SCORE_PER_RUN: ${{ inputs.skip_email && '600' || '150' }}
         run: python -m jobfinder.main
 
       - name: Tailor CV and cover letter for strong matches
@@ -45,6 +52,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MIN_SCORE: ${{ vars.MIN_SCORE || '70' }}
           PUBLISH_DOCS: ${{ vars.PUBLISH_DOCS }}
+          MAX_APPLICATIONS_PER_RUN: ${{ inputs.skip_email && '20' || '8' }}
         run: |
           if [ "$(python -m jobfinder.apply --pending)" != "0" ]; then
             sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libreoffice-writer fonts-liberation >/dev/null

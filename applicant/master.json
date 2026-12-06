@@ -10,12 +10,18 @@
     "country_de": "Deutschland"
   },
   "languages": {
-    "en": ["English: native", "German: B2 (continuing courses)"],
-    "de": ["Englisch: Muttersprache", "Deutsch: B2 (laufende Weiterbildung)"]
+    "en": [
+      "English: native",
+      "German: C1"
+    ],
+    "de": [
+      "Englisch: Muttersprache",
+      "Deutsch: C1"
+    ]
   },
   "relocation": {
-    "en": "Relocated from the USA to Germany in 2025; reached B2 German since then while volunteering in community health.",
-    "de": "Umzug aus den USA nach Deutschland 2025; seitdem Deutsch auf Niveau B2 und ehrenamtliches Engagement in der Gesundheitsförderung."
+    "en": "Relocated from the USA to Germany in 2025; reached C1 German since then while volunteering in community health.",
+    "de": "Umzug aus den USA nach Deutschland 2025; seitdem Deutsch auf Niveau C1 und ehrenamtliches Engagement in der Gesundheitsförderung."
   },
   "experience": [
     {
@@ -91,8 +97,14 @@
       "school": "Grand Valley State University, Allendale, MI, USA",
       "dates_en": "Aug 2021 – Apr 2023",
       "dates_de": "08/2021 – 04/2023",
-      "details_en": ["Dean's List; GPA 3.9/4.0 (German equivalent approx. 1.1)", "Co-author of a presentation at the Michigan Premier Public Health Conference 2022: \"Americans' Perceptions of the Food Accessibility Environment Amidst a Pandemic: A Rapid Review of the Literature\""],
-      "details_de": ["Dean's List; Notendurchschnitt 3,9/4,0 (entspricht ca. 1,1)", "Ko-Autorin eines Vortrags bei der Michigan Premier Public Health Conference 2022: „Americans' Perceptions of the Food Accessibility Environment Amidst a Pandemic: A Rapid Review of the Literature“"]
+      "details_en": [
+        "Dean's List; GPA 3.9/4.0 (German equivalent approx. 1.1)",
+        "Co-author of a presentation at the Michigan Premier Public Health Conference 2022: \"Americans' Perceptions of the Food Accessibility Environment Amidst a Pandemic: A Rapid Review of the Literature\""
+      ],
+      "details_de": [
+        "Dean's List; Notendurchschnitt 3,9/4,0 (entspricht ca. 1,1)",
+        "Ko-Autorin eines Vortrags bei der Michigan Premier Public Health Conference 2022: „Americans' Perceptions of the Food Accessibility Environment Amidst a Pandemic: A Rapid Review of the Literature“"
+      ]
     },
     {
       "degree_en": "Bachelor of Science in Biology",
@@ -100,8 +112,14 @@
       "school": "Grand Valley State University, Allendale, MI, USA",
       "dates_en": "Aug 2017 – Apr 2021",
       "dates_de": "08/2017 – 04/2021",
-      "details_en": ["Dean's List; GPA 3.5/4.0 (German equivalent approx. 1.5)", "Co-author of a peer-reviewed study on cold-tolerance strategies in Phidippus audax (Journal of Arachnology), presented at the Midwest Ecology and Evolution Conference"],
-      "details_de": ["Dean's List; Notendurchschnitt 3,5/4,0 (entspricht ca. 1,5)", "Ko-Autorin einer peer-reviewten Studie zu Kältetoleranzstrategien bei Phidippus audax (Journal of Arachnology), vorgestellt bei der Midwest Ecology and Evolution Conference"]
+      "details_en": [
+        "Dean's List; GPA 3.5/4.0 (German equivalent approx. 1.5)",
+        "Co-author of a peer-reviewed study on cold-tolerance strategies in Phidippus audax (Journal of Arachnology), presented at the Midwest Ecology and Evolution Conference"
+      ],
+      "details_de": [
+        "Dean's List; Notendurchschnitt 3,5/4,0 (entspricht ca. 1,5)",
+        "Ko-Autorin einer peer-reviewten Studie zu Kältetoleranzstrategien bei Phidippus audax (Journal of Arachnology), vorgestellt bei der Midwest Ecology and Evolution Conference"
+      ]
     }
   ],
   "skills_pool": [
@@ -120,5 +138,15 @@
     "Plain-language communication of data and insights",
     "Cross-functional and cross-sector collaboration",
     "Intercultural communication with diverse populations"
-  ]
+  ],
+  "additional": {
+    "en": [
+      "Driving licence: class B",
+      "Foreign degrees evaluated by the ZAB (Zeugnisbewertung of the Central Office for Foreign Education) – available"
+    ],
+    "de": [
+      "Führerschein Klasse B",
+      "ZAB-Zeugnisbewertung der US-Abschlüsse liegt vor"
+    ]
+  }
 }

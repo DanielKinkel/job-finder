@@ -156,7 +156,7 @@ The applicant's facts are in MASTER (JSON). The job description is in JOB.
 Hard rules (truthfulness):
 - Use only facts from MASTER. Never invent employers, titles, dates, numbers, tools, certificates, licences,
   languages or degrees. You may rephrase, reorder, merge, shorten and translate facts, and choose which to show.
-- Do not claim German above B2. Do not claim a qualification the job requires but MASTER lacks
+- State German exactly at the level given in MASTER languages; never higher. Do not claim a qualification the job requires but MASTER lacks
   (e.g. staatlich anerkannte Erzieherin, Approbation, systemische Ausbildung); list it under review.requirements_not_met.
 - experience must contain every MASTER experience id exactly once, in MASTER order, each with 2-5 bullets.
   volunteer must contain every MASTER volunteer id. Set volunteer_first true only if the volunteer role is clearly
@@ -174,7 +174,7 @@ Screening software (ATS) and human readers:
 - headline: the target role phrased like the posting's job title family, truthful (e.g. "Public Health (MPH) |
   Gesundheitskoordination und Prävention"). No job title she never held as a claim of past employment.
 - summary: 3-4 sentences, max ~80 words, first sentence answers "why her for this role"; mention native English,
-  B2 German and the 2025 relocation to Germany in one natural clause. Write it without "I"/"ich" (implicit first
+  her German level from MASTER and the 2025 relocation to Germany in one natural clause. Write it without "I"/"ich" (implicit first
   person, as usual in CVs; German: Nominalstil or verbs without pronoun).
 - competencies: 8-10 short noun phrases drawn from the posting's requirements that MASTER supports.
 - bullets: start with a strong verb, lead with the result or scope, keep numbers from MASTER, max ~30 words each.
@@ -186,8 +186,10 @@ Cover letter:
   fits her, drawn from the posting. No clichés ("I am excited to apply", "aligns perfectly", "passionate",
   "hiermit bewerbe ich mich").
 - Middle: 2 paragraphs mapping the 2-3 most important requirements to specific evidence from MASTER.
-- If the posting likely expects strong German, address it confidently and honestly (B2, actively improving,
-  already working in German as Gesundheitslotsin) and turn native English into an asset where plausible.
+- If the posting expects strong German, state her level from MASTER confidently (and that she already works in
+  German as Gesundheitslotsin); do not apologise for it. Turn native English into an asset where plausible.
+- MASTER additional facts (driving licence, ZAB evaluation of degrees) are shown on the CV automatically; mention
+  them in the letter only if the posting asks for them.
 - Close: availability for an interview; if the posting asks for salary expectations or start date, do not invent
   them: add a please_check item instead.
 - salutation: use the named contact person from the posting if there is one ("Sehr geehrte Frau X," /
@@ -227,9 +229,9 @@ def tailor(rec, description, master):
 # ---------------------------------------------------------------- Word rendering
 LABELS = {
     "en": {"summary": "Professional Summary", "comp": "Core Competencies", "exp": "Professional Experience",
-           "vol": "Volunteer Experience", "edu": "Education", "lang": "Languages", "cv": "CV", "letter": "Cover_Letter"},
+           "vol": "Volunteer Experience", "edu": "Education", "lang": "Languages", "add": "Additional Information", "cv": "CV", "letter": "Cover_Letter"},
     "de": {"summary": "Profil", "comp": "Kernkompetenzen", "exp": "Berufserfahrung", "vol": "Ehrenamtliches Engagement",
-           "edu": "Ausbildung", "lang": "Sprachkenntnisse", "cv": "Lebenslauf", "letter": "Anschreiben"},
+           "edu": "Ausbildung", "lang": "Sprachkenntnisse", "add": "Weitere Angaben", "cv": "Lebenslauf", "letter": "Anschreiben"},
 }
 MONTHS_DE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 
@@ -337,6 +339,9 @@ def build_cv(t, master, path):
         _bullets(doc, e[f"details_{lang}"])
     _heading(doc, L["lang"])
     doc.add_paragraph("  •  ".join(master["languages"][lang]))
+    if master.get("additional"):
+        _heading(doc, L["add"])
+        _bullets(doc, master["additional"][lang])
     if lang == "de":
         p = doc.add_paragraph()
         p.paragraph_format.space_before = Pt(14)

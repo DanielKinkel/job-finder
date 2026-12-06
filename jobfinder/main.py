@@ -145,6 +145,8 @@ def run():
     new_hits.sort(key=lambda r: -r["score"])
     if first_run:
         print(f"First run: {len(new_hits)} matches found, not emailing (baseline).")
+    elif os.environ.get("SKIP_EMAIL") == "true":
+        print(f"Email skipped for this run ({len(new_hits)} matches).")
     elif new_hits:
         try:
             notify.send(new_hits)

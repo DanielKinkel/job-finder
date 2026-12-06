@@ -10,7 +10,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Internal audit at an IT and finance firm, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -47,7 +46,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
   "reason": "This is a student thesis in lab automation. Not relevant to her.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -68,7 +66,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "The health promotion topic fits her well, but this is a department head role that is too senior. It is also in Dresden and needs fluent German.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -89,7 +86,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Real estate sales support is unrelated to her health experience.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -110,7 +106,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main, Hesse, Germany",
   "reason": "The role is local to Frankfurt, but it is device sales requiring EP clinical knowledge. It is not a fit.",
-  "score": 6,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -131,7 +126,6 @@
   "last_seen": "2026-12-06",
   "location": "Norderstedt, Schleswig-Holstein, Germany",
   "reason": "This is a contact lens sales and development role in the Hamburg area. Sales is not a fit for her.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -152,7 +146,6 @@
   "last_seen": "2026-12-06",
   "location": "München",
   "reason": "This is an admin assistant post in a public health chair, which is below her level and located in Munich.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -205,7 +198,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is a clinical practice-instructor role that almost certainly requires a nursing qualification, which she does not have.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -258,7 +250,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
   "reason": "Training placement year for Erzieher trainees, so it does not apply to her.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
@@ -279,7 +270,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Aerospace production planning role, unrelated to her experience.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -300,7 +290,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Architecture/engineering role, not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -369,7 +358,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "An administrative assistant role in a hospital uses some of her coordination skills but is not public health work. It likely requires fluent German.",
-  "score": 18,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -390,7 +378,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Administrative secretariat role in a hospital that expects MFA or administrative training and fluent German; only a weak link to her health background.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -411,7 +398,6 @@
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
   "reason": "This is a physician role.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -432,7 +418,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main, Bad Homburg vor der Höhe",
   "reason": "Occupational health is related to her interests, but this post requires a medical doctor.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -453,7 +438,6 @@
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
   "reason": "This is a physician role.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -474,7 +458,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires a medical licence, which she does not have.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -495,7 +478,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "The role requires a medical degree.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -516,7 +498,6 @@
   "last_seen": "2026-12-06",
   "location": "Norderstedt, Schleswig-Holstein, Germany",
   "reason": "This medtech clinical role in the north requires a clinical background. It is far away and not public health.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -537,7 +518,6 @@
   "last_seen": "2026-12-06",
   "location": "4 Locations, 3 Locations, Hamburg, Germany (+1 more)",
   "reason": "This is a medtech clinical consultant role supporting procedures, which typically requires a clinical or technical background. It is not public health.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -766,7 +746,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "An investment and finance role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -819,7 +798,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Civil engineering role that is not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -840,7 +818,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Civil engineering role that is not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -861,7 +838,6 @@
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
   "reason": "Lab science role, and VIE contracts are for young French nationals. Not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
@@ -882,7 +858,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "IT security consulting is outside her field.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -903,7 +878,6 @@
   "last_seen": "2026-12-06",
   "location": "Bendorf, Rhein",
   "reason": "This is a management role at a medical supply store, which is not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -924,7 +898,6 @@
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
   "reason": "This is a nursing leadership role.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -945,7 +918,6 @@
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
   "reason": "BGM role at an insurer in Wiesbaden fits her wellbeing program and health promotion experience; it may expect German BGM/§20 SGB V knowledge and good German.",
-  "score": 74,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -966,7 +938,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Chemical plant safety/product stewardship role needing a technical background.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -987,7 +958,6 @@
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
   "reason": "Electrical engineering role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
@@ -1024,7 +994,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Accounting role; this is finance and unrelated to her public health background.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1045,7 +1014,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Construction engineering role, which is not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1066,7 +1034,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is a bioinformatics and programming role, which is not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -1103,7 +1070,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
   "reason": "A volunteer federal service post at a bilingual school is accessible, but the pay is minimal and it is far below her level.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
@@ -1156,7 +1122,6 @@
   "last_seen": "2026-12-06",
   "location": "Neu-Isenburg",
   "reason": "Requires French, which she does not have.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1209,7 +1174,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "IT sales role, which is not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1278,7 +1242,6 @@
   "last_seen": "2026-12-06",
   "location": "8 Locations",
   "reason": "This is a commercial sales role, which is not a fit.",
-  "score": 4,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -1299,7 +1262,6 @@
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
   "reason": "Pharma compliance specialist; her grant compliance experience is only a weak link and the role likely needs legal/compliance background.",
-  "score": 28,
   "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
@@ -1320,7 +1282,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Avionics engineering is not a fit.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1341,7 +1302,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Finance and commodity risk consulting has no link to her public health background.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1362,7 +1322,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Cyber security consulting is IT, which is not a fit.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1383,7 +1342,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main, Hamburg",
   "reason": "This is public sector digitalisation consulting with no health focus. German public administration clients require fluent German.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1404,7 +1362,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Infrastructure and construction consulting is unrelated to her experience.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1425,7 +1382,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main, Erfurt, Hannover (+18 more)",
   "reason": "Her data and insight skills partly match this healthcare digitalisation consulting role in Frankfurt. The digital/AI focus may favour candidates with a tech background, and German is likely expected.",
-  "score": 60,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1446,7 +1402,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main, Saarbrücken, Bielefeld (+18 more)",
   "reason": "This is public health consulting in Frankfurt, but the focus on hospital transformation is far from her community health background. Hospital clients likely need fluent German.",
-  "score": 58,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1467,7 +1422,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main, Köln, Saarbrücken (+18 more)",
   "reason": "Entry consultant role in public health in Frankfurt fits her MPH, CHA/CHIP planning and stakeholder work. The main risk is that German consulting clients likely expect good to fluent German.",
-  "score": 70,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1504,7 +1458,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "General transformation consulting could use her stakeholder and project coordination skills, but it is not health-focused. Fit is unclear from the title alone.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1525,7 +1478,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Treasury and accounting consulting is finance, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1546,7 +1498,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Financial valuation and modelling; her data analysis skills are not financial, so this is not a fit.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1567,7 +1518,6 @@
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
   "reason": "Commissioning and qualification engineering; not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
@@ -1588,7 +1538,6 @@
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
   "reason": "Customer service for imports in logistics has little connection to her skills.",
-  "score": 12,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1609,7 +1558,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "A logistics customer service supervisor role. Her coordination skills transfer somewhat, but the industry fit is poor and she would need logistics experience.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1630,7 +1578,6 @@
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
   "reason": "Likely a tutoring centre, where English tutoring is possible. The posting is unclear and the pay is likely modest.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1683,7 +1630,6 @@
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
   "reason": "Universum publishes occupational safety and health content, so there is some link to her trainings experience, but German editorial writing is likely central.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1704,7 +1650,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Digitalisation management in German public administration needs IT or process expertise and C1+ German.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -1981,7 +1926,6 @@
   "last_seen": "2026-12-06",
   "location": "Königstein im Taunus",
   "reason": "DRG coding usually requires a nursing or coding background, which she lacks.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2002,7 +1946,6 @@
   "last_seen": "2026-12-06",
   "location": "Neuss, North Rhine-Westphalia, Germany",
   "reason": "A dual Bachelor's programme in Neuss is far below her MPH level. It is effectively a training position, not a job.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -2023,7 +1966,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Financial sales role, which is not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2044,7 +1986,6 @@
   "last_seen": "2026-12-06",
   "location": "Hofheim am Taunus",
   "reason": "English-focused early childhood role, which suits her native English. The qualification requirement is the main risk.",
-  "score": 55,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2065,7 +2006,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Care facility management requires care management qualifications.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2086,7 +2026,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz am Rhein",
   "reason": "Nursing home director requires care management qualifications.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2107,7 +2046,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Technical assembly and testing work, which is not a fit.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2144,7 +2082,6 @@
   "last_seen": "2026-12-06",
   "location": "Bad Homburg vor der Höhe",
   "reason": "This is a master electrician trade role.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2181,7 +2118,6 @@
   "last_seen": "2026-12-06",
   "location": "13 Locations",
   "reason": "This is a senior sales lead role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -2202,7 +2138,6 @@
   "last_seen": "2026-12-06",
   "location": "Haibach, Unterfranken",
   "reason": "Native-English children's teaching fits her transitional track well. Haibach near Aschaffenburg is reachable from Offenbach, but it is likely part-time or freelance.",
-  "score": 60,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2223,7 +2158,6 @@
   "last_seen": "2026-12-06",
   "location": "Hofheim am Taunus, Schmitten im Taunus",
   "reason": "The role is explicitly for an English speaker, which fits her native English. The main risk is that recognised Fachkraft status is likely required.",
-  "score": 55,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2244,7 +2178,6 @@
   "last_seen": "2026-12-06",
   "location": "6 Locations",
   "reason": "This is a technical equipment role. Engineering-type work is excluded from her targets.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -2287,7 +2220,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Security reception job that requires a §34a certificate she lacks; it is unrelated to her goals.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2372,7 +2304,6 @@
   "last_seen": "2026-12-06",
   "location": "Dreieich",
   "reason": "Phorms is a bilingual school network near Offenbach, so her English is an asset. The Erzieher title likely requires the state-recognised qualification she lacks.",
-  "score": 42,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2393,7 +2324,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
   "reason": "Bilingual kindergarten close by, but the post requires a state-recognised Erzieher qualification she lacks. Phorms may hire native English speakers as assistants, so it could be worth asking.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
@@ -2414,7 +2344,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
   "reason": "Requires Erzieher certification, which she lacks, and Steinbach is a bit further from Offenbach.",
-  "score": 28,
   "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
@@ -2435,7 +2364,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Multilingual Kita in Frankfurt. Including 'Pädagogen' may open the door to non-Erzieher degrees, but recognition of her background is uncertain.",
-  "score": 48,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2472,7 +2400,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is a finance and climate risk role at the Bundesbank, unrelated to public health.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2525,7 +2452,6 @@
   "last_seen": "2026-12-06",
   "location": "Bad Homburg vor der Höhe",
   "reason": "Pharmacy role requiring pharmacist or PTA training.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2562,7 +2488,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is the German-language version of the same finance and climate risk role, so it is not a fit.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2583,7 +2508,6 @@
   "last_seen": "2026-12-06",
   "location": "Oberursel (Taunus)",
   "reason": "Requires specialist doctor or pharmacist credentials.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2604,7 +2528,6 @@
   "last_seen": "2026-12-06",
   "location": "Oberursel (Taunus)",
   "reason": "Requires a specialist neurologist.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2625,7 +2548,6 @@
   "last_seen": "2026-12-06",
   "location": "Oberursel (Taunus)",
   "reason": "The role requires a specialist physician.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2678,7 +2600,6 @@
   "last_seen": "2026-12-06",
   "location": "Heusenstamm",
   "reason": "This is a physician role.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2715,7 +2636,6 @@
   "last_seen": "2026-12-06",
   "location": "Bad Homburg vor der Höhe, Frankfurt am Main",
   "reason": "Requires an occupational medicine physician.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2736,7 +2656,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Pediatrician role, not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -2757,7 +2676,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Medical specialist role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2778,7 +2696,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Medical specialist role requiring a medical licence she does not have.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2799,7 +2716,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires a specialist doctor.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2820,7 +2736,6 @@
   "last_seen": "2026-12-06",
   "location": "Idstein",
   "reason": "This is a physician role.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2841,7 +2756,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Likely language-development advisor for German-language Kitas, so it needs a pedagogical qualification and fluent German. It is also far away.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -2862,7 +2776,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is senior leadership of a whole public health department, likely requiring a physician or long German administrative experience. It is also far away.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -2883,7 +2796,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Physician leadership role, not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -2904,7 +2816,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Has some link to workplace health, but requires Sifa certification and usually a technical or engineering background.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2925,7 +2836,6 @@
   "last_seen": "2026-12-06",
   "location": "Königstein im Taunus",
   "reason": "This is a specialist nursing role.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2946,7 +2856,6 @@
   "last_seen": "2026-12-06",
   "location": "Osnabrück",
   "reason": "This is a rehabilitation specialist role at a health insurer in distant Osnabrück. It likely needs knowledge of the German social insurance system and fluent German.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -2967,7 +2876,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "The role covers licensing administration for health professions, which probably needs German legal or administrative training. It is also far away in Weimar.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -3068,7 +2976,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Technical engineering role, which is not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3089,7 +2996,6 @@
   "last_seen": "2026-12-06",
   "location": "Offenbach am Main",
   "reason": "Finance role at a nonprofit. Her budget experience is minor, and finance is outside her targets.",
-  "score": 12,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3110,7 +3016,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is a finance role and not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3131,7 +3036,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Accounting role requiring finance training, which is outside her profile.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3174,7 +3078,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Skilled trade role (plumbing) requiring a qualification she lacks.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3195,7 +3098,6 @@
   "last_seen": "2026-12-06",
   "location": "Neu-Isenburg",
   "reason": "Cash counting is unrelated to her background.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3216,7 +3118,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Coordinating a regional health network closely matches her CHIP coalition work. However, it is in rural Lower Bavaria, far from Frankfurt, and needs fluent German for local networking.",
-  "score": 55,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -3269,7 +3170,6 @@
   "last_seen": "2026-12-06",
   "location": "Hamburg",
   "reason": "Health and rehab advisor has some link to her health coaching, but such roles often need a rehab/therapy background, and it is in Hamburg.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3290,7 +3190,6 @@
   "last_seen": "2026-12-06",
   "location": "Bad Schwalbach",
   "reason": "District health coordination closely mirrors her CHA/CHIP planning and chairing of community working groups, and it is reachable from Rhine-Main. The main risk is that district administration requires fluent German.",
-  "score": 75,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3311,7 +3210,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Municipal health coordination in Rhine-Main matches her CHA/CHIP planning and stakeholder coalition work almost exactly. The main risk is that district administration will expect near-fluent German.",
-  "score": 85,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -3332,7 +3230,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz am Rhein",
   "reason": "Likely workplace health management at a university hospital near Rhine-Main, matching her staff wellbeing programs; German level is the main risk.",
-  "score": 72,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3353,7 +3250,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Commercial insurance brokerage sales is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3374,7 +3270,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "An HR/global mobility specialist role that usually needs immigration, tax or payroll expertise she lacks. Her only link is her own relocation experience; judged from the title only.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3395,7 +3290,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Her grant compliance experience and native English help here. However, the bioengineering field and the Munich location are weak links.",
-  "score": 40,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -3416,7 +3310,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is likely a nursing or clinical group lead role, which needs qualifications she lacks.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3437,7 +3330,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Building technician role; not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3490,7 +3382,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Occupational safety role usually needs a Fachkraft für Arbeitssicherheit/engineering background.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3511,7 +3402,6 @@
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
   "reason": "Requires a Heilerziehungspflege qualification, which she lacks.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3532,7 +3422,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "HR has a loose link to her employee wellbeing work. It needs HR experience and German she lacks.",
-  "score": 22,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3553,7 +3442,6 @@
   "last_seen": "2026-12-06",
   "location": "Norderstedt, Schleswig-Holstein, Germany",
   "reason": "This is a senior HR leadership role at a supply chain site in northern Germany. Her wellbeing-event experience is only tangential.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -3574,7 +3462,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "HR may touch on employee wellbeing and engagement, which links to her staff events work. However, it likely needs HR and German labour law experience she lacks.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3595,7 +3482,6 @@
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
   "reason": "Engineering role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
@@ -3616,7 +3502,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Requires hygiene inspector training, which she lacks, and the job is far away.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -3637,7 +3522,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Industrial insurance brokerage sales is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3722,7 +3606,6 @@
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
   "reason": "This is a finance/real estate controlling role, outside her field.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3775,7 +3658,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "IT service management has no link to her public health background and needs IT expertise she lacks.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3828,7 +3710,6 @@
   "last_seen": "2026-12-06",
   "location": "10 Locations",
   "reason": "This is a cardiology device product and marketing role requiring EP clinical background. It has no public health link.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -3849,7 +3730,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Accounting and capital markets consulting, which is unrelated to her field.",
-  "score": 4,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3870,7 +3750,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Financial audit is entry level but in finance, so it is not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3907,7 +3786,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "An assistant role at an international firm where her English and organisational skills could help. It is unrelated to public health, and the details are unclear from the title.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3944,7 +3822,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Night-shift commercial clerk at a fruch wholesaler; logistics and admin are unrelated to her background.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3965,7 +3842,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is facility management sales, which is outside her profile.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -3986,7 +3862,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Sales role in insurance that is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4039,7 +3914,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Physician role, not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -4060,7 +3934,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Multilingual daycare in Frankfurt where English could help. The role likely requires a Kinderpfleger or Sozialassistent qualification she does not hold.",
-  "score": 40,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4081,7 +3954,6 @@
   "last_seen": "2026-12-06",
   "location": "Friedberg (Hessen)",
   "reason": "Municipal BGM coordinator mirrors her health department wellbeing work, but city administration likely needs fluent German.",
-  "score": 70,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4102,7 +3974,6 @@
   "last_seen": "2026-12-06",
   "location": "Darmstadt",
   "reason": "This combines psychosocial counselling and workplace health management (BGM) in Darmstadt, matching her crisis counselling and employee wellbeing events. It is posted through a recruiter, so details are unclear, and good German is likely needed.",
-  "score": 72,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4123,7 +3994,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Network coordination uses her stakeholder skills, but the controlling part leans towards finance. A university hospital in Frankfurt will likely need fluent German.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4160,7 +4030,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is a lab technician role, which she is not qualified for.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -4197,7 +4066,6 @@
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
   "reason": "Trainee programme for natural scientists, and her biology BSc partly fits. It is likely production-focused and needs fluent German.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
@@ -4234,7 +4102,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
   "reason": "Teaching German as a subject needs native-level German and a teaching qualification, which she lacks.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
@@ -4255,7 +4122,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
   "reason": "Requires a teaching degree in two subjects, likely taught in German, which she does not have.",
-  "score": 12,
   "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
@@ -4276,7 +4142,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
   "reason": "Learning support teacher at a bilingual school; it likely needs a pedagogical or teaching qualification. The part-time hours are a plus.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
@@ -4313,7 +4178,6 @@
   "last_seen": "2026-12-06",
   "location": "Düsseldorf",
   "reason": "Senior head role for medical services that likely requires a physician.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4350,7 +4214,6 @@
   "last_seen": "2026-12-06",
   "location": "Darmstadt",
   "reason": "This means teaching early childhood pedagogy to adult learners in German. It needs Erzieher expertise and fluent German, which she lacks.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4371,7 +4234,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Logistics is excluded in her profile.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4392,7 +4254,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Payroll accounting is a finance role unrelated to her public health background.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4413,7 +4274,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Finance/controlling role, which is excluded by her profile.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4434,7 +4294,6 @@
   "last_seen": "2026-12-06",
   "location": "Kleinostheim",
   "reason": "This is corporate development in manufacturing, which is not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4455,7 +4314,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55116",
   "reason": "Clinical trial supply and data integration is a supply chain/IT role. This is not a fit.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -4476,7 +4334,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "IT deals role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4497,7 +4354,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Finance/M&A role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4518,7 +4374,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Forensic finance role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4539,7 +4394,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131 +1 more…",
   "reason": "Her stakeholder coordination and emergency-adjacent public health skills are a loose link. The main risk is that it likely requires corporate BCM experience and certifications.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -4560,7 +4414,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Corporate operations management at manager level; it is unrelated to health and needs consulting experience she lacks.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4581,7 +4434,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
   "reason": "Quality management system role in biotech; needs GMP/QA experience she lacks. Little link to her public health work.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -4602,7 +4454,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
   "reason": "BioNTech in Mainz is nearby, but GxP quality assurance compliance needs pharma QA experience she lacks.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -4639,7 +4490,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "IT/M&A manager role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4660,7 +4510,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55116",
   "reason": "ServiceNow IT role; IT is outside her profile.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -4681,7 +4530,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "A senior M&A consulting role with no fit to her background.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4702,7 +4550,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Quantitative finance analytics at manager level; her data skills are health-focused and not this level.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4723,7 +4570,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
   "reason": "IT infrastructure role with no link to her experience.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -4744,7 +4590,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is a finance due-diligence role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4765,7 +4610,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Legal/M&A transaction advisory role; no link to her public health background.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4786,7 +4630,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Procurement master data role that does not fit her profile.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4807,7 +4650,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires a massage therapist qualification.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4844,7 +4686,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires a medical masseur licence.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4865,7 +4706,6 @@
   "last_seen": "2026-12-06",
   "location": "Planegg",
   "reason": "Medical affairs usually requires a medical or pharmacy background, and the job is in Munich.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4886,7 +4726,6 @@
   "last_seen": "2026-12-06",
   "location": "Köln",
   "reason": "Health data analysis matches her CHA indicator work, but it may require stronger technical skills (SQL/Python); Cologne is a moderate distance.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4907,7 +4746,6 @@
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
   "reason": "Medical controlling usually needs a clinical or coding background; her data skills only partially fit.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4928,7 +4766,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Requires medical assistant (MFA) training, which she lacks. It is also far from Frankfurt.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -4949,7 +4786,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires MFA vocational training, which she lacks.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -4970,7 +4806,6 @@
   "last_seen": "2026-12-06",
   "location": "Darmstadt",
   "reason": "This role requires MFA vocational training, which she lacks.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5007,7 +4842,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires an MFA qualification and is clinical work.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5044,7 +4878,6 @@
   "last_seen": "2026-12-06",
   "location": "Königstein im Taunus",
   "reason": "A hospital reception job is feasible, but it is far below her level and German-heavy.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5065,7 +4898,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Health reporting matches her CHA indicator analysis, and the MPH fits EG 13. The main risks are the location in Hannover and that German-language reports need C1 German.",
-  "score": 62,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -5086,7 +4918,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz am Rhein",
   "reason": "Automotive parts sales role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5107,7 +4938,6 @@
   "last_seen": "2026-12-06",
   "location": "Darmstadt",
   "reason": "Full-time BGM staff role at a nearby university fits her wellbeing and project skills; public-sector German expectations are the risk.",
-  "score": 76,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5128,7 +4958,6 @@
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
   "reason": "Hospital patient admin is close to home but is administrative, not public health, and needs strong German for patient contact and billing.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5149,7 +4978,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Coordinating practice placements and partner acquisition uses her stakeholder management skills, though from the title alone it is unclear whether it is health-related, and fluent German is likely needed.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5170,7 +4998,6 @@
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
   "reason": "Psychiatric social counselling links to her crisis counselling experience, but it likely requires a social work degree (Sozialarbeit/Sozialpädagogik) and fluent German for authorities.",
-  "score": 40,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5191,7 +5018,6 @@
   "last_seen": "2026-12-06",
   "location": "Heidelberg, Neckar",
   "reason": "This is global health project finance and controlling in Heidelberg. She has some grant and budget experience, but it is mainly a finance role.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5212,7 +5038,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Archive work at a forensic medicine institute is not related to her goals.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5233,7 +5058,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Clinical imaging technician role that requires medical-technical training.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5254,7 +5078,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Patient management is admin work in a health setting, so it is a possible entry point. However, it is patient-facing and German-heavy, and may require medical admin training.",
-  "score": 22,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5275,7 +5098,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Psychiatric social services link to her crisis counselling experience, but such roles usually require a German social work degree and fluent German.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5296,7 +5118,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires a specific psychomotor therapy (Motopädie) qualification she lacks, despite some overlap with health promotion.",
-  "score": 12,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5317,7 +5138,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Employee health benefits touches her workplace wellbeing experience. However, it is a lead-level, insurance-oriented role that likely needs benefits/broking expertise and German.",
-  "score": 42,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5338,7 +5158,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "The role requires a senior medical doctor.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5359,7 +5178,6 @@
   "last_seen": "2026-12-06",
   "location": "Königstein im Taunus",
   "reason": "This is a senior physician role.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5380,7 +5198,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Senior physician role requiring a medical licence.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5401,7 +5218,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Senior physician role requiring a medical specialist qualification.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5422,7 +5238,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Pipeline construction is a trade role she is not qualified for.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5443,7 +5258,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Parking garage property management role is unrelated.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5464,7 +5278,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Her coordination skills transfer partly, but facility site management is far from her goals.",
-  "score": 12,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5485,7 +5298,6 @@
   "last_seen": "2026-12-06",
   "location": "Darmstadt",
   "reason": "Her project coordination skills transfer, but this is a part-time admin role at a healthcare staffing firm, and German office communication is likely expected.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5522,7 +5334,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "The role connects to data and coordination, but likely requires research data management or IT expertise. It is based in Berlin.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -5543,7 +5354,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Banking operations role in finance, outside her field.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5580,7 +5390,6 @@
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
   "reason": "This role requires an orthoptist qualification, which she doesn't have.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5601,7 +5410,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This HR role at a fruit importer has little link to public health.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5622,7 +5430,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "An HR generalist role only loosely links to her employee wellbeing work. It likely expects HR training and fluent German.",
-  "score": 12,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5643,7 +5450,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Payroll administration is not a fit, even though the employer works in sport.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5728,7 +5534,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Teaching nursing requires a nursing background and nursing pedagogy qualification, which she lacks.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5925,7 +5730,6 @@
   "last_seen": "2026-12-06",
   "location": "Offenbach am Main",
   "reason": "Requires a physiotherapy licence she does not hold.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -5994,7 +5798,6 @@
   "last_seen": "2026-12-06",
   "location": "Neuss, North Rhine-Westphalia, Germany",
   "reason": "This is a marketing internship in Neuss. An internship in an unrelated field is not a fit.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -6047,7 +5850,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Partner coordination at a vocational training provider matches her stakeholder and partnership experience, but it is likely tied to nursing or care training and needs strong German.",
-  "score": 40,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6068,7 +5870,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is a senior IT role, which is outside her profile.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6105,7 +5906,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "AI/IT product role; not a fit with her background.",
-  "score": 6,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6126,7 +5926,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55116",
   "reason": "ServiceNow HR workflow product owner role that needs IT/platform expertise. This is not a fit for her profile.",
-  "score": 18,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -6195,7 +5994,6 @@
   "last_seen": "2026-12-06",
   "location": "Wiesbaden",
   "reason": "This is an IT support role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6216,7 +6014,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is a project assistant role, which uses her coordination skills but sits below her level. It is a German federal administration role in Bonn.",
-  "score": 42,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -6237,7 +6034,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Bridge engineering role; requires a civil engineering degree she does not have.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6258,7 +6054,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Electrical engineering role, which is not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6279,7 +6074,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Electrical engineering role; not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6300,7 +6094,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Neighbourhood development coordination draws on her community coalition and project coordination skills. Risks are the Stuttgart-area location and German-heavy stakeholder work.",
-  "score": 50,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -6321,7 +6114,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Bridge construction project lead is an engineering role.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6342,7 +6134,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Engineering development project lead in aerospace, outside her field.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6363,7 +6154,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Infrastructure project management is an engineering-adjacent field she has no background in.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6384,7 +6174,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Dental prophylaxis assistant role requiring dental training.",
-  "score": 4,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6405,7 +6194,6 @@
   "last_seen": "2026-12-06",
   "location": "Berlin",
   "reason": "This is industrial public affairs in Berlin, unrelated to her background.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6426,7 +6214,6 @@
   "last_seen": "2026-12-06",
   "location": "Hamburg",
   "reason": "This is corporate public affairs in Hamburg, so there is no health link.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6447,7 +6234,6 @@
   "last_seen": "2026-12-06",
   "location": "Bad Homburg vor der Höhe",
   "reason": "International school in Bad Homburg, so an English-speaking environment is likely. 'Fachkraft' usually implies a formal childcare qualification.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6468,7 +6254,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Kita educator roles fit her transitional track, but 'Fachkraft' likely requires the state-recognised Erzieherin qualification she doesn't have; the German-language church Kita is a further hurdle.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6489,7 +6274,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
   "reason": "Bilingual Phorms after-school assistant role, often open without Erzieher certification, where her native English helps. The role is part-time and unrelated to public health.",
-  "score": 58,
   "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
@@ -6510,7 +6294,6 @@
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
   "reason": "QC lab analytics role; not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
@@ -6547,7 +6330,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "An insurance sales role that requires a sales qualification she lacks; sales is excluded in her profile.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6632,7 +6414,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires French, and recruiting is unrelated to her background.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6653,7 +6434,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Paralegal role requiring legal training and fluent German.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6674,7 +6454,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is a senior internal audit lead in German public administration and not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6695,7 +6474,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Health management officer role fits her BGM-type experience; Wetzlar is commutable but farther, and the agency posting is vague.",
-  "score": 65,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6716,7 +6494,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "BGM officer in Frankfurt directly matches her employee wellbeing events and project coordination; good German is the main risk.",
-  "score": 78,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6737,7 +6514,6 @@
   "last_seen": "2026-12-06",
   "location": "Berlin",
   "reason": "Health care delivery concepts policy role fits her MPH, but the pharmacy association likely wants a pharmacist and fluent German; Berlin.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6758,7 +6534,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is health administration work in Weimar, likely with a regulatory focus. It is far away and German-heavy.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -6779,7 +6554,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is health care quality policy, which is relevant to an MPH. It likely needs knowledge of the German health system and strong German, and it is in Berlin.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -6800,7 +6574,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz am Rhein",
   "reason": "Delivering prevention trainings (likely abuse prevention) fits her training and community work experience. Main risks are that training must be given in fluent German and church affiliation may be expected; topic is unclear without the full text.",
-  "score": 55,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -6821,7 +6594,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Electrical engineering research role, not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -6842,7 +6614,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "PhD role in electron microscopy, unrelated to her background.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -6863,7 +6634,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Engineering PhD role, not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -6884,7 +6654,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Engineering role, not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7065,7 +6834,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Robotics/AI research role, not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7118,7 +6886,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is an engineering or materials science doctoral position, which is not relevant to her.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7171,7 +6938,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Order processing clerk role, which is unrelated to her experience.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7192,7 +6958,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Logistics dispatch role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7213,7 +6978,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Dispatch work at a document destruction company is unrelated to her experience.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7234,7 +6998,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Invoicing in a container service company is unrelated to her experience.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7255,7 +7018,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Social benefits administration far away; it needs administrative training and fluent German.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7276,7 +7038,6 @@
   "last_seen": "2026-12-06",
   "location": "Oberursel (Taunus)",
   "reason": "Administrative work at an adult education centre is near her teaching interests and could open doors to English teaching. The main risk is that German admin work needs strong German.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7297,7 +7058,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Generic customer service clerk role through an agency. It has no link to her health background.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7318,7 +7078,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Operational purchasing clerk role that is unrelated to her experience.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7339,7 +7098,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Legal objection processing at an insurer requires administrative training and fluent German.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7376,7 +7134,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Health promotion caseworker role fits her health promotion program experience well. However, Zwickau is far away and German-language administration is a big hurdle.",
-  "score": 55,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7397,7 +7154,6 @@
   "last_seen": "2026-12-06",
   "location": "Ulm, Donau",
   "reason": "This is a public health role, but in Bundeswehr administration in distant Ulm. It needs fluent German and possibly German citizenship.",
-  "score": 40,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7418,7 +7174,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "The public health title is a match, but the Bundeswehr administration context likely requires fluent German and possibly German citizenship. Ulm is moderately far.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7439,7 +7194,6 @@
   "last_seen": "2026-12-06",
   "location": "Schwäbisch Gmünd",
   "reason": "Generic administrative clerk role at an agricultural agency, far away; the nutrition link is unclear and German administration needs fluency.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7460,7 +7214,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This duplicates the Münster administrative role, which is likely nursing-oriented and far away.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7481,7 +7234,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is environmental hygiene and water regulation work, which is not her field. It is a German ministry role in Saarland.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7502,7 +7254,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Dental specialist role, not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7523,7 +7274,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Leadership of a pediatric medical service, which likely requires a physician. Not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7560,7 +7310,6 @@
   "last_seen": "2026-12-06",
   "location": "2 Locations, Hamburg, Germany",
   "reason": "This is a sales leadership role in cardiology devices, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -7581,7 +7330,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "B2B sales role, which is on her not-a-fit list.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7602,7 +7350,6 @@
   "last_seen": "2026-12-06",
   "location": "Griesheim, Hessen",
   "reason": "This is a sales operations role in life sciences, outside her targets despite her biology degree.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7687,7 +7434,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is administrative casework likely aimed at health or nursing degree holders. It is also far away and requires German-language administrative work.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -7708,7 +7454,6 @@
   "last_seen": "2026-12-06",
   "location": "3 Locations",
   "reason": "This senior EP clinical role requires cardiology lab experience she lacks.",
-  "score": 4,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -7729,7 +7474,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Financial regulatory consulting; requires a finance background she does not have.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7750,7 +7494,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Finance accounting consulting, which is not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7771,7 +7514,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "This is a senior PR agency communications role, unrelated to her public health background.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7808,7 +7550,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Anti-money-laundering compliance role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7829,7 +7570,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Forensic consulting role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7866,7 +7606,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "IT/M&A consulting is outside her field.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7887,7 +7626,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Senior IT/CRM consulting, which is not a fit.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7908,7 +7646,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Finance transaction role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -7929,7 +7666,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Senior transaction and legal advisory work is unrelated to her background.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8030,7 +7766,6 @@
   "last_seen": "2026-12-06",
   "location": "Aachen, North Rhine-Westphalia, Germany",
   "reason": "This is a field service technician role, which is technical and not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -8067,7 +7802,6 @@
   "last_seen": "2026-12-06",
   "location": "Hanau",
   "reason": "This is a senior operations/IT consulting role, not related to her experience.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8104,7 +7838,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Senior labour law and HR role that needs expertise and German she lacks.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8125,7 +7858,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Senior IT strategy role, which is not a fit.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8146,7 +7878,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Senior finance consulting role, which is not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8167,7 +7898,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Senior finance compliance tech role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8204,7 +7934,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Senior forensic data analytics in financial services; finance domain and seniority don't match her public health background.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8225,7 +7954,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Senior forensic finance role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8246,7 +7974,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Payment fraud role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8283,7 +8010,6 @@
   "last_seen": "2026-12-06",
   "location": "Dortmund",
   "reason": "This is a senior industrial affairs role, which is not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8384,7 +8110,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Senior IT security project management, outside her domain and seniority.",
-  "score": 6,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8469,7 +8194,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Leadership role in Cottbus, likely needing a medical or administrative background. It is also far away.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -8490,7 +8214,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55116 +1 more…",
   "reason": "IT/AI platform role; not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -8527,7 +8250,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Construction site safety role, likely requiring safety certifications she lacks.",
-  "score": 4,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8548,7 +8270,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Security guard minijob, unrelated to her profile.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8569,7 +8290,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Property security role, unrelated to her experience.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8590,7 +8310,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Security control-room job; not a fit.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8611,7 +8330,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Security guard role, unrelated to her experience.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8648,7 +8366,6 @@
   "last_seen": "2026-12-06",
   "location": "Neu-Isenburg",
   "reason": "Municipal social work is near her community health work, but it likely requires a German-recognised social work degree and C1 German.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8669,7 +8386,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Community children's work is close to her community engagement, but it requires a social work degree and strong German.",
-  "score": 28,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8690,7 +8406,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Social work with women and children fits her crisis counselling (including interpersonal violence) and community work. The main risk is that it likely requires a German state-recognised social work degree and fluent German.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8711,7 +8426,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Social counselling fits her counselling experience, but the role is unclear and likely needs a social work qualification. The employer looks like a physiotherapy practice, which adds doubt.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8732,7 +8446,6 @@
   "last_seen": "2026-12-06",
   "location": "Hofheim am Taunus",
   "reason": "Requires a pedagogical qualification (Sozialpädagoge, Erzieherin or Heilpädagoge) that she doesn't have.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8753,7 +8466,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Social work with Caritas connects to her counselling and community work and her existing Caritas link. However, it likely requires a German social pedagogy degree and fluent German.",
-  "score": 40,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8774,7 +8486,6 @@
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
   "reason": "She has data skills, but this is GxP quality and data governance in pharma QA, which she lacks experience in.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
@@ -8811,7 +8522,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Health-related, but likely requires a sports science or sports therapy degree she does not have.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8832,7 +8542,6 @@
   "last_seen": "2026-12-06",
   "location": "Eschborn, Taunus",
   "reason": "Banking sales role; not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8853,7 +8562,6 @@
   "last_seen": "2026-12-06",
   "location": "6 Locations",
   "reason": "A senior MSL role usually requires an MD, PharmD or PhD plus oncology expertise. She lacks these.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -8874,7 +8582,6 @@
   "last_seen": "2026-12-06",
   "location": "2 Locations",
   "reason": "An MSL role in haematology usually requires an MD, PharmD or PhD. It is also far from Frankfurt.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -8895,7 +8602,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Generic Gesundheitsamt position in Bremerhaven, far from Frankfurt; the role is unclear from the title. Public administration likely needs fluent German.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -8916,7 +8622,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Unspecified municipal job in Bremerhaven, far away. There is no clear public health link.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -8937,7 +8642,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires an occupational medicine physician.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8958,7 +8662,6 @@
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
   "reason": "This is a nursing leadership role.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -8979,7 +8682,6 @@
   "last_seen": "2026-12-06",
   "location": "Langen (Hessen)",
   "reason": "This is a nursing leadership role and requires a nursing qualification.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9000,7 +8702,6 @@
   "last_seen": "2026-12-06",
   "location": "Königstein im Taunus",
   "reason": "Nursing leadership role requiring a nursing qualification.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9021,7 +8722,6 @@
   "last_seen": "2026-12-06",
   "location": "Berlin",
   "reason": "Deputy institute director is too senior and probably requires a PhD/MD.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9042,7 +8742,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Workplace health management (BGM) fits her employee wellbeing program experience. The risks are the deputy-lead seniority, the distance to Duisburg and the city-administration German.",
-  "score": 50,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -9095,7 +8794,6 @@
   "last_seen": "2026-12-06",
   "location": "9 Locations",
   "reason": "This is a medtech sales account role with no public health link. Sales is outside her targets.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -9148,7 +8846,6 @@
   "last_seen": "2026-12-06",
   "location": "Bad Homburg vor der Höhe",
   "reason": "Street inspection is not relevant to her experience.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9185,7 +8882,6 @@
   "last_seen": "2026-12-06",
   "location": "München",
   "reason": "This is a student assistant job in Munich, and she is not a student.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9206,7 +8902,6 @@
   "last_seen": "2026-12-06",
   "location": "Hamburg",
   "reason": "Student assistant job requiring enrolment; not applicable.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9227,7 +8922,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Clinical study assistance loosely connects to her MPH and biology degree, but it usually requires a nursing or MFA qualification and fluent German.",
-  "score": 25,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9248,7 +8942,6 @@
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
   "reason": "Supply chain project lead; logistics is outside her profile despite her project coordination skills.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
@@ -9285,7 +8978,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "An IT systems role, which is not a fit.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9306,7 +8998,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Facility management assistant role is unrelated.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9327,7 +9018,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Telecom admin assistant role that is unrelated to her field and likely needs good German.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9348,7 +9038,6 @@
   "last_seen": "2026-12-06",
   "location": "Köln",
   "reason": "Team lead in medical operations likely needs a clinical or pharma operations background; unclear and in Cologne.",
-  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9369,7 +9058,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "HR recruiting team lead in Langen, which is close by. However, it is an HR leadership role outside her field.",
-  "score": 12,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -9390,7 +9078,6 @@
   "last_seen": "2026-12-06",
   "location": "Hannover",
   "reason": "Team lead for insurer contract management in Hannover; contract/payer expertise and fluent German needed, far from Frankfurt.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9427,7 +9114,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Technical vehicle and equipment servicing is unrelated to her background.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9448,7 +9134,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Construction scheduling role that is unrelated to her profile.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9517,7 +9202,6 @@
   "last_seen": "2026-12-06",
   "location": "Location: Multiple locations",
   "reason": "Entry-level pharma trainee programme, so her MPH could count. The risks are the sales/marketing focus and the likely need for fluent German.",
-  "score": 40,
   "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
@@ -9538,7 +9222,6 @@
   "last_seen": "2026-12-06",
   "location": "Wien",
   "reason": "Stadium catering supervisor in Vienna; unrelated to her experience.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9559,7 +9242,6 @@
   "last_seen": "2026-12-06",
   "location": "Duelmen, Germany, 6 Locations",
   "reason": "This is a cardiac imaging sales and clinical role. She lacks the required background.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -9580,7 +9262,6 @@
   "last_seen": "2026-12-06",
   "location": "15 Locations",
   "reason": "This clinical ultrasound role in France does not fit her qualifications or location.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -9601,7 +9282,6 @@
   "last_seen": "2026-12-06",
   "location": "Berlin, Germany",
   "reason": "This clinical device specialist role in Berlin requires sonography expertise she lacks.",
-  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -9622,7 +9302,6 @@
   "last_seen": "2026-12-06",
   "location": "2 Locations",
   "reason": "This is a clinical ultrasound specialist role in Italy. It needs clinical or sonography skills she lacks.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -9643,7 +9322,6 @@
   "last_seen": "2026-12-06",
   "location": "2 Locations",
   "reason": "This clinical ultrasound role in Sweden does not fit her qualifications or location.",
-  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -9664,7 +9342,6 @@
   "last_seen": "2026-12-06",
   "location": "2 Locations, Norderstedt, Schleswig-Holstein, Germany",
   "reason": "A senior business process role with no apparent health promotion or data-insight focus. Details are unclear from the title alone.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -9685,7 +9362,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main, Steinbach (Taunus)",
   "reason": "Retail sales is not a fit.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9754,7 +9430,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires a full German law qualification, which she does not have.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9855,7 +9530,6 @@
   "last_seen": "2026-12-06",
   "location": "Neu-Isenburg",
   "reason": "Driving cash transports is logistics and not a fit.",
-  "score": 0,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9876,7 +9550,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Counselling centre against sexual violence links to her crisis counselling with interpersonal violence. The listing gives no specific role, and such posts usually require a social work degree and fluent German.",
-  "score": 42,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9897,7 +9570,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "IT role, which is not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -9950,7 +9622,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is a lab or virology resistance analysis role, which needs skills she lacks.",
-  "score": 20,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -9971,7 +9642,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "The EU health survey (EHIS) project fits her MPH and health indicator analysis, and the international setting may allow English. The risks are the Berlin location and possibly stronger statistics requirements.",
-  "score": 68,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -10024,7 +9694,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires a psychology degree, which she does not have despite her MPH.",
-  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -10045,7 +9714,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Audiological acoustics needs an engineering or physics background she does not have.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -10066,7 +9734,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "A generic research associate post could involve health data analysis that matches her MPH, but the department and requirements are unknown. It may need a specific discipline or PhD track.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -10087,7 +9754,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is a generic RKI scientific role whose topic is unknown; it is worth checking against her epidemiology and public health background. It is likely in Berlin.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -10108,7 +9774,6 @@
   "last_seen": "2026-12-06",
   "location": "Dresden",
   "reason": "Scientific project coordination suits her coordination skills, but Dresden is far away and the topic is unknown.",
-  "score": 45,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -10129,7 +9794,6 @@
   "last_seen": "2026-12-06",
   "location": "Bielefeld",
   "reason": "This research post in environmental health matches her MPH, but Bielefeld is far away and it may be a PhD-track position.",
-  "score": 40,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -10150,7 +9814,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "The title is vague, so the topic is unclear. It is part-time in Bavaria and may be lab or food safety work.",
-  "score": 35,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -10187,7 +9850,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is a qualification position, essentially a PhD-track role, in Berlin. It is not her goal.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -10208,7 +9870,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "This is an unspecified academic role, likely research or PhD-oriented. Bielefeld is also far away.",
-  "score": 30,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -10229,7 +9890,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "BIÖG is a target employer, and its health promotion focus fits her well, though the topic is unclear from the title. The risks are the Cologne location and the need for German at C1.",
-  "score": 62,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -10250,7 +9910,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Dentist role, not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -10271,7 +9930,6 @@
   "last_seen": "2026-12-06",
   "location": "",
   "reason": "Dentist role, not a fit.",
-  "score": 1,
   "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
@@ -10340,7 +9998,6 @@
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "reason": "Requires vocational training as a medical assistant (MFA), which she lacks.",
-  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
@@ -10425,7 +10082,6 @@
   "last_seen": "2026-12-06",
   "location": "Hofheim am Taunus",
   "reason": "This is a physician leadership role.",
-  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"

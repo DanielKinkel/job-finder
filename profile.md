@@ -1,8 +1,8 @@
 # Candidate profile (used for scoring)
 
 ## Situation
-- Native English speaker, German at B2 level (improving). Lives near Frankfurt / Offenbach (Hesse).
-- Relocated to Germany in 2025. Prefers Frankfurt / Rhine-Main; open to further away for strong matches.
+- Native English speaker, German at C1 level. Lives near Frankfurt / Offenbach (Hesse).
+- Relocated to Germany in 2025. Driving licence class B. US degrees have a ZAB evaluation (Zeugnisbewertung). Prefers Frankfurt / Rhine-Main; open to further away for strong matches.
 
 ## Track 1 – primary goal: public health
 Public health professional (MPH) with experience in project coordination, stakeholder management,
@@ -33,7 +33,7 @@ municipalities or districts, workplace health management (BGM), health reporting
 roles, NGOs and public institutions (RKI, BIÖG, WHO, EMBL, GIZ), entry roles in pharma or health data
 companies (IQVIA, Bayer, Sanofi, J&J, BioNTech), public health consulting.
 
-## Track 2 – transitional roles workable with B2 German
+## Track 2 – transitional roles workable without native German
 - English teacher (schools, language schools, adult education, freelance)
 - Kita / international schools / bilingual daycare (educational staff; note when a formal
   "staatlich anerkannte Erzieherin" qualification is required – she does not have it)
