@@ -5,14 +5,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Empty posting with no information to judge.",
+  "score": 0,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208774854-S"
  },
  "727 b mitarbeiter revision": {
@@ -21,14 +26,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An internal audit role, likely in public administration or finance, which is not a fit.",
+  "score": 4,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "727/B - Mitarbeiter Revision (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20079-l92Lu3Gv-S"
  },
  "761 b cito plattform entwickler": {
@@ -53,14 +63,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
+  "reason": "This is a student thesis in lab automation. Not relevant to her.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "Abschlussarbeit Entwicklung eines KI-Workflows für Laborautomation (m/w/d)",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-Abschlussarbeit-Entwicklung-eines-KI-Workflows-f%C3%BCr-Laborautomation-%28mwd%29-RP-55131/1460612733/"
  },
  "abteilungsleitung gesundheitsförderung prävention|landeshauptstadt dresden": {
@@ -69,14 +84,19 @@
   "employer": "Landeshauptstadt Dresden",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "The health promotion topic fits her well, but this is a department head role that is too senior. It is also in Dresden and needs fluent German.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Abteilungsleitung Gesundheitsförderung/Prävention (m/w/d)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1514166.html"
  },
  "account manager im innendienst": {
@@ -249,14 +269,19 @@
   "employer": "Landesbetrieb Bau und Immobilien Hessen (LBIH) - Neubauleitung des …",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Architecture/engineering role, not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Architekt / Bauingenieur (m/w/d) als Projektleitung",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1517355.html"
  },
  "arzt": {
@@ -355,14 +380,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Physician role; she is not a medical doctor.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Assistenzarzt/Facharzt (w/m/d) mit Zusatzbezeichnung Notfallmedizin auf Abruf - Medizinische Klinik",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2353094-S"
  },
  "assistenzarzt für arbeitsmedizin": {
@@ -392,14 +422,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Physician role; she is not a medical doctor.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Assistenzarzt (w/m/d) Neurologie",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2327104-S"
  },
  "assistenzärztin assistenzarzt in weiterbildung gefäß und endovaskularchirurgie": {
@@ -658,14 +693,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Investment finance role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Associate (m/w/d) Investment Office",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-8f3d67937b9a45ef974-S"
  },
  "außendienstmitarbeiter mikrobiom therapien aa607 01": {
@@ -732,14 +772,19 @@
   "employer": "Sanofi",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
+  "reason": "Lab science role, and VIE contracts are for young French nationals. Not a fit.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
   ],
   "status_hint": "new",
   "title": "Bench Scientist - Mass Spectrometry - VIE Contract",
+  "track": "none",
   "url": "https://jobs.sanofi.com/en/job/frankfurt-am-main/bench-scientist-mass-spectrometry-vie-contract/2649/47196435264"
  },
  "berater ai security": {
@@ -785,14 +830,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Nursing leadership role, not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Bereichsleitung (m/w/d) Pflege- und Funktionsdienst",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2384889-S"
  },
  "betrieblicher gesundheitsmanager": {
@@ -843,14 +893,19 @@
   "employer": "Sanofi",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
+  "reason": "Electrical engineering role; not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
   ],
   "status_hint": "new",
   "title": "Betriebsingenieur*in Elektrotechnik / TGA",
+  "track": "none",
   "url": "https://jobs.sanofi.com/en/job/frankfurt-am-main/betriebsingenieur-in-elektrotechnik-tga/2649/47009858304"
  },
  "bilanzbuchhalter": {
@@ -896,14 +951,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A construction/BIM engineering role, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "BIM-Manager:in (m/w/d) für die Standorte Köln, Stuttgart oder Frankfurt",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-836-S"
  },
  "bioinformatiker in mit programmiererfahrung für virale und bakterielle genomanalysen|bayerisches landesamt für gesundheit und": {
@@ -912,14 +972,19 @@
   "employer": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is a bioinformatics and programming role, which is not a fit.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Bioinformatiker/-in (m/w/d) mit Programmiererfahrung für virale und bakterielle Genomanalysen",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1514479.html"
  },
  "buchhaltung sozialwirtschaft": {
@@ -992,14 +1057,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires French, which is not in her profile.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Call Center Agent Französisch (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-8J95AL8RSJMGOSWM-S"
  },
  "cargo operator": {
@@ -1040,14 +1110,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An IT sales role targeting federal agencies, which is not a fit.",
+  "score": 4,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Client Executive (m/w/d) Zivile Bundesbehörden",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003897033-S"
  },
  "cloud administrator fokus netzwerk": {
@@ -1104,14 +1179,19 @@
   "employer": "Sanofi",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
+  "reason": "Pharma compliance specialist; her grant compliance experience is only a weak link and the role likely needs legal/compliance background.",
+  "score": 28,
+  "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
   ],
   "status_hint": "new",
   "title": "Compliance Specialist (all genders) - 2 Jahre befristet",
+  "track": "none",
   "url": "https://jobs.sanofi.com/en/job/frankfurt-am-main/compliance-specialist-all-genders-2-jahre-befristet/2649/47160912384"
  },
  "configuration manager avionik systeme ref f 9779": {
@@ -1120,14 +1200,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Avionics engineering role, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Configuration Manager Avionik Systeme | M/W/D – Ref: F-9779",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002637460-S"
  },
  "consultant commodity trading risk management": {
@@ -1136,14 +1221,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A finance/trading consulting role, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Commodity Trading & Risk Management (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961086-S"
  },
  "consultant cyber security financial services": {
@@ -1152,14 +1242,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Cybersecurity role in financial services, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Cyber Security (Financial Services) (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1422711-3-S"
  },
  "consultant digitalisierungsprojekte public sector": {
@@ -1189,14 +1284,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An infrastructure/construction consulting role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Infrastruktur- und Großbauprojekte (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961018-S"
  },
  "consultant public health": {
@@ -1300,14 +1400,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Treasury and accounting consulting is finance, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Treasury Risk & Accounting Advice (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986961100-S"
  },
  "consultant valuation modeling analytics": {
@@ -1316,14 +1421,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Finance valuation consulting; no link to her public health background.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Valuation, Modeling & Analytics (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960646-S"
  },
  "cqv project lead|sanofi": {
@@ -1332,14 +1442,19 @@
   "employer": "Sanofi",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
+  "reason": "Commissioning and qualification engineering; not a fit.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
   ],
   "status_hint": "new",
   "title": "CQV Project Lead (all genders)",
+  "track": "none",
   "url": "https://jobs.sanofi.com/en/job/frankfurt-am-main/cqv-project-lead-all-genders/2649/46880988224"
  },
  "customer service mitarbeiter import": {
@@ -1348,14 +1463,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Import customer service sits in logistics and has no link to health.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Customer Service Mitarbeiter Import (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-7HYW9HUUIOXKGEUG-S"
  },
  "customer service supervisor": {
@@ -1364,14 +1484,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A customer service lead role; there is no health link and German is probably required.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Customer Service Supervisor (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-KSF2DD7JZ6KKX4ZT-S"
  },
  "das knospe lerncenter team in wiesbaden sucht verstärkung": {
@@ -1380,14 +1505,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Likely a tutoring/learning center in Wiesbaden (Rhine-Main), where English tutoring could fit her teaching track. The role details are unclear and German tutoring may be expected.",
+  "score": 45,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Das Knospe-Lerncenter Team in Wiesbaden sucht Verstärkung!",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001754571-S"
  },
  "data science application engineer für den standort wedel oder steinbach": {
@@ -1428,14 +1558,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Her experience delivering trainings is somewhat relevant. Writing German e-learning content likely needs fluent German, and the subject area is unclear.",
+  "score": 35,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Digital Learning Creator (m/w/d) für Redaktion, KI & E-Learning",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004067390-S"
  },
  "digitalisierungsmanagerin digitalisierungsmanager entgeltgruppe 12 tv entgo drv": {
@@ -1721,14 +1856,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Hospital coding and billing role that usually requires a nursing or medical coding background.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "DRG-Manager (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2353066-S"
  },
  "dws sales specialist pension solutions": {
@@ -1737,14 +1877,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Pension sales at an asset manager; finance and sales are not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "DWS - Sales Specialist (Pension Solutions) (m/f/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208451455-S"
  },
  "early childhood educator with excellent english skills": {
@@ -1753,14 +1898,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An English-focused early childhood role matches her bilingual Kita track, and her native English is an asset. The main risk is that a staatlich anerkannte Erzieherin qualification may be required; the location is unknown.",
+  "score": 55,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Early Childhood Educator (m/f/d) with Excellent English Skills",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003580203-S"
  },
  "einrichtungsleitung hessen 34 65": {
@@ -1811,14 +1961,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Technical assembly and testing role, which is not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Einzelgerätemonteur / Einzelgeräteprüfer | M/W/D – Ref: F-11694",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003859830-S"
  },
  "elektroinstallateur elektroniker als servicetechniker im bereich e mobility": {
@@ -1880,14 +2035,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "English teaching suits her as a native speaker and fits Track 2. Employer and location are unknown, so check the region.",
+  "score": 62,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Englischlehrer für Kinder und Jugendliche (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1201982629-S"
  },
  "englischsprachige pädagogische fachkraft": {
@@ -1896,14 +2056,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An English-speaking role at a bilingual daycare suits her native English. The risk is that 'Fachkraft' usually implies a recognised pedagogical qualification; location is unknown.",
+  "score": 48,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Englischsprachige pädagogische Fachkraft (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003269543-S"
  },
  "erasmus frankfurter stadtschule vacancies page|erasmus": {
@@ -2009,14 +2174,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Very likely requires the state-recognised Erzieher qualification, which she lacks, plus fluent German. Location is unknown.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Erzieher (m/w/d) im Kindergarten",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003835992-S"
  },
  "erzieher teilzeit vollzeit dreieich kindergarten|phorms": {
@@ -2057,14 +2227,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Probably requires the Erzieher qualification or a pedagogy degree, which she lacks. Location is unknown.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "ErzieherInnen und PädagogInnen (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206965269-S"
  },
  "executive assistant to chief executive officer|biontech": {
@@ -2295,14 +2470,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Physician role; she is not a medical doctor.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Facharzt (w/m/d) für Allgemeinmedizin oder hausärztlich tätigen Facharzt (w/m/d) für Innere Medizin",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2342206-S"
  },
  "facharzt für arbeitsmedizin": {
@@ -2348,14 +2528,19 @@
   "employer": "Landkreis Mecklenburgische Seenplatte",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Pediatrician role, not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Facharzt für Kinder- und Jugendmedizin (w/m/d)",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1512140.html"
  },
  "facharzt hals nasen ohrenheilkunde": {
@@ -2427,14 +2612,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Specialist physician role, not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Facharzt (m/w/d) Psychiatrie / Psychotherapie",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14977-k62635.1771-S"
  },
  "fachberater in sprache|kreis höxter der landrat": {
@@ -2443,14 +2633,19 @@
   "employer": "Kreis Höxter - Der Landrat",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Likely language-development advisor for German-language Kitas, so it needs a pedagogical qualification and fluent German. It is also far away.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Fachberater/in Sprache (m/w/d)",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2024/07/1160337.html"
  },
  "fachbereichsleitung öffentlicher gesundheitsdienst|landeshauptstadt potsdam": {
@@ -2459,14 +2654,19 @@
   "employer": "Landeshauptstadt Potsdam",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is senior leadership of a whole public health department, likely requiring a physician or long German administrative experience. It is also far away.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Fachbereichsleitung (m/w/d) Öffentlicher Gesundheitsdienst",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1518121.html"
  },
  "fachdienstleitung des kinder und jugendärztlichen dienstes|landkreis nienburg weser": {
@@ -2475,14 +2675,19 @@
   "employer": "Landkreis Nienburg/Weser",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Physician leadership role, not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Fachdienstleitung (m/w/d) des Kinder- und Jugendärztlichen Dienstes",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/nolis/2026/11/ee105bab-ee53-4c34-a395-0f2bd0139f32.html"
  },
  "fachkraft für arbeitssicherheit sifa job id 2026 1333": {
@@ -2512,14 +2717,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Specialist nursing role, not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Fachpflegekraft (w/m/d) Intensivpflege und Anästhesie",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2266787-S"
  },
  "fachreferent rehabilitation": {
@@ -2549,14 +2759,19 @@
   "employer": "Thüringer Landesverwaltungsamt",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "The role covers licensing administration for health professions, which probably needs German legal or administrative training. It is also far away in Weimar.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Fachreferenten/innen (m/w/d) im Referat 321 - Berufe des Gesundheitswesens, Landesprüfungsamt am Dienstort Weimar …",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1518234.html"
  },
  "fachärzt für innere medizin allgemeinmedizin oder öffentliches gesundheitswesen mit klinis|landeshauptstadt düsseldorf": {
@@ -2645,14 +2860,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A technical application/sales role, likely in instruments or engineering, which does not fit.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Field Application(s) Manager (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004036854-S"
  },
  "finanz manager": {
@@ -2783,14 +3003,19 @@
   "employer": "Regierung von Niederbayern",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Coordinating a regional health network closely matches her CHIP coalition work. However, it is in rural Lower Bavaria, far from Frankfurt, and needs fluent German for local networking.",
+  "score": 55,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Geschäftsstellenleitung (m/w/d) für die Gesundheitsregionplus Landkreis Freyung-Grafenau",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517685.html"
  },
  "gesundheits und krankenpfleger für unsere geriatrische tagesklinik": {
@@ -2873,14 +3098,19 @@
   "employer": "Rheingau-Taunus-Kreis",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Municipal health coordination in Rhine-Main matches her CHA/CHIP planning and stakeholder coalition work almost exactly. The main risk is that district administration will expect near-fluent German.",
+  "score": 85,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Gesundheitskoordination (m/w/d)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1510517.html"
  },
  "gesundheitsmanager": {
@@ -2931,14 +3161,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An English-friendly HR mobility role, but it requires immigration and payroll expertise she lacks.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Global Mobility Specialist (m/w/d) – Center of Expertise (CoE) Europe",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002133238-S"
  },
  "grant writer in bioengineering|helmholtz zentrum münchen deutsches fors": {
@@ -2947,14 +3182,19 @@
   "employer": "Helmholtz Zentrum München, Deutsches Forschungszentrum für Gesundheit und …",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Her grant compliance experience and native English help here. However, the bioengineering field and the Munich location are weak links.",
+  "score": 40,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Grant Writer (f/m/x) in Bioengineering",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516089.html"
  },
  "gruppenleitung universitäres herz und gefäßzentrum": {
@@ -3058,14 +3298,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires a Heilerziehungspfleger qualification, which she does not have.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Heilerziehungspfleger (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2353269-S"
  },
  "hr generalist": {
@@ -3074,14 +3319,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "There is some overlap with her employee engagement and wellbeing event work. However, she has no HR or labour-law background, and German is likely needed.",
+  "score": 28,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "HR Generalist (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13319-901383/1_6426CS-S"
  },
  "hr manager": {
@@ -3106,14 +3356,19 @@
   "employer": "Sanofi",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
+  "reason": "Engineering role; not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
   ],
   "status_hint": "new",
   "title": "HVAC Betriebsingenieur*in",
+  "track": "none",
   "url": "https://jobs.sanofi.com/en/job/frankfurt-am-main/hvac-betriebsingenieur-in/2649/47290479616"
  },
  "hygienekontrolleur oder hygienefachkraft|stadt neumünster": {
@@ -3122,14 +3377,19 @@
   "employer": "Stadt Neumünster",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires hygiene inspector training, which she lacks, and the job is far away.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Hygienekontrolleur*in oder Hygienefachkraft",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2023/08/1009094.html"
  },
  "industrie versicherungsmakler he": {
@@ -3207,14 +3467,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Finance and controlling role, unrelated to her experience.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Investment- und Risikocontroller (m/w/d) illiquider Kapitalanlagen mit Fokus auf Immobilien",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19301-988393795-S"
  },
  "it entwicklerin it entwickler für meteorologische anwendungen": {
@@ -3308,14 +3573,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An accounting and capital markets consulting role that requires a finance background.",
+  "score": 4,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Junior Consultant Accounting- und Kapitalmarktberatung (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988203839-S"
  },
  "junior consultant audit": {
@@ -3324,14 +3594,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Audit role that requires an accounting background she lacks.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Junior Consultant Audit (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984518608-S"
  },
  "junior consultant tax global mobility": {
@@ -3356,14 +3631,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Assistant role at an international firm where English may help, and it uses her coordination skills. It does not advance her health career, and the employer is unknown.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Junior Partner Assistant internationales renommiertes Unternehmen",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001200254-S"
  },
  "junior sales manager junior sales engineer verschiedene standorte": {
@@ -3483,14 +3763,19 @@
   "employer": "Landkreis Börde",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Physician role, not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Kinder- und Jugendarzt (m/w/d)",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/03/1422371.html"
  },
  "kinderpflegerinnen und sozialassistentinnen": {
@@ -3499,14 +3784,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires a Kinderpfleger/Sozialassistent qualification she does not have. Location is unknown.",
+  "score": 22,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "KinderpflegerInnen und SozialassistentInnen (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206965341-S"
  },
  "koordinator betriebliches gesundheitsmanagement bgm": {
@@ -3594,14 +3884,19 @@
   "employer": "Helmholtz Zentrum München, Deutsches Forschungszentrum für Gesundheit und …",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is a lab technician role, which she is not qualified for.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Lab Technician - Type 1 Diabetes (f/m/x)",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516091.html"
  },
  "leadership traineeprogramm für ingenieure befristet für 24 monate|sanofi": {
@@ -3626,14 +3921,19 @@
   "employer": "Sanofi",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
+  "reason": "Trainee programme for natural scientists, and her biology BSc partly fits. It is likely production-focused and needs fluent German.",
+  "score": 35,
+  "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
   ],
   "status_hint": "new",
   "title": "Leadership Traineeprogramm für Naturwissenschaftler (all genders) - befristet für 24 Monate",
+  "track": "none",
   "url": "https://jobs.sanofi.com/en/job/frankfurt-am-main/leadership-traineeprogramm-fur-naturwissenschaftler-all-genders-befristet-fur-24-monate/2649/47166505664"
  },
  "legal counsel": {
@@ -3759,14 +4059,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires an Erzieherin qualification plus teaching experience, which she lacks. Details and location are unclear.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Lernbegleitung/Lehrkraft (TZ) für frühkindliche Pädagogik / Erzieherin mit Lehrerfahrung ab 1.1.2027",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003957973-S"
  },
  "logistikkraft ref f 10073": {
@@ -3775,14 +4080,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Logistics worker role, which is not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Logistikkraft | M/W/D – Ref: F-10073",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002637502-S"
  },
  "lohn und gehaltsbuchhalter in personalvermittlung": {
@@ -3812,14 +4122,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Financial controlling role, which is not a fit despite the data aspect.",
+  "score": 4,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Controlling & Performance Management (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984542014-S"
  },
  "manager corporate development 59476": {
@@ -3849,14 +4164,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55116",
+  "reason": "Clinical trial supply and data integration is a supply chain/IT role. This is not a fit.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "Manager CTSM, Supply & Data Integration",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-Manager-CTSM%2C-Supply-&-Data-Integration-RP-55116/1419858733/"
  },
  "manager deals it solutions": {
@@ -3918,14 +4238,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131 +1 more…",
+  "reason": "Her stakeholder coordination and emergency-adjacent public health skills are a loose link. The main risk is that it likely requires corporate BCM experience and certifications.",
+  "score": 35,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "Manager Global Business Continuity & Crisis Management (m/w/d)",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-Manager-Global-Business-Continuity-&-Crisis-Management-%28mwd%29-RP-55131/1458948733/"
  },
  "manager global business services": {
@@ -3934,14 +4259,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Business operations management in a corporate shared-services area; no health link.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Global Business Services (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984546843-S"
  },
  "manager global qms innovation|biontech": {
@@ -3950,14 +4280,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
+  "reason": "Quality management system role in biotech; needs GMP/QA experience she lacks. Little link to her public health work.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "Manager Global QMS & Innovation",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-Manager-Global-QMS-&-Innovation-RP-55131/1449418733/"
  },
  "manager gqa compliance|biontech": {
@@ -3966,14 +4301,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
+  "reason": "BioNTech in Mainz is nearby, but GxP quality assurance compliance needs pharma QA experience she lacks.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "Manager GQA Compliance",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-Manager-GQA-Compliance-RP-55131/1449285133/"
  },
  "manager it beratung prüfung financial services": {
@@ -4014,14 +4354,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55116",
+  "reason": "ServiceNow IT role; IT is outside her profile.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "Manager NOW Business Service Enablement",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-Manager-NOW-Business-Service-Enablement-RP-55116/1445592733/"
  },
  "manager post merger integration carve out": {
@@ -4030,14 +4375,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "M&A integration management, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Post Merger Integration / Carve-Out (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984548016-S"
  },
  "manager quantitative analytics financial services": {
@@ -4062,14 +4412,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
+  "reason": "IT infrastructure role with no link to her experience.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "Manager Service Delivery Infrastructure Services",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-Manager-Service-Delivery-Infrastructure-Services-RP-55131/1458617133/"
  },
  "manager transaction services": {
@@ -4078,14 +4433,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Financial transaction services, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Transaction Services (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984543093-S"
  },
  "manager transactions spa advice": {
@@ -4094,14 +4454,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "M&A transaction advice, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Transactions SPA Advice (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984544204-S"
  },
  "managerin manager für stammdaten und prozesse im einkauf": {
@@ -4231,14 +4596,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Uses data analysis, but medical controlling usually requires a clinical or coding background and fluent German.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Medizincontroller (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2342118-S"
  },
  "medizinische assistenz für den kinder und jugendgesundheitsdienst in norderstedt|kreis segeberg": {
@@ -4247,14 +4617,19 @@
   "employer": "Kreis Segeberg",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires medical assistant (MFA) training, which she lacks. It is also far from Frankfurt.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Medizinische Assistenz für den Kinder- und Jugendgesundheitsdienst in Norderstedt (m/w/d)",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1510327.html"
  },
  "medizinische fachangestellte": {
@@ -4263,14 +4638,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires MFA vocational training, which she lacks.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Medizinische Fachangestellte (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-XGVPIFGNSCEV01YG-S"
  },
  "medizinische fachangestellte entgeltgruppe 6 tv entgo drv befristet für 2 jahre": {
@@ -4353,14 +4733,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Reception work is a possible stopgap but does not use her public health skills, and the employer is unknown.",
+  "score": 22,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Mitarbeiter Empfang / Rezeption (w/m/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2316214-S"
  },
  "mitarbeiter für die gesundheitsberichterstattung der eg 13 tv l|niedersächsisches landesgesundheitsamt": {
@@ -4369,14 +4754,19 @@
   "employer": "Niedersächsisches Landesgesundheitsamt",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Health reporting matches her CHA indicator analysis, and the MPH fits EG 13. The main risks are the location in Hannover and that German-language reports need C1 German.",
+  "score": 62,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Mitarbeiter*in (m/w/d) für die Gesundheitsberichterstattung der EG 13 TV-L",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Niedersaechsisches-Landesgesundheitsamt/2026/12/6741847.html"
  },
  "mitarbeiter im bereich service beratung und teileverkauf": {
@@ -4385,14 +4775,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An automotive service and parts sales role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Mitarbeiter (m/w/d) im Bereich Service-Beratung und Teileverkauf",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18235-k60287.3956-S"
  },
  "mitarbeiter im betrieblichen gesundheitsmanagement 100": {
@@ -4422,14 +4817,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Patient administration in a health setting is loosely related to her background. Front-office work in German likely needs fluent German, and the location is unknown.",
+  "score": 35,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Mitarbeiter (w/m/d) Patientenmanagement und Verwaltung",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2385004-S"
  },
  "mitarbeiter praxiskoordination und kooperationspartnerakquise": {
@@ -4459,14 +4859,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Social counselling fits her crisis counselling and health coaching experience. It likely requires a social work degree and fluent German, and details are unknown.",
+  "score": 45,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Mitarbeiter (m/w/d) Sozialberatung",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2376336-S"
  },
  "mitarbeiterin für projektfinanzmanagement und controlling": {
@@ -4638,14 +5043,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Senior physician role; she is not a medical doctor.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Oberarzt Neurologie (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2254539-S"
  },
  "oberarzt onkologie hämatologie palliativmedizin": {
@@ -4759,14 +5169,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Her project coordination experience transfers, but the employer and sector are unknown and it is part-time assistant work. Office tasks in German are likely.",
+  "score": 38,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Office- und Projektassistenz (m/w/d) in Teilzeit",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-X4A5EI3MGW1VNC3M-S"
  },
  "onsite it techniker": {
@@ -4791,14 +5206,19 @@
   "employer": "Robert Koch-Institut",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "The role connects to data and coordination, but likely requires research data management or IT expertise. It is based in Berlin.",
+  "score": 45,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Open Data Koordination Fach- und Forschungsdatenmanagement (d/m/w)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1515190.html"
  },
  "operations expert securities transfers": {
@@ -4844,14 +5264,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires an orthoptist qualification, which she does not have.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Orthoptist/in (w/d/m) Wiesbaden",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004100713-S"
  },
  "personalreferent hr generalist": {
@@ -5300,14 +5725,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55116",
+  "reason": "ServiceNow HR workflow product owner role that needs IT/platform expertise. This is not a fit for her profile.",
+  "score": 18,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "Product Owner Employee Workflows (HRSD/WSD)",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-Product-Owner-Employee-Workflows-%28HRSDWSD%29-RP-55116/1445594933/"
  },
  "production specialist befristet auf 2 jahre|sanofi": {
@@ -5364,14 +5794,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "IT support role, outside her field.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Professional IT Support Specialist (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19301-987753911-S"
  },
  "projektassistentin projektassistent für die projektgruppe aufbau zmr|bundesinstitut für arzneimittel und medi": {
@@ -5380,14 +5815,19 @@
   "employer": "Bundesinstitut für Arzneimittel und Medizinprodukte",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is a project assistant role, which uses her coordination skills but sits below her level. It is a German federal administration role in Bonn.",
+  "score": 42,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Projektassistentin / Projektassistent (w/m/d) für die Projektgruppe \"Aufbau-ZMR\"",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1512794.html"
  },
  "projektingenieur brückenbau": {
@@ -5417,14 +5857,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An electrical engineering role, which is not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Projektingenieur Elektrotechnik (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-330643_JB5305091-S"
  },
  "projektingenieur tga elektrotechnik": {
@@ -5454,14 +5899,19 @@
   "employer": "Landkreis Esslingen",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Neighbourhood development coordination draws on her community coalition and project coordination skills. Risks are the Stuttgart-area location and German-heavy stakeholder work.",
+  "score": 50,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Projektkoordination Quartiersentwicklung (m/w/d)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2024/07/1163939.html"
  },
  "projektleiter brückenbau": {
@@ -5596,14 +6046,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Fachkraft status normally requires a recognised qualification she does not have. Location is unknown.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Pädagogische Fachkraft für den U3-Bereich (m | w | d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004039368-S"
  },
  "pädagogische fachkraft ü3": {
@@ -5649,14 +6104,19 @@
   "employer": "Sanofi",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
+  "reason": "QC lab analytics role; not a fit.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
   ],
   "status_hint": "new",
   "title": "QC Analytical Expert (all genders) - befristet bis 31.12.2028",
+  "track": "none",
   "url": "https://jobs.sanofi.com/en/job/frankfurt-am-main/qc-analytical-expert-all-genders-befristet-bis-31-12-2028/2649/47171834496"
  },
  "qualified lawyer as legal tech manager": {
@@ -5681,14 +6141,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Insurance sales role requiring a broker qualification; sales is outside her profile.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Qualifizierter Versicherungsvermittler (m/w/d)-Frankfurt am Main",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207455257-S"
  },
  "rechtsanwalt außenwirtschafts zollrecht": {
@@ -5761,14 +6226,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires French, which she does not list, and recruiting is unrelated to her health background.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Recruiter mit Französischkenntnissen (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12633-696a2cea_JB5269441-S"
  },
  "refa gutes gehalt homeoffice": {
@@ -5882,14 +6352,19 @@
   "employer": "Thüringer Landesverwaltungsamt",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is health administration work in Weimar, likely with a regulatory focus. It is far away and German-heavy.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Referent/in (m/w/d) im Referat 234 \"Gesundheitswesen\" am Dienstort Weimar",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1514364.html"
  },
  "referent in in der abteilung qualitätssicherung und sektorenübergreifende versorgungskonze|gemeinsamer bundesausschuss": {
@@ -5898,14 +6373,19 @@
   "employer": "Gemeinsamer Bundesausschuss",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is health care quality policy, which is relevant to an MPH. It likely needs knowledge of the German health system and strong German, and it is in Berlin.",
+  "score": 45,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Referent/in (m/w/d) in der Abteilung Qualitätssicherung und sektorenübergreifende Versorgungskonzepte",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Gemeinsamer-Bundesausschuss/2026/11/6726208.html"
  },
  "regionale r schulungsreferent prävention": {
@@ -5935,14 +6415,19 @@
   "employer": "RWTH Aachen University",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Electrical engineering research role, not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Research Assistant/Associate (f/m/d) – DC Systems",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/10/51430012-ee17-4fed-843b-13d1b20e91bc.html"
  },
  "research assistant associate doctoral candidate in electron microscopy|rwth aachen university": {
@@ -5951,14 +6436,19 @@
   "employer": "RWTH Aachen University",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "PhD role in electron microscopy, unrelated to her background.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Research Assistant/Associate (f/m/d) - Doctoral candidate in Electron Microscopy",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/11/742e6762-c11d-407d-a87f-2a358e867987.html"
  },
  "research assistant associate doctoral researcher hardware for ai and 2d materials|rwth aachen university": {
@@ -5967,14 +6457,19 @@
   "employer": "RWTH Aachen University",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Engineering PhD role, not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Research Assistant/Associate - Doctoral Researcher (f/m/d): Hardware for AI and 2D materials",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/11/67abbf64-1219-41f1-9c8c-77fcc5d5c6fb.html"
  },
  "research assistant associate in the field of battery and fuel cell system design and const|rwth aachen university": {
@@ -5983,14 +6478,19 @@
   "employer": "RWTH Aachen University",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Engineering role, not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Research Assistant/Associate (f/m/d) In the field of battery and fuel cell system design and construction (TME …",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/10/b46800b9-89a7-489f-ad59-38778a2a9a8f.html"
  },
  "research assistant associate phd position in the field of electrolysis and green hydrogen |rwth aachen university": {
@@ -6159,14 +6659,19 @@
   "employer": "RWTH Aachen University",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Robotics/AI research role, not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Research Assistant/Associate (f/m/d) Physical AI &amp; Robot Learning",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/10/54e7e740-aa20-47b7-b507-dd65b72cd8c3.html"
  },
  "research assistant associate postdoc or doctoral candidate ai ethics social epistemology p|rwth aachen university": {
@@ -6207,14 +6712,19 @@
   "employer": "RWTH Aachen University",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is an engineering or materials science doctoral position, which is not relevant to her.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Research Assistant/Associate (f/m/d) Research Assistant/Associate - Doctoral Student (f/m/d): Morphology control in …",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/11/4a840aa2-23d4-4084-b1e7-9255abaad9b7.html"
  },
  "research assistant phd position in secure cloud systems scalable and confidential unikerne|rwth aachen university": {
@@ -6255,14 +6765,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An order-processing back-office role in logistics or sales, unrelated to her experience.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter Auftragsabwicklung (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-MYSOTKMNDZ3XYYPE-S"
  },
  "sachbearbeiter disposition im containerdienst": {
@@ -6287,14 +6802,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Dispatch clerk at a document destruction company, unrelated to her field.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter Disposition in Akten- und Datenvernichtung",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208466283-S"
  },
  "sachbearbeiter faktura im containerdienst": {
@@ -6303,14 +6823,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Billing clerk at a waste container service, unrelated to her field.",
+  "score": 4,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter FAKTURA im Containerdienst",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003893059-S"
  },
  "sachbearbeiter für die hilfe zum lebensunterhalt|stadt neumünster": {
@@ -6319,14 +6844,19 @@
   "employer": "Stadt Neumünster",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Social benefits administration far away; it needs administrative training and fluent German.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter*in für die Hilfe zum Lebensunterhalt",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2021/03/668959.html"
  },
  "sachbearbeiter in der verwaltung": {
@@ -6335,14 +6865,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Generic administrative clerk role. It has little link to her health experience and likely needs fluent German; the details are unclear from the title alone.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter:in (w/m/d) in der Verwaltung",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208845197-S"
  },
  "sachbearbeiter kundenbetreuung": {
@@ -6351,14 +6886,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A generic German-language customer service admin role with no link to her health or teaching background.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter Kundenbetreuung (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12916-0004X0333049994-S"
  },
  "sachbearbeiter operativer einkauf": {
@@ -6446,14 +6986,19 @@
   "employer": "Landkreis Zwickau",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Health promotion caseworker role fits her health promotion program experience well. However, Zwickau is far away and German-language administration is a big hurdle.",
+  "score": 55,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiterin/Sachbearbeiter Gesundheitsförderung (w, m, d)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/10/1507763.html"
  },
  "sachbearbeiterin sachbearbeiter public health ulm": {
@@ -6483,14 +7028,19 @@
   "employer": "Bundeswehr-Dienstleistungszentrum Ulm",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "The public health title is a match, but the Bundeswehr administration context likely requires fluent German and possibly German citizenship. Ulm is moderately far.",
+  "score": 45,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiterin / Sachbearbeiter Public Health (m/w/d), Ulm",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/bundeswehr/2026/11/B750231GA-2026-00009395-B.html"
  },
  "sachbearbeitung mit bachelor im gesundheits pflegebereich im dez 241|bezirksregierung münster": {
@@ -6499,14 +7049,19 @@
   "employer": "Bezirksregierung Münster",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This duplicates the Münster administrative role, which is likely nursing-oriented and far away.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Sachbearbeitung mit Bachelor im Gesundheits-/ Pflegebereich im Dez. 241",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/11/393feaa6-ce9c-4695-aca2-41884382d8e8.html"
  },
  "sachbearbeitung referent im bereich trinkwasser badebeckenwasser und badegewässer|ministerium für arbeit soziales frauen u": {
@@ -6515,14 +7070,19 @@
   "employer": "Ministerium für Arbeit, Soziales, Frauen und Gesundheit - Saarland",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is environmental hygiene and water regulation work, which is not her field. It is a German ministry role in Saarland.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Sachbearbeitung/Referent (m/w/d) im Bereich Trinkwasser, Badebeckenwasser und Badegewässer",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1514139.html"
  },
  "sachgebietsleiter in fachzahnarzt fachzahnärztin|stadt brandenburg an der havel": {
@@ -6531,14 +7091,19 @@
   "employer": "Stadt Brandenburg an der Havel",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Dental specialist role, not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Sachgebietsleiter/-in Fachzahnarzt/ Fachzahnärztin (m/w/d)",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/04/1439040.html"
  },
  "sachgebietsleiter kinder jugendärztlicher dienst|landkreis harz": {
@@ -6547,14 +7112,19 @@
   "employer": "Landkreis Harz",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Leadership of a pediatric medical service, which likely requires a physician. Not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Sachgebietsleiter Kinder-/Jugendärztlicher Dienst",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516489.html"
  },
  "sales manager b2b region frankfurt": {
@@ -6669,14 +7239,19 @@
   "employer": "Bezirksregierung Münster",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is administrative casework likely aimed at health or nursing degree holders. It is also far away and requires German-language administrative work.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "SB Bachelor im Gesundheits-/ Pflegebereich im Dez. 241",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1514839.html"
  },
  "senior consultant aufsichtsrecht prüfungsnahe beratung financial services": {
@@ -6706,14 +7281,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A finance/accounting consulting role, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant - Beratung Financial und Transaction Accounting - FAAS (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1438255-1-S"
  },
  "senior consultant corporate communications mit fokus krisenkommunikation": {
@@ -6817,14 +7397,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "M&A technology consulting, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant M&A Technology (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984543714-S"
  },
  "senior consultant microsoft dynamics 365 customer engagement ce": {
@@ -6833,14 +7418,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Senior IT/CRM consulting, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant Microsoft Dynamics 365 Customer Engagement (CE) (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984543957-S"
  },
  "senior consultant transaction services financial services industry": {
@@ -6865,14 +7455,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Senior M&A legal and finance consulting, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant Transactions SPA Advice (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984544933-S"
  },
  "senior consultant transaktionsberatung finance excellence": {
@@ -7014,14 +7609,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A senior labour relations role that needs German labour law expertise.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "(Senior) Labour Relations Manager | Germany & Austria (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004053948-S"
  },
  "senior manager ai strategy enterprise transformation": {
@@ -7046,14 +7646,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A senior finance consulting role; she lacks the accounting qualifications.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "(Senior) Manager - Beratung Financial Accounting und Transaction (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1403212-3-S"
  },
  "senior manager financial crime compliance governance technology": {
@@ -7099,14 +7704,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Senior forensic analytics role in financial services; finance is outside her profile and the role is too senior.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "(Senior) Manager Forensic & Integrity Services Data & Analytics (Financial Services) (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1425781-1-S"
  },
  "senior manager forensic integrity services financial services": {
@@ -7274,14 +7884,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A senior PM role whose domain is unknown and likely not health-related; her project coordination experience is relevant but the seniority is a stretch.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Project Manager (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2377841-S"
  },
  "senior sales manager vertriebsmitarbeiter neukundengewinnung smart grid software remote": {
@@ -7354,14 +7969,19 @@
   "employer": "Stadtverwaltung Cottbus",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Leadership role in Cottbus, likely needing a medical or administrative background. It is also far away.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Servicebereichsleiter/in im Kinder- und Jugendgesundheitsdienst (m/w/d)",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1515846.html"
  },
  "servicenow product owner for platform ai capabilities|biontech": {
@@ -7370,14 +7990,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55116 +1 more…",
+  "reason": "IT/AI platform role; not a fit.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "ServiceNow Product Owner for Platform AI Capabilities",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-ServiceNow-Product-Owner-for-Platform-AI-Capabilities-RP-55116/1442436533/"
  },
  "servicetechniker im außendienst frankfurt": {
@@ -7560,14 +8185,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Social work in a women's shelter matches her crisis counselling experience with interpersonal violence. However, it usually requires a Sozialarbeit degree/recognition and fluent German, and the location is unknown.",
+  "score": 40,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sozialarbeiterin im Haus für Frauen und Kinder",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003981552-S"
  },
  "sozialberatung": {
@@ -7597,14 +8227,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Freelance educational and social work role that requires state-recognised qualifications she lacks.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sozialpädagoge/-in (m/w/d), Erzieher/-in (m/w/d), Heilpädagoge/-in (m/w/d), Freiberufler/-in (m/w/d)",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208380634-S"
  },
  "sozialpädagogische fachkraft für unser referat arbeitshilfen": {
@@ -7629,14 +8264,19 @@
   "employer": "BioNTech",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Mainz, RP, DE, 55131",
+  "reason": "She has data skills, but this is GxP quality and data governance in pharma QA, which she lacks experience in.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "BioNTech"
   ],
   "status_hint": "new",
   "title": "Specialist Global QA Data Governance",
+  "track": "none",
   "url": "https://jobs.biontech.com/job/Mainz-Specialist-Global-QA-Data-Governance-RP-55131/1453258533/"
  },
  "specialist tax operations securities transfers": {
@@ -7703,14 +8343,19 @@
   "employer": "Stadt Bremerhaven",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Generic Gesundheitsamt position in Bremerhaven, far from Frankfurt; the role is unclear from the title. Public administration likely needs fluent German.",
+  "score": 35,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Stadtangestellte:r (w/m/d) für das Gesundheitsamt",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1512556.html"
  },
  "stadtangestellte r|stadt bremerhaven": {
@@ -7719,14 +8364,19 @@
   "employer": "Stadt Bremerhaven",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Unspecified municipal job in Bremerhaven, far away. There is no clear public health link.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Stadtangestellte:r (w/m/d)",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1512546.html"
  },
  "standortleiter arbeitsmedizin facharzt arbeitsmedizin frankfurt am main": {
@@ -7756,14 +8406,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Nursing ward management role, not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Stationsleitung (w/m/d) Chirurgische / Gastroenterologische Station",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2346718-S"
  },
  "stellv stationsleitung kardiologische station": {
@@ -7772,14 +8427,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Nursing leadership role that requires a nursing qualification.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Stellv. Stationsleitung (w/m/d) kardiologische Station",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2385001-S"
  },
  "stellv stationsleitung station 1a": {
@@ -7830,14 +8490,19 @@
   "employer": "Stadt Duisburg",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Workplace health management (BGM) fits her employee wellbeing program experience. The risks are the deputy-lead seniority, the distance to Duisburg and the city-administration German.",
+  "score": 50,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "stellvertretende Leitung (w, m, d) für das Betriebliche Gesundheitsmanagement beim Amt für Personal- und …",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516958.html"
  },
  "steuerberater": {
@@ -7994,14 +8659,19 @@
   "employer": "Sanofi",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Location: Frankfurt am Main, Germany",
+  "reason": "Supply chain project lead; logistics is outside her profile despite her project coordination skills.",
+  "score": 15,
+  "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
   ],
   "status_hint": "new",
   "title": "Supply Chain Project Lead (all genders) – 2 Jahre befristet",
+  "track": "none",
   "url": "https://jobs.sanofi.com/en/job/frankfurt-am-main/supply-chain-project-lead-all-genders-2-jahre-befristet/2649/47461216192"
  },
  "system platform engineer linux": {
@@ -8026,14 +8696,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "IT systems administration, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Systemmanager Windows Backend-System | M/W/D - Ref: F-2419",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001049402-S"
  },
  "teamassistenz gebäudemanagement assistenz objektleitung": {
@@ -8063,14 +8738,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An admin assistant role in telecoms, unrelated to her profile.",
+  "score": 12,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Teamassistenz Mobilfunk (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004084126-S"
  },
  "teamleiter medical operations": {
@@ -8100,14 +8780,19 @@
   "employer": "Paul-Ehrlich-Institut",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "HR recruiting team lead in Langen, which is close by. However, it is an HR leadership role outside her field.",
+  "score": 12,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Teamleitung (m/w/d) Recruiting",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1518097.html"
  },
  "teamleitung regionales vertragswesen": {
@@ -8211,14 +8896,19 @@
   "employer": "Sanofi",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Location: Multiple locations",
+  "reason": "Entry-level pharma trainee programme, so her MPH could count. The risks are the sales/marketing focus and the likely need for fluent German.",
+  "score": 40,
+  "scored_on": "2026-12-06",
   "sources": [
    "Sanofi"
   ],
   "status_hint": "new",
   "title": "Traineeprogramm Medical-Marketing-Sales",
+  "track": "none",
   "url": "https://jobs.sanofi.com/en/job/berlin/traineeprogramm-medical-marketing-sales/2649/47423894592"
  },
  "tribünenleiter": {
@@ -8317,14 +9007,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Requires a German law degree.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Volljurist:in (m/w/d) in Vollzeit",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003988471-S"
  },
  "warehouse operator 2 jahre befristet|sanofi": {
@@ -8455,14 +9150,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "An IT role, which is not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Windows Client und Digital Workplace Specialist (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13319-900085/1_5828CS-S"
  },
  "wir suchen eine n physiotherapeut in": {
@@ -8524,14 +9224,19 @@
   "employer": "Robert Koch-Institut",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is a lab or virology resistance analysis role, which needs skills she lacks.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w)",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517581.html"
  },
  "wissenschaftliche mitarbeiterin wissenschaftlicher mitarbeiter im eu pilotprojekt zur erwe|robert koch institut": {
@@ -8540,14 +9245,19 @@
   "employer": "Robert Koch-Institut",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "The EU health survey (EHIS) project fits her MPH and health indicator analysis, and the international setting may allow English. The risks are the Berlin location and possibly stronger statistics requirements.",
+  "score": 68,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Wissenschaftliche Mitarbeiterin / Wissenschaftlicher Mitarbeiter im EU-Pilotprojekt zur Erweiterung des EHIS (d/m/w)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516076.html"
  },
  "wissenschaftliche mitarbeiterin wissenschaftlicher mitarbeiter postdoc im bereich wandel d|bundesanstalt für arbeitsschutz und arbe": {
@@ -8630,14 +9340,19 @@
   "employer": "Robert Koch-Institut",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is a generic RKI scientific role whose topic is unknown; it is worth checking against her epidemiology and public health background. It is likely in Berlin.",
+  "score": 45,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Wissenschaftliche Mitarbeiterinnen/wissenschaftliche Mitarbeiter (d/m/w)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1514174.html"
  },
  "wissenschaftliche projektkoordinatorin wissenschaftlicher projektkoordinator": {
@@ -8688,14 +9403,19 @@
   "employer": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "The title is vague, so the topic is unclear. It is part-time in Bavaria and may be lab or food safety work.",
+  "score": 35,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) in Teilzeit (50 %)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517998.html"
  },
  "wissenschaftliche r mitarbeiter phd student": {
@@ -8720,14 +9440,19 @@
   "employer": "Alice Salomon Hochschule",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is a qualification position, essentially a PhD-track role, in Berlin. It is not her goal.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Wissenschaftliche_r Mitarbeiter_in (m/w/d) zur Qualifizierung im Fachgebiet Gesundheit oder Erziehung und Bildung",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1513783.html"
  },
  "wissenschaftliche r mitarbeiter|universität bielefeld": {
@@ -8736,14 +9461,19 @@
   "employer": "Universität Bielefeld",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This is an unspecified academic role, likely research or PhD-oriented. Bielefeld is also far away.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Wissenschaftliche*r Mitarbeiter*in (m/w/d)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/uni-bielefeld/2026/11/5200.html"
  },
  "wissenschaftliche referentin wissenschaftlichen referenten|bundesinstitut für öffentliche gesundhei": {
@@ -8752,14 +9482,19 @@
   "employer": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "BIÖG is a target employer, and its health promotion focus fits her well, though the topic is unclear from the title. The risks are the Cologne location and the need for German at C1.",
+  "score": 62,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Wissenschaftliche Referentin/ Wissenschaftlichen Referenten (w/m/d)",
+  "track": "ph",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516339.html"
  },
  "zahnarzt im zahnärztlichen dienst|landkreis ostprignitz ruppin": {
@@ -8768,14 +9503,19 @@
   "employer": "Landkreis Ostprignitz-Ruppin",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Dentist role, not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Zahnarzt (m/w/d) im Zahnärztlichen Dienst",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1518723.html"
  },
  "zahnarzt|landkreis harz": {
@@ -8784,14 +9524,19 @@
   "employer": "Landkreis Harz",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Dentist role, not a fit.",
+  "score": 1,
+  "scored_on": "2026-12-06",
   "sources": [
    "bund.de"
   ],
   "status_hint": "new",
   "title": "Zahnarzt",
+  "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1514562.html"
  },
  "zahnmedizinische prophylaxeassistentin zmp": {
@@ -8933,14 +9678,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Physician leadership role in occupational medicine; it requires a medical degree.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Ärztliche Leitung Arbeitsmedizin / Standortleitung (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003844509-S"
  }
 }
