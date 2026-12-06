@@ -1,0 +1,42 @@
+{
+ "run": "2026-12-06T14:56+00:00",
+ "sources": {
+  "Arbeitsagentur": {
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: No match found for request for url: https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?was=Public+Health&size=100&page=1&angebotsart=1&veroeffentlichtseit=30&wo=Frankfurt+am+Main&umkreis=50"
+  },
+  "bund.de": {
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  "Workday (EMBL, J&J, Bayer)": {
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://embl.wd103.myworkdayjobs.com/wday/cxs/embl/EMBL/jobs"
+  },
+  "BioNTech": {
+   "ok": true,
+   "count": 69,
+   "error": ""
+  },
+  "Sanofi": {
+   "ok": true,
+   "count": 15,
+   "error": ""
+  },
+  "Phorms": {
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  "Watched pages (Fintosch, Erasmus)": {
+   "ok": true,
+   "count": 2,
+   "error": ""
+  }
+ },
+ "scored_this_run": 0,
+ "waiting_for_score": 29
+}
