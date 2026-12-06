@@ -1,20 +1,20 @@
 {
- "run": "2026-12-06T14:56+00:00",
+ "run": "2026-12-06T15:03+00:00",
  "sources": {
   "Arbeitsagentur": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: No match found for request for url: https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?was=Public+Health&size=100&page=1&angebotsart=1&veroeffentlichtseit=30&wo=Frankfurt+am+Main&umkreis=50"
+   "ok": true,
+   "count": 451,
+   "error": ""
   },
   "bund.de": {
    "ok": true,
-   "count": 0,
+   "count": 87,
    "error": ""
   },
   "Workday (EMBL, J&J, Bayer)": {
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://embl.wd103.myworkdayjobs.com/wday/cxs/embl/EMBL/jobs"
+   "error": "RuntimeError: EMBL: 429 for https://embl.wd103.myworkdayjobs.com/wday/cxs/embl/EMBL/jobs: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s; J&J: 429"
   },
   "BioNTech": {
    "ok": true,
@@ -38,5 +38,5 @@
   }
  },
  "scored_this_run": 0,
- "waiting_for_score": 29
+ "waiting_for_score": 324
 }
