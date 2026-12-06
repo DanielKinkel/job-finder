@@ -120,6 +120,48 @@
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003766251-S"
  },
+ "account manager territory manager electrophysiology region frankfurt|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Frankfurt am Main, Hesse, Germany",
+  "reason": "The role is local to Frankfurt, but it is device sales requiring EP clinical knowledge. It is not a fit.",
+  "score": 6,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Account Manager / Territory Manager Electrophysiology (m/w/d) - Region Frankfurt",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Frankfurt-am-Main-Hesse-Germany/Territory-Manager--d-m-w--Biosense-Webster---Region-Mitte_2506234882W"
+ },
+ "acuvue specialty development manager asdm region hamburg|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Norderstedt, Schleswig-Holstein, Germany",
+  "reason": "This is a contact lens sales and development role in the Hamburg area. Sales is not a fit for her.",
+  "score": 5,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "ACUVUE Specialty Development Manager (ASDM) (m/w/d) Region Hamburg",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/ACUVUE-Specialty-Development-Manager--ASDM---m-w-d--Region-Hamburg_R-113443-1"
+ },
  "admin assistent in tum professur public health und prävention": {
   "active": true,
   "deadline": "",
@@ -232,14 +274,19 @@
   "employer": "Phorms",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
+  "reason": "Training placement year for Erzieher trainees, so it does not apply to her.",
+  "score": 8,
+  "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
   ],
   "status_hint": "new",
   "title": "Anerkennungsjahr als Erzieher (m/w/d) Teilzeit & Vollzeit Steinbach (Taunus) Kindergarten",
+  "track": "none",
   "url": "/karriere/jobs/job/anerkennungsjahr-als-erzieher-all-genders/"
  },
  "arbeitsvorbereiter im mro support": {
@@ -479,6 +526,48 @@
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0069006961-S"
  },
+ "associate clinical consultant region nord|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Norderstedt, Schleswig-Holstein, Germany",
+  "reason": "This medtech clinical role in the north requires a clinical background. It is far away and not public health.",
+  "score": 8,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Associate Clinical Consultant - Region Nord",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/Associate-Clinical-Consultant----Region-Nord_R-111404"
+ },
+ "associate clinical consultant|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "mittel",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "4 Locations, 3 Locations, Hamburg, Germany (+1 more)",
+  "reason": "This is a medtech clinical consultant role supporting procedures, which typically requires a clinical or technical background. It is not public health.",
+  "score": 10,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Associate Clinical Consultant",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/Associate-Clinical-Consultant_R-113618-1"
+ },
  "associate director c is architecture|biontech": {
   "active": true,
   "deadline": "",
@@ -708,6 +797,22 @@
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-8f3d67937b9a45ef974-S"
  },
+ "ausbildung zum zur mechatroniker|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": true,
+  "first_seen": "2026-12-06",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Norderstedt, Schleswig-Holstein, Germany",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Ausbildung zum/zur Mechatroniker*in (m/w/d)",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/Ausbildung-zum-zur-Mechatroniker-in--m-w-d-_R-102221"
+ },
  "außendienstmitarbeiter mikrobiom therapien aa607 01": {
   "active": true,
   "deadline": "",
@@ -793,14 +898,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "IT security consulting role, outside her field.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Berater - AI Security (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1651470-1-S"
  },
  "bereichsleiter in": {
@@ -1009,14 +1119,19 @@
   "employer": "Phorms",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
+  "reason": "A volunteer federal service post at a bilingual school is accessible, but the pay is minimal and it is far below her level.",
+  "score": 20,
+  "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
   ],
   "status_hint": "new",
   "title": "Bundesfreiwillige / Bufdi (m/w/d) Teilzeit & Vollzeit Frankfurt am Main Grundschule",
+  "track": "ub",
   "url": "/karriere/jobs/job/bundesfreiwillige-bufdi-mwd-782/"
  },
  "business controller global commercial public preparedness": {
@@ -1172,6 +1287,27 @@
   "status_hint": "new",
   "title": "CloudAPI Senior Architect (m/w/d)",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13509-00002111957001-S"
+ },
+ "commercial sales development manager abiomed emea|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "ok",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "8 Locations",
+  "reason": "This is a commercial sales role, which is not a fit.",
+  "score": 4,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Commercial Sales & Development Manager (m/f/d) Abiomed EMEA",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Aachen-North-Rhine-Westphalia-Germany/Commercial-Sales---Development-Manager--m-f-d--Abiomed-EMEA_R-110431"
  },
  "compliance specialist 2 jahre befristet|sanofi": {
   "active": true,
@@ -1384,14 +1520,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Generic consulting transformation role with no visible health link; her project coordination is only loosely relevant. Unclear employer and content.",
+  "score": 25,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Consultant Transformation: Driven by skills, not by job titles (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1654541-1-S"
  },
  "consultant treasury risk accounting advice": {
@@ -1871,6 +2012,27 @@
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2353066-S"
  },
+ "duales studium bwl gesundheitsmanagement b a|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Neuss, North Rhine-Westphalia, Germany",
+  "reason": "A dual Bachelor's programme in Neuss is far below her MPH level. It is effectively a training position, not a job.",
+  "score": 20,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Duales Studium BWL - Gesundheitsmanagement (B.A.)",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Neuss-North-Rhine-Westphalia-Germany/Duales-Studium-BWL---Gesundheitsmanagement--BA-_R-114810"
+ },
  "dws sales specialist pension solutions": {
   "active": true,
   "deadline": "",
@@ -2029,6 +2191,27 @@
   "title": "Elektroniker (m/w/d) Reparatur und Instandhaltung Innendienst",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206974591-S"
  },
+ "emea sales lead intracardiac echocardiography|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "ok",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "13 Locations",
+  "reason": "This is a senior sales lead role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "EMEA Sales Lead Intracardiac Echocardiography",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Issy-les-Moulineaux-France/EMEA-Sales-Lead-Intracardiac-Echocardiography_R-108501"
+ },
  "englischlehrer für kinder und jugendliche": {
   "active": true,
   "deadline": "",
@@ -2071,21 +2254,47 @@
   "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003269543-S"
  },
+ "equipment specialist surgical vision dach|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "6 Locations",
+  "reason": "This is a technical equipment role. Engineering-type work is excluded from her targets.",
+  "score": 3,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Equipment Specialist (m/w/d) Surgical Vision DACH",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Karlsruhe-Baden-Wurttemberg-Germany/Equipment-Specialist-DACH--m-w-d-_R-110988"
+ },
  "erasmus frankfurter stadtschule vacancies page|erasmus": {
   "active": true,
   "deadline": "",
   "employer": "Erasmus",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "page_hash": "3f62134219b3c7d8677c5d50fd7bcf0252497ec2",
+  "reason": "The page currently seeks an English-speaking primary school teacher. A teaching qualification is likely required, which is the main risk, though her native English fits.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "Erasmus"
   ],
   "status_hint": "new",
   "title": "Erasmus Frankfurter Stadtschule – vacancies page",
+  "track": "ub",
   "url": "https://www.erasmus-schule.eu/de/stellenangebote"
  },
  "erfahrener empfangsmitarbeiter sachkunde nach 34a gewo 18 06": {
@@ -2094,14 +2303,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "This security reception job requires a §34a certificate. It has no link to her goals.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Erfahrener Empfangsmitarbeiter (m/w/d) Sachkunde nach §34a GewO | 18,06€",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a682ef001-S"
  },
  "ergotherapeut für neurologie in seligenstadt": {
@@ -2195,14 +2409,19 @@
   "employer": "Phorms",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
+  "reason": "Bilingual kindergarten close by, but the post requires a state-recognised Erzieher qualification she lacks. Phorms may hire native English speakers as assistants, so it could be worth asking.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
   ],
   "status_hint": "new",
   "title": "Erzieher (m/w/d) Teilzeit & Vollzeit Dreieich Kindergarten",
+  "track": "ub",
   "url": "/karriere/jobs/job/erzieher-mwd-758/"
  },
  "erzieher teilzeit vollzeit steinbach taunus kindergarten|phorms": {
@@ -2211,14 +2430,19 @@
   "employer": "Phorms",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
+  "reason": "Requires Erzieher certification, which she lacks, and Steinbach is a bit further from Offenbach.",
+  "score": 28,
+  "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
   ],
   "status_hint": "new",
   "title": "Erzieher (m/w/d) Teilzeit & Vollzeit Steinbach (Taunus) Kindergarten",
+  "track": "ub",
   "url": "/karriere/jobs/job/erzieher-all-genders-679/"
  },
  "erzieherinnen und pädagoginnen": {
@@ -2944,15 +3168,20 @@
   "employer": "Fintosch",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "ok",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main",
   "page_hash": "faf6093b1593d975e5cce8012efdca3291ab4084",
+  "reason": "An English-speaking Frankfurt kindergarten is currently seeking pädagogische Mitarbeiter (pedagogical assistants) and expects native English, which suits her. Erzieher roles need certification, but the assistant role does not appear to.",
+  "score": 55,
+  "scored_on": "2026-12-06",
   "sources": [
    "Fintosch"
   ],
   "status_hint": "new",
   "title": "Fintosch International Kindergarten – careers page",
+  "track": "ub",
   "url": "https://www.fintosch.com/fintosch-2/karriere/"
  },
  "gas und wasserinstallateur bzw rohrleger als wache fachhandwerker": {
@@ -3334,20 +3563,46 @@
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13319-901383/1_6426CS-S"
  },
+ "hr leader norderstedt supply chain|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Norderstedt, Schleswig-Holstein, Germany",
+  "reason": "This is a senior HR leadership role at a supply chain site in northern Germany. Her wellbeing-event experience is only tangential.",
+  "score": 8,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "HR Leader, Norderstedt Supply Chain (m/w/d)",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/HR-Leader--Norderstedt-Supply-Chain--m-w-d-_R-100334-1"
+ },
  "hr manager": {
   "active": true,
   "deadline": "",
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Her employee wellbeing events touch HR, but a generalist HR Manager role needs HR law/admin experience and German. The employer is unknown.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "HR Manager (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208347030-S"
  },
  "hvac betriebsingenieur|sanofi": {
@@ -3412,6 +3667,22 @@
   "title": "Industrie-Versicherungsmakler - HE (m/w/d)",
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000133096-S"
+ },
+ "industriemechaniker kfz mechatroniker als maschineneinrichter|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": true,
+  "first_seen": "2026-12-06",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Norderstedt, Schleswig-Holstein, Germany",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Industriemechaniker / Kfz-Mechatroniker als Maschineneinrichter (m/w/d)",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/Job-Setter--Einrichter-in---m-w-d-_R-100729"
  },
  "industriemechaniker mechatroniker lo 4 befristet auf 2 jahre|sanofi": {
   "active": true,
@@ -3566,6 +3837,27 @@
   "status_hint": "new",
   "title": "IT Techniker Onsite (m/w/d)",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13669-DQWLKG956DIBY5YJ-S"
+ },
+ "j j electrophysiology field product manager western europe|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "mittel",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "10 Locations",
+  "reason": "This is a cardiology device product and marketing role requiring EP clinical background. It has no public health link.",
+  "score": 5,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "J&J Electrophysiology, Field Product Manager - Western Europe",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/J-J-Electrophysiology--Field-Product-Manager---Western-Europe_R-113815-1"
  },
  "junior consultant accounting und kapitalmarktberatung": {
   "active": true,
@@ -3958,14 +4250,19 @@
   "employer": "Phorms",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
+  "reason": "Teaching German as a subject needs native-level German and a teaching qualification, which she lacks.",
+  "score": 10,
+  "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
   ],
   "status_hint": "new",
   "title": "Lehrer (m/w/d) für das Fach Deutsch (Krankheitsvertretung) Teilzeit & Vollzeit Steinbach (Taunus) Grundschule",
+  "track": "none",
   "url": "/karriere/jobs/job/lehrer-mwd-fuer-das-fach-deutsch-krankheitsvertretung-fuer-unsere-grundschule-in-steinbach-taunus-788/"
  },
  "lehrer für das fach politik wirtschaft und ein zweitfach teilzeit vollzeit steinbach taunu|phorms": {
@@ -3974,14 +4271,19 @@
   "employer": "Phorms",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
+  "reason": "Requires a teaching degree in two subjects, likely taught in German, which she does not have.",
+  "score": 12,
+  "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
   ],
   "status_hint": "new",
   "title": "Lehrer (m/w/d) für das Fach Politik & Wirtschaft und ein Zweitfach Teilzeit & Vollzeit Steinbach (Taunus) Gymnasium",
+  "track": "none",
   "url": "/karriere/jobs/job/lehrer-mwd-fuer-das-fach-politik-wirtschaft-und-einem-zweitfach-785/"
  },
  "lehrkraft für lernförderung teilzeit dreieich frankfurt am main grundschule|phorms": {
@@ -3990,14 +4292,19 @@
   "employer": "Phorms",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
+  "reason": "Learning support teacher at a bilingual school; it likely needs a pedagogical or teaching qualification. The part-time hours are a plus.",
+  "score": 30,
+  "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
   ],
   "status_hint": "new",
   "title": "Lehrkraft für Lernförderung (m/w/d) Teilzeit Dreieich, Frankfurt am Main Grundschule",
+  "track": "ub",
   "url": "/karriere/jobs/job/foerderlehrer-mwd-712/"
  },
  "lehrkraft für physiotherapie": {
@@ -4185,14 +4492,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Deals IT role is outside her field entirely.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Deals IT Solutions (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984546828-S"
  },
  "manager distressed m a mergers acquisitions": {
@@ -4201,14 +4513,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Finance M&A role with no fit to her profile.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Distressed M&A / Mergers & Acquisitions (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984546747-S"
  },
  "manager forensic financial crime": {
@@ -4338,14 +4655,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "M&A technology is finance/IT, which is unrelated to her background.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager M&A Technology (w/m/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984543810-S"
  },
  "manager now business service enablement|biontech": {
@@ -4396,14 +4718,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Quant finance analytics role; her data skills are health-focused, not financial modelling.",
+  "score": 5,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Manager Quantitative Analytics - Financial Services (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471385_50271-1-S"
  },
  "manager service delivery infrastructure services|biontech": {
@@ -5006,14 +5333,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Health and benefits consulting is insurance/HR benefits brokerage, not public health. It is also a lead/senior role needing industry experience she lacks.",
+  "score": 35,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Multinational Health and Benefits - Lead Consultant, Germany (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003849286-S"
  },
  "oberarzt hämatologie und onkologie": {
@@ -5427,6 +5759,22 @@
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003906395-S"
  },
+ "pharmazeut im praktikum 2028|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": true,
+  "first_seen": "2026-12-06",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Neuss, North Rhine-Westphalia, Germany",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Pharmazeut im Praktikum 2028",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Neuss-North-Rhine-Westphalia-Germany/Pharmazeut-im-Praktikum-2028_R-095000"
+ },
  "phd student in acute leukemia research department of hematology oncology": {
   "active": true,
   "deadline": "",
@@ -5607,6 +5955,27 @@
   "status_hint": "new",
   "title": "Postdoctoral Researcher (f/m/x) Brain-Body Axis in Human Metabolism",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1518060.html"
+ },
+ "praktikant marketing|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Neuss, North Rhine-Westphalia, Germany",
+  "reason": "This is a marketing internship in Neuss. An internship in an unrelated field is not a fit.",
+  "score": 10,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Praktikant:in - Marketing (w/m/d)",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Neuss-North-Rhine-Westphalia-Germany/Praktikant-in---Marketing--w-m-d-_R-109816-1"
  },
  "praktikum internal audit|biontech": {
   "active": true,
@@ -6088,14 +6457,19 @@
   "employer": "Phorms",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "Frankfurt area",
+  "reason": "Bilingual Phorms after-school assistant role, often open without Erzieher certification, where her native English helps. The role is part-time and unrelated to public health.",
+  "score": 58,
+  "scored_on": "2026-12-06",
   "sources": [
    "Phorms"
   ],
   "status_hint": "new",
   "title": "Pädagogischer Mitarbeiter (m/w/d) im Hort Teilzeit Steinbach (Taunus) Grundschule",
+  "track": "ub",
   "url": "/karriere/jobs/job/paedagogischer-mitarbeiter-mwd-im-hort-786/"
  },
  "qc analytical expert befristet bis 31 12 2028|sanofi": {
@@ -6786,14 +7160,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Logistics dispatch role, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sachbearbeiter Disposition im Containerdienst",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003271678-S"
  },
  "sachbearbeiter disposition in akten und datenvernichtung": {
@@ -7127,6 +7506,43 @@
   "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516489.html"
  },
+ "sales director surgical vision dach|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": true,
+  "first_seen": "2026-12-06",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "2 Locations",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Sales Director (m/w/d) Surgical Vision DACH",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Karlsruhe-Baden-Wurttemberg-Germany/Sales-Director--m-w-d--Surgical-Vision-DACH_R-102028-1"
+ },
+ "sales lead east ep ice intracardiac echocardiography|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "ok",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "2 Locations, Hamburg, Germany",
+  "reason": "This is a sales leadership role in cardiology devices, which is not a fit.",
+  "score": 3,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Sales Lead East EP ICE (Intracardiac Echocardiography)",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Vienna-Austria/Sales-Lead-East-EP-ICE--Intracardiac-Echocardiography-_R-109758"
+ },
  "sales manager b2b region frankfurt": {
   "active": true,
   "deadline": "",
@@ -7253,6 +7669,27 @@
   "title": "SB Bachelor im Gesundheits-/ Pflegebereich im Dez. 241",
   "track": "none",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1514839.html"
+ },
+ "senior clinical consultant electrophysiology region südwest|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "3 Locations",
+  "reason": "This senior EP clinical role requires cardiology lab experience she lacks.",
+  "score": 4,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Senior Clinical Consultant (m/w/d) Electrophysiology- Region Südwest",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/Senior-Clinical-Consultant--m-w-d--Electrophysiology--Region-Sdwest_R-109825"
  },
  "senior consultant aufsichtsrecht prüfungsnahe beratung financial services": {
   "active": true,
@@ -7439,14 +7876,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Financial transaction services role, which is not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Consultant Transaction Services / Financial Services Industry (m/w/d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-468866_48577-1-S"
  },
  "senior consultant transactions spa advice": {
@@ -7550,6 +7992,27 @@
   "title": "Senior Engineer Process Equipment",
   "url": "https://jobs.biontech.com/job/Mainz-Senior-Engineer-Process-Equipment-RP-55131/1453729233/"
  },
+ "senior field service technician emea latam|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "ok",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Aachen, North Rhine-Westphalia, Germany",
+  "reason": "This is a field service technician role, which is technical and not a fit.",
+  "score": 2,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Senior Field Service Technician EMEA & LATAM (m/f/d)",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Aachen-North-Rhine-Westphalia-Germany/Senior-Field-Service-Technician-EMEA---LATAM--m-f-d-_R-088046"
+ },
  "senior ingenieur tga hlk planung": {
   "active": true,
   "deadline": "",
@@ -7630,14 +8093,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Senior AI strategy role that is both unrelated and too senior for her.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Senior Manager AI Strategy & Enterprise Transformation (w|m|d)",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15835-000903005de001-S"
  },
  "senior manager beratung financial accounting und transaction": {
@@ -8111,14 +8579,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "mittel",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "A security control-room job is unrelated to public health or her transitional targets.",
+  "score": 3,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sicherheitsmitarbeiter (m/w/d) Sicherheitszentrale | 18,56 €",
+  "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a682e7001-S"
  },
  "solution architect managed data aiops": {
@@ -8248,14 +8721,19 @@
   "employer": "",
   "excluded": false,
   "first_seen": "2026-12-06",
+  "german": "hoch",
   "hint": "ub",
   "last_seen": "2026-12-06",
   "location": "",
+  "reason": "Social work role somewhat related to her counselling and community work. However, it likely requires a German Sozialpädagogik degree and fluent German; details are unknown.",
+  "score": 40,
+  "scored_on": "2026-12-06",
   "sources": [
    "Arbeitsagentur"
   ],
   "status_hint": "new",
   "title": "Sozialpädagogische Fachkraft (m/w/d) für unser Referat Arbeitshilfen",
+  "track": "ub",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004039382-S"
  },
  "specialist global qa data governance|biontech": {
@@ -8336,6 +8814,48 @@
   "title": "Sr. Key Account Manager Genossenschaftliche Finanzgruppe (m/w/d)",
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19899-0069006306-S"
+ },
+ "sr medical science liaison lung cancer region baden württemberg bayern|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "6 Locations",
+  "reason": "A senior MSL role usually requires an MD, PharmD or PhD plus oncology expertise. She lacks these.",
+  "score": 8,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Sr. Medical Science Liaison (m/w/d) Lung Cancer- Region Baden-Württemberg & Bayern",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Neuss-North-Rhine-Westphalia-Germany/Sr-Medical-Science-Liaison--m-w-d--Lung-Cancer--Region-Baden-Wrttemberg---Bayern_R-113182"
+ },
+ "sr medical science liaison multiples myelom gebiet nordwest|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "2 Locations",
+  "reason": "An MSL role in haematology usually requires an MD, PharmD or PhD. It is also far from Frankfurt.",
+  "score": 8,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "(Sr) Medical Science Liaison (m/w/d) Multiples Myelom - Gebiet Nordwest",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Neuss-North-Rhine-Westphalia-Germany/XMLNAME--Sr--Medical-Science-Liaison--m-w-d--Multiples-Myelom---Gebiet-Nordwest_R-096679"
  },
  "stadtangestellte r für das gesundheitsamt|stadt bremerhaven": {
   "active": true,
@@ -8537,6 +9057,27 @@
   "title": "Steuerberater M&A Tax (m/w/d)",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004006143-S"
  },
+ "strategic account manager surgical vision region dach|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "9 Locations",
+  "reason": "This is a medtech sales account role with no public health link. Sales is outside her targets.",
+  "score": 5,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Strategic Account Manager (m/w/d) Surgical Vision - Region DACH",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Karlsruhe-Baden-Wurttemberg-Germany/Strategic-Account-Manager--m-w-d--Surgical-Vision---Region-DACH_R-102448"
+ },
  "strategic program manager biomedical engineering|helmholtz zentrum münchen deutsches fors": {
   "active": true,
   "deadline": "29.01.27",
@@ -8552,6 +9093,22 @@
   "status_hint": "new",
   "title": "Strategic Program Manager - Biomedical Engineering (f/m/x)",
   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1512179.html"
+ },
+ "strategy operations director|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": true,
+  "first_seen": "2026-12-06",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Neuss, North Rhine-Westphalia, Germany",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Strategy & Operations Director (m/w/d)",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Neuss-North-Rhine-Westphalia-Germany/Strategy---Operations-Director--m-w-d-_R-112769-1"
  },
  "straßenkontrolleur": {
   "active": true,
@@ -8874,6 +9431,22 @@
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1201338543-S"
  },
+ "territory manager im außendienst electrophysiology region bayern|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": true,
+  "first_seen": "2026-12-06",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Norderstedt, Schleswig-Holstein, Germany",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Territory Manager (d/m/w) im Außendienst Electrophysiology - Region Bayern",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/Territory-Manager--d-m-w--im-Auendienst-Electrophysiology---Region-Bayern_R-021027"
+ },
  "traditionskanzlei rechtsanwaltsfachangestellte r ohne englisch": {
   "active": true,
   "deadline": "",
@@ -8889,6 +9462,22 @@
   "status_hint": "new",
   "title": "Traditionskanzlei Rechtsanwaltsfachangestellte/r ohne Englisch",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000732939-S"
+ },
+ "trainee sales johnson johnson electrophysiology associate clinical consultant im außendien|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": true,
+  "first_seen": "2026-12-06",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "2 Locations",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Trainee Sales – Johnson & Johnson Electrophysiology Associate Clinical Consultant (d/m/w) im Außendienst Region: Nord-West (Hannover, Braunschweig, Göttingen)",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Hannover-Lower-Saxony-Germany/Trainee-Sales---Johnson---Johnson-Electrophysiology-Associate-Clinical-Consultant--d-m-w--im-Auendienst--Region--Nord-West--Hannover--Braunschweig--Gttingen-_R-109059"
  },
  "traineeprogramm medical marketing sales|sanofi": {
   "active": true,
@@ -8931,6 +9520,132 @@
   "title": "Tribünenleiter (m/w/d)",
   "track": "none",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15874-44600806-1127-S"
+ },
+ "ultrasound clinical account specialist cardiac imaging structural heart|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Duelmen, Germany, 6 Locations",
+  "reason": "This is a cardiac imaging sales and clinical role. She lacks the required background.",
+  "score": 3,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Ultrasound Clinical Account Specialist, Cardiac Imaging & Structural Heart",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Duelmen-Germany/Ultrasound-Clinical-Account-Specialist--Cardiac-Imaging---Structural-Heart_R-110414"
+ },
+ "ultrasound clinical specialist france|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "ok",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "15 Locations",
+  "reason": "This clinical ultrasound role in France does not fit her qualifications or location.",
+  "score": 3,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Ultrasound Clinical Specialist- France",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Issy-les-Moulineaux-France/Ultrasound-Clinical-Specialist--EMEA_R-109613"
+ },
+ "ultrasound clinical specialist germany|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "hoch",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "Berlin, Germany",
+  "reason": "This clinical device specialist role in Berlin requires sonography expertise she lacks.",
+  "score": 5,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Ultrasound Clinical Specialist- Germany",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Berlin-Germany/Ultrasound-Clinical-Specialist--EMEA_R-109745"
+ },
+ "ultrasound clinical specialist italy|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "ok",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "2 Locations",
+  "reason": "This is a clinical ultrasound specialist role in Italy. It needs clinical or sonography skills she lacks.",
+  "score": 3,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Ultrasound Clinical Specialist- Italy",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Imperia-Italy/Ultrasound-Clinical-Specialist--EMEA_R-109749"
+ },
+ "ultrasound clinical specialist sweden|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "ok",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "2 Locations",
+  "reason": "This clinical ultrasound role in Sweden does not fit her qualifications or location.",
+  "score": 3,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "Ultrasound Clinical Specialist- Sweden",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Solna-Stockholm-County-Sweden/Ultrasound-Clinical-Specialist--EMEA_R-109753"
+ },
+ "vas business process senior manager|j j": {
+  "active": true,
+  "deadline": "",
+  "employer": "J&J",
+  "excluded": false,
+  "first_seen": "2026-12-06",
+  "german": "ok",
+  "hint": "ph",
+  "last_seen": "2026-12-06",
+  "location": "2 Locations, Norderstedt, Schleswig-Holstein, Germany",
+  "reason": "A senior business process role with no apparent health promotion or data-insight focus. Details are unclear from the title alone.",
+  "score": 8,
+  "scored_on": "2026-12-06",
+  "sources": [
+   "J&J"
+  ],
+  "status_hint": "new",
+  "title": "VAS Business Process Senior Manager",
+  "track": "none",
+  "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Leiden-South-Holland-Netherlands/VAS-Business-Process-Senior-Manager_R-114294"
  },
  "verkäufer mit filialverantwortung": {
   "active": true,
