@@ -109,7 +109,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Frankfurt am Main, Hesse, Germany",
-  "reason": "The role is local to Frankfurt, but it is device sales requiring EP clinical knowledge. It is not a fit.",
+  "reason": "The role is local to Frankfurt, but it is medical device sales in electrophysiology. Sales work and the required clinical knowledge rule it out.",
+  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -129,7 +130,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Norderstedt, Schleswig-Holstein, Germany",
-  "reason": "This is a contact lens sales and development role in the Hamburg area. Sales is not a fit for her.",
+  "reason": "This is a contact lens sales and development role in Hamburg. It is sales work, far away and outside her field.",
+  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -513,7 +515,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Norderstedt, Schleswig-Holstein, Germany",
-  "reason": "This medtech clinical role in the north requires a clinical background. It is far away and not public health.",
+  "reason": "This is a medtech clinical support role in northern Germany that needs clinical or technical training. It is also far from Frankfurt.",
+  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -533,7 +536,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "4 Locations, 3 Locations, Hamburg, Germany (+1 more)",
-  "reason": "This is a medtech clinical consultant role supporting procedures, which typically requires a clinical or technical background. It is not public health.",
+  "reason": "This is a medtech clinical support role, typically in electrophysiology or cardiac care. It needs clinical or technical experience she does not have.",
+  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -1565,7 +1569,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "8 Locations",
-  "reason": "This is a commercial sales role, which is not a fit.",
+  "reason": "This is a sales development role for cardiac devices, which falls outside her targets.",
+  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -2367,7 +2372,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Neuss, North Rhine-Westphalia, Germany",
-  "reason": "A dual Bachelor's programme in Neuss is far below her MPH level. It is effectively a training position, not a job.",
+  "reason": "This is a dual bachelor's study programme in Neuss, which is below her MPH level and far from Frankfurt. It would not advance her career.",
+  "score": 15,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -2624,7 +2630,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "13 Locations",
-  "reason": "This is a senior sales lead role, which is not a fit.",
+  "reason": "This is a senior EMEA sales lead role in a medtech niche, which is not a fit for her.",
+  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -2686,7 +2693,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "6 Locations",
-  "reason": "This is a technical equipment role. Engineering-type work is excluded from her targets.",
+  "reason": "This is a technical equipment role in ophthalmic surgery and needs technical qualifications she does not have.",
+  "score": 4,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -4047,7 +4055,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Norderstedt, Schleswig-Holstein, Germany",
-  "reason": "This is a senior HR leadership role at a supply chain site in northern Germany. Her wellbeing-event experience is only tangential.",
+  "reason": "This is an HR leadership role at a supply chain site in the north. Her wellbeing event work is only a weak link, and the role is too senior and too far away.",
+  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -4321,7 +4330,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "10 Locations",
-  "reason": "This is a cardiology device product and marketing role requiring EP clinical background. It has no public health link.",
+  "reason": "This is a medtech product and marketing role in electrophysiology. It needs technical and clinical background she does not have.",
+  "score": 6,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -6607,7 +6617,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Neuss, North Rhine-Westphalia, Germany",
-  "reason": "This is a marketing internship in Neuss. An internship in an unrelated field is not a fit.",
+  "reason": "This is a marketing internship in Neuss. It is an internship, outside her field and far from Frankfurt.",
+  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -8300,11 +8311,12 @@
   "employer": "J&J",
   "excluded": false,
   "first_seen": "2026-12-06",
-  "german": "ok",
+  "german": "mittel",
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "2 Locations, Hamburg, Germany",
-  "reason": "This is a sales leadership role in cardiology devices, which is not a fit.",
+  "reason": "This is a senior sales lead role in cardiology devices, outside her field and too senior.",
+  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -8504,7 +8516,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "3 Locations",
-  "reason": "This senior EP clinical role requires cardiology lab experience she lacks.",
+  "reason": "This is a senior electrophysiology clinical role that needs cardiac or clinical expertise she lacks.",
+  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -8825,7 +8838,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Aachen, North Rhine-Westphalia, Germany",
-  "reason": "This is a field service technician role, which is technical and not a fit.",
+  "reason": "This is a field service technician role requiring an engineering background, which she does not have.",
+  "score": 2,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -9763,7 +9777,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "6 Locations",
-  "reason": "A senior MSL role usually requires an MD, PharmD or PhD plus oncology expertise. She lacks these.",
+  "reason": "A Medical Science Liaison role usually requires an MD, PharmD or PhD plus oncology expertise, which she lacks.",
+  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -9783,7 +9798,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "2 Locations",
-  "reason": "An MSL role in haematology usually requires an MD, PharmD or PhD. It is also far from Frankfurt.",
+  "reason": "This Medical Science Liaison role in myeloma likely requires a scientific doctorate or medical degree she lacks, and it is located in the northwest.",
+  "score": 6,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -10024,7 +10040,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "9 Locations",
-  "reason": "This is a medtech sales account role with no public health link. Sales is outside her targets.",
+  "reason": "This is a medical device sales role. She has no link to sales, and it is outside her target fields.",
+  "score": 8,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -10487,7 +10504,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Duelmen, Germany, 6 Locations",
-  "reason": "This is a cardiac imaging sales and clinical role. She lacks the required background.",
+  "reason": "This cardiac imaging sales and clinical role is not a fit for her background.",
+  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -10507,7 +10525,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "15 Locations",
-  "reason": "This clinical ultrasound role in France does not fit her qualifications or location.",
+  "reason": "This clinical imaging role in France is not a fit for her qualifications or location.",
+  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -10527,7 +10546,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "Berlin, Germany",
-  "reason": "This clinical device specialist role in Berlin requires sonography expertise she lacks.",
+  "reason": "This clinical ultrasound specialist role likely needs sonography or clinical training she lacks, and it is based in Berlin.",
+  "score": 5,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -10547,7 +10567,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "2 Locations",
-  "reason": "This is a clinical ultrasound specialist role in Italy. It needs clinical or sonography skills she lacks.",
+  "reason": "This clinical ultrasound role in Italy needs clinical and imaging expertise she does not have.",
+  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -10567,7 +10588,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "2 Locations",
-  "reason": "This clinical ultrasound role in Sweden does not fit her qualifications or location.",
+  "reason": "This clinical imaging role in Sweden is not a fit for her qualifications or location.",
+  "score": 3,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"
@@ -10587,7 +10609,8 @@
   "hint": "ph",
   "last_seen": "2026-12-06",
   "location": "2 Locations, Norderstedt, Schleswig-Holstein, Germany",
-  "reason": "A senior business process role with no apparent health promotion or data-insight focus. Details are unclear from the title alone.",
+  "reason": "This is a senior business process role unrelated to public health. It is too senior and outside her field.",
+  "score": 10,
   "scored_on": "2026-12-06",
   "sources": [
    "J&J"

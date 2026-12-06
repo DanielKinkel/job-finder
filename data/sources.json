@@ -1,5 +1,5 @@
 {
- "run": "2026-12-06T17:48+00:00",
+ "run": "2026-12-06T18:07+00:00",
  "sources": {
   "Arbeitsagentur": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "Workday (EMBL, J&J, Bayer)": {
    "ok": true,
-   "count": 58,
+   "count": 42,
    "error": ""
   },
   "BioNTech": {
@@ -37,6 +37,6 @@
    "error": ""
   }
  },
- "scored_this_run": 347,
+ "scored_this_run": 23,
  "waiting_for_score": 0
 }

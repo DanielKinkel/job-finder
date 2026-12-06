@@ -1,0 +1,154 @@
+{
+ "key": "consultant public health|pricewaterhousecoopers gmbh wpg",
+ "title": "Consultant Public Health (w/m/d)",
+ "employer": "PricewaterhouseCoopers GmbH WPG",
+ "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960769-S",
+ "score": 72,
+ "generated": "2026-12-06",
+ "language": "de",
+ "model": "claude-opus-5-5",
+ "files": [
+  "Hamilton_Anschreiben_PricewaterhouseCoopers_GmbH_WPG.docx",
+  "Hamilton_Anschreiben_PricewaterhouseCoopers_GmbH_WPG.pdf",
+  "Hamilton_Lebenslauf_PricewaterhouseCoopers_GmbH_WPG.docx",
+  "Hamilton_Lebenslauf_PricewaterhouseCoopers_GmbH_WPG.pdf"
+ ],
+ "review": {
+  "fit_summary": "Your MPH, CHA/CHIP leadership, data analysis and stakeholder facilitation map well to PwC's call for healthcare experience, strategy-to-implementation work and responsibility in projects. Gaps are the lack of consulting and German healthcare system experience (Krankenhaus, GKV, digital/AI) and a degree outside the listed economics/informatics fields, though 'vergleichbar' leaves room.",
+  "keywords_mirrored": [
+   "Consultant Public Health (w/m/d)",
+   "Public Health",
+   "Gesundheitswesen",
+   "von der Strategie bis zur Umsetzung",
+   "Verantwortung im Projektkontext",
+   "strategische, organisatorische Fragestellungen",
+   "interdisziplinär",
+   "Public-Health-Team",
+   "Teamgeist",
+   "Deutsch- und Englischkenntnisse",
+   "Consulting"
+  ],
+  "requirements_not_met": [
+   "Degree in economics, business informatics, health economics, health care management, medicine/medical informatics or data science (MPH may count as 'comparable', but not one of the listed fields)",
+   "Consulting experience",
+   "Experience with the German healthcare system (hospital transformation, GKV/statutory health insurance)",
+   "Experience in digital transformation, AI-supported processes or health economics",
+   "Explicit evidence of travel willingness/flexibility for consulting (not in MASTER)"
+  ],
+  "please_check": [
+   "Confirm the salutation: the posting does not state the gender of Noemia Gryzia; 'Liebe Noemia Gryzia' is gender-neutral and matches the du-form – adjust if you prefer 'Liebe Frau Gryzia'.",
+   "Posting asks for 'sehr gute' German; C1 is stated as is – make sure you are comfortable with client-facing work in German.",
+   "Posting requires travel willingness and flexibility; add a sentence if you can confirm it.",
+   "Choose your preferred office location (Frankfurt am Main and others are listed) and mention it if desired.",
+   "Start date 'nächstmöglicher Zeitpunkt': consider adding your earliest availability.",
+   "Check whether you have any experience with project management or software tools you could add truthfully."
+  ]
+ },
+ "tailored": {
+  "language": "de",
+  "employer_name": "PricewaterhouseCoopers GmbH WPG",
+  "employer_address_lines": [
+   "60327 Frankfurt am Main"
+  ],
+  "contact_person": "Noemia Gryzia",
+  "job_reference": "",
+  "cv": {
+   "headline": "Public Health (MPH) | Consultant Public Health – Strategie, Datenanalyse und Umsetzung im Gesundheitswesen",
+   "summary": "Master of Public Health (MPH, Note ca. 1,1) mit Erfahrung im Gesundheitswesen, Projekte von der Strategie bis zur Umsetzung zu begleiten: Leitung des dreijährigen Community Health Assessment (CHA) und Improvement Plan (CHIP) eines US-Kreisgesundheitsamts. Stärken in der Analyse von Gesundheitsdaten, Mixed-Methods-Synthese und verständlicher Ergebnispräsentation für Führungsebene und Partner. Englisch als Muttersprache, Deutsch auf C1-Niveau seit dem Umzug nach Deutschland 2025. Verantwortung im Projektkontext und interdisziplinäre Zusammenarbeit mit Verwaltung, Politik und Partnern.",
+   "competencies": [
+    "Strategieentwicklung und Umsetzungsbegleitung im Gesundheitswesen",
+    "Analyse von Gesundheitsindikatoren und Bevölkerungsdaten",
+    "Mixed-Methods-Analyse (quantitativ und qualitativ)",
+    "Projektkoordination, Zeit- und Ressourcenplanung",
+    "Stakeholder-Management und Moderation von Arbeitsgruppen",
+    "Ergebnispräsentation für Führungsebene und Fachfremde",
+    "Konzeption und Durchführung von Schulungen",
+    "Budgetverantwortung und Berichtswesen für Fördermittel",
+    "Interdisziplinäre und sektorübergreifende Zusammenarbeit",
+    "Interkulturelle Kommunikation"
+   ],
+   "experience": [
+    {
+     "id": "kane",
+     "bullets": [
+      "Leitete den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) des Kreisgesundheitsamts – von der Analyse bis zur Umsetzung.",
+      "Analysierte Gesundheitsindikatoren, Bevölkerungstrends und gesundheitliche Ungleichheiten und übersetzte die Ergebnisse in strategische Prioritäten für Initiativen und Maßnahmen des Gesundheitsamts.",
+      "Integrierte über sieben quantitative Sekundärdatenquellen und vier Primärdatenquellen (drei qualitativ) zu einem Gesamtbild; deckte Versorgungslücken und Bedarfe verschiedener Bevölkerungsgruppen auf.",
+      "Moderierte monatliche Sitzungen einer 20-köpfigen Arbeitsgruppe aus Führungskräften, Mandatsträger:innen und Partnern zu Datenergebnissen, Zeitplänen und Umsetzungsfortschritt in vier Handlungsfeldern.",
+      "Führte 30+ Schulungen für Fachbereiche und Partnerorganisationen durch; präsentierte Ergebnisse, Implikationen und Limitationen verständlich für Führungsebene und fachfremdes Publikum."
+     ]
+    },
+    {
+     "id": "protocall",
+     "bullets": [
+      "Leistete unmittelbare Krisenberatung für Menschen unterschiedlichster Hintergründe, darunter mehrsprachige und neurodivergente Anrufende, bei Suizidgedanken, Gewalterfahrungen und Substanzkonsum.",
+      "Bewertete Risiken, intervenierte in Notfällen und passte die Kommunikation (einfache Sprache, ruhiges Tempo, Dolmetschende) an Stresssituationen an.",
+      "Vermittelte bedarfsgerechte Unterstützungsangebote wie Rechts- und Finanzberatung sowie langfristige, kostengünstige Beratungsprogramme; dokumentierte alle Kontakte gründlich und präzise."
+     ]
+    },
+    {
+     "id": "mpca",
+     "bullets": [
+      "Setzte mehrere Gesundheitsförderungsprogramme um, verwaltete Budgets, erstellte monatliche Berichte für Vorgesetzte und stellte die Einhaltung von Förderauflagen sicher.",
+      "Begleitete 40+ Patient:innen in wöchentlichem Gesundheitscoaching mit individuellen, verhaltenswissenschaftlich fundierten Plänen (Rauchentwöhnung, Prävention chronischer Erkrankungen, Lebensstiländerung).",
+      "Plante eine zweitägige Veranstaltung zur psychischen Gesundheit mit, die 200+ Menschen erreichte, mit 6 Fachvorträgen und Infoständen von 17 sektorübergreifenden Organisationen."
+     ]
+    }
+   ],
+   "volunteer": [
+    {
+     "id": "lotsin",
+     "bullets": [
+      "Plant und gestaltet ein monatliches Gesundheitscafé zu Ernährung, Bewegung, Stressbewältigung und Wohlbefinden mit.",
+      "Unterstützt Planung und Budgetentwurf für einen stadtweiten Gesundheitstag.",
+      "Vertrat das Freiwilligenzentrum Offenbach und die Caritas beim Selbsthilfegruppentag in Offenbach."
+     ]
+    }
+   ],
+   "volunteer_first": false
+  },
+  "letter": {
+   "subject": "Bewerbung als Consultant Public Health (w/m/d)",
+   "salutation": "Liebe Noemia Gryzia,",
+   "paragraphs": [
+    "ihr sucht für euren Geschäftsbereich Consulting eine Consultant Public Health (w/m/d), die Projekte im Gesundheitswesen von der Strategie bis zur Umsetzung begleitet. Genau das war mein Alltag als Community Health Planner III beim Kane County Health Department in den USA – und diese Erfahrung möchte ich in euer deutschlandweit vernetztes Public-Health-Team einbringen.",
+    "Dort habe ich den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) geleitet. Ich habe über sieben quantitative und vier Primärdatenquellen zu einem Gesamtbild zusammengeführt, Versorgungslücken sowie Bedarfe verschiedener Bevölkerungsgruppen herausgearbeitet und daraus strategische Prioritäten für das Gesundheitsamt abgeleitet. Mit meinem Master of Public Health (Note ca. 1,1) bringe ich das methodische Fundament mit, um strategische und organisatorische Fragestellungen datenbasiert zu beantworten.",
+    "Verantwortung im Projektkontext habe ich früh übernommen: Ich habe eine 20-köpfige Arbeitsgruppe aus Führungskräften, Mandatsträger:innen und Partnern monatlich moderiert, Zeitpläne und Umsetzungsfortschritt in vier Handlungsfeldern gesteuert und über 30 Schulungen durchgeführt. Komplexe Ergebnisse präsentiere ich verständlich – für die Führungsebene ebenso wie für fachfremdes Publikum. Bei der Michigan Primary Care Association habe ich zudem Programme umgesetzt, Budgets verwaltet und Förderauflagen eingehalten.",
+    "Seit meinem Umzug nach Deutschland 2025 spreche ich Deutsch auf C1-Niveau und arbeite bereits auf Deutsch als ehrenamtliche Gesundheitslotsin beim Freiwilligenzentrum Offenbach, wo ich unter anderem den Budgetentwurf für einen Gesundheitstag mitplane. Englisch ist meine Muttersprache – ein Vorteil für internationale Projekte, Quellen und Teams.",
+    "Über die Gelegenheit, euch in einem persönlichen Gespräch mehr über meine Erfahrung zu erzählen, freue ich mich sehr."
+   ],
+   "closing": "Mit freundlichen Grüßen"
+  },
+  "review": {
+   "fit_summary": "Your MPH, CHA/CHIP leadership, data analysis and stakeholder facilitation map well to PwC's call for healthcare experience, strategy-to-implementation work and responsibility in projects. Gaps are the lack of consulting and German healthcare system experience (Krankenhaus, GKV, digital/AI) and a degree outside the listed economics/informatics fields, though 'vergleichbar' leaves room.",
+   "keywords_mirrored": [
+    "Consultant Public Health (w/m/d)",
+    "Public Health",
+    "Gesundheitswesen",
+    "von der Strategie bis zur Umsetzung",
+    "Verantwortung im Projektkontext",
+    "strategische, organisatorische Fragestellungen",
+    "interdisziplinär",
+    "Public-Health-Team",
+    "Teamgeist",
+    "Deutsch- und Englischkenntnisse",
+    "Consulting"
+   ],
+   "requirements_not_met": [
+    "Degree in economics, business informatics, health economics, health care management, medicine/medical informatics or data science (MPH may count as 'comparable', but not one of the listed fields)",
+    "Consulting experience",
+    "Experience with the German healthcare system (hospital transformation, GKV/statutory health insurance)",
+    "Experience in digital transformation, AI-supported processes or health economics",
+    "Explicit evidence of travel willingness/flexibility for consulting (not in MASTER)"
+   ],
+   "please_check": [
+    "Confirm the salutation: the posting does not state the gender of Noemia Gryzia; 'Liebe Noemia Gryzia' is gender-neutral and matches the du-form – adjust if you prefer 'Liebe Frau Gryzia'.",
+    "Posting asks for 'sehr gute' German; C1 is stated as is – make sure you are comfortable with client-facing work in German.",
+    "Posting requires travel willingness and flexibility; add a sentence if you can confirm it.",
+    "Choose your preferred office location (Frankfurt am Main and others are listed) and mention it if desired.",
+    "Start date 'nächstmöglicher Zeitpunkt': consider adding your earliest availability.",
+    "Check whether you have any experience with project management or software tools you could add truthfully."
+   ]
+  }
+ }
+}

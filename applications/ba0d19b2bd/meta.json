@@ -1,0 +1,162 @@
+{
+ "key": "mitarbeiter für die gesundheitsberichterstattung der eg 13 tv l|niedersächsisches landesgesundheitsamt",
+ "title": "Mitarbeiter*in (m/w/d) für die Gesundheitsberichterstattung der EG 13 TV-L",
+ "employer": "Niedersächsisches Landesgesundheitsamt",
+ "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Niedersaechsisches-Landesgesundheitsamt/2026/12/6741847.html",
+ "score": 70,
+ "generated": "2026-12-06",
+ "language": "de",
+ "model": "claude-opus-5-5",
+ "files": [
+  "Hamilton_Anschreiben_Niedersächsisches_Landesgesundheitsamt.docx",
+  "Hamilton_Anschreiben_Niedersächsisches_Landesgesundheitsamt.pdf",
+  "Hamilton_Lebenslauf_Niedersächsisches_Landesgesundheitsamt.docx",
+  "Hamilton_Lebenslauf_Niedersächsisches_Landesgesundheitsamt.pdf"
+ ],
+ "review": {
+  "fit_summary": "Your CHA/CHIP leadership maps well onto health reporting, health indicators, municipal health planning and coordination with local health offices, and your MPH meets the formal degree requirement. The main gaps are hands-on statistics software, digital data collection systems, oral/dental health and statutory health insurance routine data, which the posting weights heavily.",
+  "keywords_mirrored": [
+   "Gesundheitsberichterstattung",
+   "Public Health",
+   "Gesundheitsindikatoren",
+   "kommunale Gesundheitsplanung",
+   "Nutzung und Bewertung von Gesundheitsdaten",
+   "fachliche Abstimmung",
+   "Qualifizierung von Mitarbeitenden",
+   "Determinanten",
+   "Chancengleichheit",
+   "Gesundheitsförderung und Prävention",
+   "Kommunikations- und Teamfähigkeit",
+   "Mitarbeiter*in"
+  ],
+  "requirements_not_met": [
+   "Statistical software (R, STATA, SPSS) and 'gute Statistikkenntnisse' are not documented in MASTER",
+   "No documented experience introducing digital data collection, transmission and processing procedures or dashboards",
+   "No documented experience with oral/dental health of children (Mundgesundheit/Zahngesundheit)",
+   "No documented experience with statutory health insurance routine data (GKV-Routinedaten)",
+   "Data protection (Datenschutz) and data quality expertise not explicitly documented",
+   "MPH quantitative focus not stated in MASTER"
+  ],
+  "please_check": [
+   "The posting requires your earliest possible start date (frühestmöglicher Eintrittstermin) – add it; the position starts 15.02.2027",
+   "Add an e-mail address for correspondence, as requested",
+   "If you have used R, STATA, SPSS or other statistics tools (e.g. in your MPH), add them truthfully to MASTER – this is a key requirement",
+   "Apply via the online module (Stellennummer 119198) and quote Kennziffer V/2026/17/R; deadline 13.12.2026",
+   "Note the role is part-time (23.88 h/week), fixed-term until 17.02.2029, located in Hannover – confirm this works for you",
+   "Consider attaching the ZAB evaluation, since a recognised Master degree is a formal requirement"
+  ]
+ },
+ "tailored": {
+  "language": "de",
+  "employer_name": "Niedersächsisches Landesgesundheitsamt",
+  "employer_address_lines": [
+   "Niedersächsisches Landesgesundheitsamt",
+   "Abteilung Z",
+   "z. H. Frau Rospond",
+   "Roesebeckstr. 4-6",
+   "30449 Hannover"
+  ],
+  "contact_person": "Wiebke Rospond",
+  "job_reference": "V/2026/17/R",
+  "cv": {
+   "headline": "Public Health (MPH) | Gesundheitsberichterstattung, Gesundheitsindikatoren und kommunale Gesundheitsplanung",
+   "summary": "Master of Public Health (MPH) mit Erfahrung in datenbasierter kommunaler Gesundheitsplanung: Leitung eines Community Health Assessment mit Analyse von Gesundheitsindikatoren und Integration quantitativer und qualitativer Datenquellen. Stärken in der fachlichen Abstimmung mit kommunalen Akteuren, der Qualifizierung von Mitarbeitenden und der verständlichen Aufbereitung von Ergebnissen. Englisch als Muttersprache, Deutsch auf C1-Niveau seit dem Umzug nach Deutschland 2025. Schwerpunkt auf Determinanten und Chancengleichheit in Gesundheitsförderung und Prävention.",
+   "competencies": [
+    "Kommunale Gesundheitsplanung (CHA/CHIP)",
+    "Analyse von Gesundheitsindikatoren und Bevölkerungstrends",
+    "Integration quantitativer und qualitativer Datenquellen",
+    "Gesundheitliche Chancengleichheit und Determinanten",
+    "Fachliche Abstimmung mit kommunalen Akteuren",
+    "Qualifizierung und Schulung von Mitarbeitenden",
+    "Verständliche Kommunikation von Datenergebnissen",
+    "Gesundheitsförderung und Prävention",
+    "Projektkoordination und Berichtswesen",
+    "Interdisziplinäre und sektorübergreifende Zusammenarbeit"
+   ],
+   "experience": [
+    {
+     "id": "kane",
+     "bullets": [
+      "Leitete den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) des Kreises als Grundlage der kommunalen Gesundheitsplanung.",
+      "Analysierte zentrale Gesundheitsindikatoren, Bevölkerungstrends und gesundheitliche Ungleichheiten; übersetzte die Ergebnisse in strategische Planungsprioritäten für Maßnahmen des Gesundheitsamts.",
+      "Integrierte mehr als sieben quantitative Sekundärdatenquellen und vier Primärdatenquellen (drei qualitativ) zu einem Gesamtbild; deckte Versorgungslücken und Bedarfe verschiedener Bevölkerungsgruppen auf.",
+      "Steuerte monatliche Sitzungen einer 20-köpfigen Arbeitsgruppe aus Führungskräften, Mandatsträger*innen und kommunalen Partnern zu Datenerkenntnissen, Zeitplänen und Umsetzungsstand in vier Handlungsfeldern.",
+      "Führte 30+ Schulungen für Abteilungen des Gesundheitsamts und Partnerorganisationen durch; erläuterte Ergebnisse, Implikationen und Limitationen verständlich für fachfremde Zielgruppen und Leitungsebene."
+     ]
+    },
+    {
+     "id": "protocall",
+     "bullets": [
+      "Dokumentierte alle Beratungskontakte vollständig und präzise; schätzte Risiken ein und intervenierte bei Bedarf in Notfällen.",
+      "Leistete unmittelbare, empathische Krisenunterstützung für Menschen unterschiedlicher Herkunft, darunter mehrsprachige und neurodivergente Anrufende.",
+      "Passte die Kommunikation an (einfache Sprache, langsameres Tempo, Dolmetschende) und vermittelte passgenaue Hilfsangebote wie Rechts- und Finanzberatung."
+     ]
+    },
+    {
+     "id": "mpca",
+     "bullets": [
+      "Setzte mehrere Programme der Gesundheitsförderung um, verwaltete Budgets, erstellte monatliche Berichte und stellte die Einhaltung von Förderauflagen sicher.",
+      "Begleitete 40+ Patient*innen mit wöchentlichem Gesundheitscoaching und entwickelte individuelle, verhaltenswissenschaftlich fundierte Pläne zu Rauchentwöhnung und Prävention chronischer Erkrankungen.",
+      "Plante eine zweitägige Veranstaltung zur psychischen Gesundheit mit, die 200+ Menschen erreichte, mit 6 Fachvorträgen und 17 sektorübergreifenden Organisationen."
+     ]
+    }
+   ],
+   "volunteer": [
+    {
+     "id": "lotsin",
+     "bullets": [
+      "Plant und gestaltet ein monatliches Gesundheitscafé zu Ernährung, Bewegung, Stressbewältigung und Wohlbefinden mit.",
+      "Unterstützt Planung und Budgetentwurf für einen stadtweiten Gesundheitstag.",
+      "Vertrat das Freiwilligenzentrum Offenbach und die Caritas beim Selbsthilfegruppentag in Offenbach."
+     ]
+    }
+   ],
+   "volunteer_first": false
+  },
+  "letter": {
+   "subject": "Bewerbung als Mitarbeiter*in (m/w/d) für die Gesundheitsberichterstattung der EG 13 TV-L – Kennziffer V/2026/17/R",
+   "salutation": "Sehr geehrte Frau Rospond,",
+   "paragraphs": [
+    "Ihr Bereich Gesundheitsberichterstattung und Public Health Strategien arbeitet zu Gesundheitsindikatoren und kommunaler Gesundheitsplanung – genau den Themen, mit denen ich mich zuletzt beruflich befasst habe. Deshalb bewerbe ich mich auf die Stelle als Mitarbeiter*in für die Gesundheitsberichterstattung (Kennziffer V/2026/17/R). Als Community Health Planner im Kane County Health Department (USA) habe ich den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) geleitet: eine kommunale Gesundheitsberichterstattung, die Daten in Planungsprioritäten übersetzt.",
+    "Im Zentrum stand die Nutzung und Bewertung von Gesundheitsdaten. Ich habe mehr als sieben quantitative Sekundärdatenquellen und vier Primärdatenquellen, davon drei qualitative, zu einem stimmigen Gesamtbild zusammengeführt und zentrale Gesundheitsindikatoren, Bevölkerungstrends und gesundheitliche Ungleichheiten analysiert. Qualitative Befunde halfen, die Gründe hinter den Zahlen zu erklären. So wurden Versorgungslücken und Bedarfe einzelner Bevölkerungsgruppen sichtbar – ein Blick auf Determinanten und Chancengleichheit, der auch Ihrer Vision eines gesunden Aufwachsens unabhängig von Lebensumständen entspricht.",
+    "Die fachliche Abstimmung mit vielen Akteuren gehörte ebenso dazu. Ich habe eine 20-köpfige Arbeitsgruppe aus Führungskräften, Mandatsträger*innen und kommunalen Partnern in monatlichen Sitzungen zu Datenerkenntnissen, Zeitplänen und Umsetzungsstand koordiniert. In über 30 Schulungen habe ich Abteilungen des Gesundheitsamts und Partnerorganisationen zu den Ergebnissen qualifiziert und dabei Implikationen und Limitationen der Daten verständlich erläutert.",
+    "Seit meinem Umzug nach Deutschland 2025 spreche ich Deutsch auf C1-Niveau und arbeite in Offenbach ehrenamtlich als Gesundheitslotsin auf Deutsch, unter anderem in der Planung eines Gesundheitstags. Englisch als Muttersprache erleichtert mir zudem den Zugang zu internationaler Fachliteratur und Methodenstandards. Mein Studium zum Master of Public Health habe ich mit einem Notendurchschnitt von 3,9/4,0 abgeschlossen.",
+    "Über die Gelegenheit, Ihnen in einem persönlichen Gespräch zu zeigen, wie ich Ihr Team bei der Weiterentwicklung der Gesundheitsberichterstattung unterstützen kann, freue ich mich sehr."
+   ],
+   "closing": "Mit freundlichen Grüßen"
+  },
+  "review": {
+   "fit_summary": "Your CHA/CHIP leadership maps well onto health reporting, health indicators, municipal health planning and coordination with local health offices, and your MPH meets the formal degree requirement. The main gaps are hands-on statistics software, digital data collection systems, oral/dental health and statutory health insurance routine data, which the posting weights heavily.",
+   "keywords_mirrored": [
+    "Gesundheitsberichterstattung",
+    "Public Health",
+    "Gesundheitsindikatoren",
+    "kommunale Gesundheitsplanung",
+    "Nutzung und Bewertung von Gesundheitsdaten",
+    "fachliche Abstimmung",
+    "Qualifizierung von Mitarbeitenden",
+    "Determinanten",
+    "Chancengleichheit",
+    "Gesundheitsförderung und Prävention",
+    "Kommunikations- und Teamfähigkeit",
+    "Mitarbeiter*in"
+   ],
+   "requirements_not_met": [
+    "Statistical software (R, STATA, SPSS) and 'gute Statistikkenntnisse' are not documented in MASTER",
+    "No documented experience introducing digital data collection, transmission and processing procedures or dashboards",
+    "No documented experience with oral/dental health of children (Mundgesundheit/Zahngesundheit)",
+    "No documented experience with statutory health insurance routine data (GKV-Routinedaten)",
+    "Data protection (Datenschutz) and data quality expertise not explicitly documented",
+    "MPH quantitative focus not stated in MASTER"
+   ],
+   "please_check": [
+    "The posting requires your earliest possible start date (frühestmöglicher Eintrittstermin) – add it; the position starts 15.02.2027",
+    "Add an e-mail address for correspondence, as requested",
+    "If you have used R, STATA, SPSS or other statistics tools (e.g. in your MPH), add them truthfully to MASTER – this is a key requirement",
+    "Apply via the online module (Stellennummer 119198) and quote Kennziffer V/2026/17/R; deadline 13.12.2026",
+    "Note the role is part-time (23.88 h/week), fixed-term until 17.02.2029, located in Hannover – confirm this works for you",
+    "Consider attaching the ZAB evaluation, since a recognised Master degree is a formal requirement"
+   ]
+  }
+ }
+}

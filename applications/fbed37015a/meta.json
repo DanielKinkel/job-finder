@@ -1,0 +1,149 @@
+{
+ "key": "gesundheitsmanager|universitätsmedizin der johannes gutenbe",
+ "title": "Gesundheitsmanager (m/w/d)",
+ "employer": "Universitätsmedizin der Johannes Gutenberg-Universität Mainz",
+ "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-9f76da8d18292601-S",
+ "score": 78,
+ "generated": "2026-12-06",
+ "language": "de",
+ "model": "claude-opus-5-5",
+ "files": [
+  "Hamilton_Anschreiben_Universitätsmedizin_der_Johannes_Gutenbe.docx",
+  "Hamilton_Anschreiben_Universitätsmedizin_der_Johannes_Gutenbe.pdf",
+  "Hamilton_Lebenslauf_Universitätsmedizin_der_Johannes_Gutenbe.docx",
+  "Hamilton_Lebenslauf_Universitätsmedizin_der_Johannes_Gutenbe.pdf"
+ ],
+ "review": {
+  "fit_summary": "This is a hospital controlling role (Referent*in Krankenhausentgeltverhandlung) focused on budget and reimbursement negotiations with health insurers, and your profile matches only on transferable skills: data analysis, preparing decision bases for leadership, stakeholder work and budget reporting. Core requirements (hospital experience, negotiation track record, hospital finance law) are not met, so treat this as a long-shot application.",
+  "keywords_mirrored": [
+   "Referent*in (m/w/d) Krankenhausentgeltverhandlung",
+   "Controlling",
+   "Leistungs-, Erlös- und Strukturdaten",
+   "Verhandlungsstrategien und -positionen",
+   "Sehr gute analytische Fähigkeiten",
+   "Strukturierte, selbstständige und ergebnisorientierte Arbeitsweise",
+   "Entscheidungsvorlagen / Entscheidungsgrundlagen",
+   "Vertretung von Positionen",
+   "Budget"
+  ],
+  "requirements_not_met": [
+   "Degree preferably in health economics, health management, business administration or hospital management (MPH is related but not one of the listed fields)",
+   "Several years of professional experience in a hospital",
+   "Proven experience conducting hospital budget and reimbursement negotiations (e.g. with health insurers)",
+   "Sound knowledge of hospital financing and hospital reimbursement law (Krankenhausfinanzierung, Entgeltrecht, Erlös- und Pflegebudget, NUB)",
+   "Confident handling of revenue and financial data and MS Excel/MS Office (not documented in MASTER)",
+   "Pronounced negotiation skills and assertiveness (no direct negotiation evidence in MASTER)"
+  ],
+  "please_check": [
+   "The listing title says 'Gesundheitsmanager (m/w/d)' but the actual advertised position is 'Referent*in (m/w/d) Krankenhausentgeltverhandlung' in Controlling; the subject uses the latter – confirm which title to use.",
+   "No contact person or reference number in the posting; check the employer's career portal for a Kennziffer or named contact.",
+   "If you have MS Excel/Office skills, add them to the CV – they are explicitly required but not in MASTER.",
+   "Confirm whether this role is a realistic target given the gap in hospital finance experience before sending."
+  ]
+ },
+ "tailored": {
+  "language": "de",
+  "employer_name": "Universitätsmedizin der Johannes Gutenberg-Universität Mainz",
+  "employer_address_lines": [
+   "Langenbeckstraße 1",
+   "55131 Mainz am Rhein"
+  ],
+  "contact_person": "",
+  "job_reference": "",
+  "cv": {
+   "headline": "Public Health (MPH) | Datenanalyse, strategische Planung und Entscheidungsgrundlagen im Gesundheitswesen",
+   "summary": "Master of Public Health mit Erfahrung darin, umfangreiche Gesundheits- und Strukturdaten zu analysieren, zu plausiblen Gesamtbildern zusammenzuführen und als Entscheidungsgrundlage für Leitungsebene und Politik aufzubereiten. Zuletzt Steuerung des dreijährigen Planungszyklus (CHA/CHIP) eines US-Gesundheitsamts inklusive Moderation eines Gremiums mit gewählten Mandatsträger*innen. Erfahrung in Budgetverwaltung und Berichtswesen. Englisch als Muttersprache, Deutsch auf C1-Niveau, seit dem Umzug nach Deutschland 2025 ehrenamtlich in der Gesundheitsförderung in Offenbach tätig.",
+   "competencies": [
+    "Sehr gute analytische Fähigkeiten",
+    "Analyse von Gesundheits- und Strukturdaten",
+    "Zusammenführung quantitativer und qualitativer Daten",
+    "Aufbereitung von Entscheidungsgrundlagen für die Leitungsebene",
+    "Strategische Planung und Priorisierung",
+    "Budgetverwaltung und Berichtswesen",
+    "Vertretung von Positionen gegenüber Leitung, Politik und Partnern",
+    "Moderation von Gremien und Arbeitsgruppen",
+    "Strukturierte, selbstständige und ergebnisorientierte Arbeitsweise",
+    "Verständliche Präsentation komplexer Daten"
+   ],
+   "experience": [
+    {
+     "id": "kane",
+     "bullets": [
+      "Analysierte zentrale Gesundheitsindikatoren, Bevölkerungstrends und gesundheitliche Ungleichheiten und leitete daraus strategische Prioritäten für Maßnahmen und politische Entscheidungen des Gesundheitsamts ab.",
+      "Steuerte den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) des Landkreises.",
+      "Führte mehr als sieben quantitative Sekundär- und vier Primärdatenquellen zu einem konsistenten Gesamtbild zusammen und machte so Versorgungslücken und Bedarfe verschiedener Bevölkerungsgruppen sichtbar.",
+      "Leitete monatliche Sitzungen einer 20-köpfigen Arbeitsgruppe aus Führungskräften, gewählten Mandatsträger*innen und Partnern zu Datenerkenntnissen, Zeitplänen und Umsetzungsstand in vier Handlungsfeldern.",
+      "Präsentierte Ergebnisse, Implikationen und Limitationen verständlich vor Leitungsebene und Partnern; führte über 30 Schulungen zu CHA und CHIP durch."
+     ]
+    },
+    {
+     "id": "protocall",
+     "bullets": [
+      "Bewertete Risiken in Krisensituationen, leitete bei Bedarf Notfallmaßnahmen ein und vermittelte passgenaue Unterstützungsangebote, u. a. Rechts- und Finanzberatung.",
+      "Passte Kommunikation in Stresssituationen gezielt an (einfache Sprache, angepasstes Tempo, Dolmetschende) für mehrsprachige und neurodivergente Anrufende.",
+      "Dokumentierte sämtliche Gespräche gründlich und präzise."
+     ]
+    },
+    {
+     "id": "mpca",
+     "bullets": [
+      "Verwaltete Budgets mehrerer Gesundheitsförderungsprogramme, erstellte monatliche Berichte für Vorgesetzte und stellte die Einhaltung der Förderauflagen sicher.",
+      "Plante eine zweitägige Veranstaltung zur psychischen Gesundheit mit über 200 Teilnehmenden, 6 Fachvorträgen und 17 sektorübergreifenden Organisationen mit.",
+      "Begleitete wöchentlich über 40 Patient*innen im Gesundheitscoaching mit individuellen, verhaltenswissenschaftlich fundierten Veränderungsplänen."
+     ]
+    }
+   ],
+   "volunteer": [
+    {
+     "id": "lotsin",
+     "bullets": [
+      "Unterstützt die Planung und Erstellung des Budgets für einen stadtweiten Gesundheitstag.",
+      "Plant und gestaltet ein monatliches Gesundheitscafé zu Ernährung, Bewegung, Stressbewältigung und Wohlbefinden mit.",
+      "Vertrat das Freiwilligenzentrum Offenbach und die Caritas beim Selbsthilfegruppentag in Offenbach."
+     ]
+    }
+   ],
+   "volunteer_first": false
+  },
+  "letter": {
+   "subject": "Bewerbung als Referent*in (m/w/d) Krankenhausentgeltverhandlung",
+   "salutation": "Sehr geehrte Damen und Herren,",
+   "paragraphs": [
+    "für die Abteilung Controlling der Universitätsmedizin Mainz suchen Sie eine Referentin bzw. einen Referenten für Krankenhausentgeltverhandlungen. Besonders spricht mich an, dass Verhandlungsstrategien bei Ihnen auf belastbaren Leistungs-, Erlös- und Strukturdaten beruhen sollen: Daten so aufzubereiten, dass Leitung und Entscheidungsträger*innen darauf eine Position aufbauen können, war der Kern meiner bisherigen Arbeit.",
+    "Als Community Health Planner beim Kane County Health Department (USA) habe ich den dreijährigen Planungszyklus des Landkreises gesteuert. Dafür habe ich mehr als sieben quantitative Sekundärdatenquellen und vier Primärdatenquellen zu einem konsistenten Gesamtbild zusammengeführt, Indikatoren und Trends analysiert und daraus strategische Prioritäten abgeleitet, die Maßnahmen und politische Entscheidungen des Gesundheitsamts geprägt haben. Ergebnisse, Implikationen und Grenzen der Daten habe ich vor der Leitungsebene und externen Partnern verständlich präsentiert.",
+    "Auch die Vertretung von Positionen gegenüber unterschiedlichen Interessengruppen ist mir vertraut: Monatlich habe ich eine 20-köpfige Arbeitsgruppe aus Führungskräften, gewählten Mandatsträger*innen und Partnerorganisationen geleitet und Umsetzungsstand sowie Zeitpläne in vier Handlungsfeldern verantwortet. In der Gesundheitsförderung habe ich zudem Programmbudgets verwaltet, monatliche Berichte erstellt und die Einhaltung von Förderauflagen sichergestellt. Mein Hintergrund liegt im öffentlichen Gesundheitswesen; meine strukturierte, selbstständige und ergebnisorientierte Arbeitsweise sowie meine analytische Stärke möchte ich nun in das Krankenhauscontrolling einbringen.",
+    "Seit meinem Umzug nach Deutschland 2025 spreche ich Deutsch auf C1-Niveau und arbeite als ehrenamtliche Gesundheitslotsin in Offenbach bereits auf Deutsch, unter anderem bei der Budgetplanung für einen stadtweiten Gesundheitstag. Englisch ist meine Muttersprache – ein Vorteil, wenn internationale Fachliteratur oder Vergleichsdaten einzubeziehen sind.",
+    "Über die Gelegenheit, Ihnen in einem persönlichen Gespräch zu zeigen, wie ich Ihr Team unterstützen kann, freue ich mich."
+   ],
+   "closing": "Mit freundlichen Grüßen"
+  },
+  "review": {
+   "fit_summary": "This is a hospital controlling role (Referent*in Krankenhausentgeltverhandlung) focused on budget and reimbursement negotiations with health insurers, and your profile matches only on transferable skills: data analysis, preparing decision bases for leadership, stakeholder work and budget reporting. Core requirements (hospital experience, negotiation track record, hospital finance law) are not met, so treat this as a long-shot application.",
+   "keywords_mirrored": [
+    "Referent*in (m/w/d) Krankenhausentgeltverhandlung",
+    "Controlling",
+    "Leistungs-, Erlös- und Strukturdaten",
+    "Verhandlungsstrategien und -positionen",
+    "Sehr gute analytische Fähigkeiten",
+    "Strukturierte, selbstständige und ergebnisorientierte Arbeitsweise",
+    "Entscheidungsvorlagen / Entscheidungsgrundlagen",
+    "Vertretung von Positionen",
+    "Budget"
+   ],
+   "requirements_not_met": [
+    "Degree preferably in health economics, health management, business administration or hospital management (MPH is related but not one of the listed fields)",
+    "Several years of professional experience in a hospital",
+    "Proven experience conducting hospital budget and reimbursement negotiations (e.g. with health insurers)",
+    "Sound knowledge of hospital financing and hospital reimbursement law (Krankenhausfinanzierung, Entgeltrecht, Erlös- und Pflegebudget, NUB)",
+    "Confident handling of revenue and financial data and MS Excel/MS Office (not documented in MASTER)",
+    "Pronounced negotiation skills and assertiveness (no direct negotiation evidence in MASTER)"
+   ],
+   "please_check": [
+    "The listing title says 'Gesundheitsmanager (m/w/d)' but the actual advertised position is 'Referent*in (m/w/d) Krankenhausentgeltverhandlung' in Controlling; the subject uses the latter – confirm which title to use.",
+    "No contact person or reference number in the posting; check the employer's career portal for a Kennziffer or named contact.",
+    "If you have MS Excel/Office skills, add them to the CV – they are explicitly required but not in MASTER.",
+    "Confirm whether this role is a realistic target given the gap in hospital finance experience before sending."
+   ]
+  }
+ }
+}
