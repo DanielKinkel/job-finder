@@ -11,6 +11,7 @@ NOT_AUTOMATED = [
     ["WHO", "Not automated: the WHO careers site needs a browser. Check careers.who.int (Bonn) now and then."],
     ["GIZ", "Not automated: the portal needs a browser. GIZ currently posts almost only internships; a free 'Job Abo' on jobs.giz.de sends alerts."],
     ["Global Health Hub", "Not automated: needs a login."],
+    ["EMBL, J&J, Bayer (Workday)", "Tried daily, but Workday often blocks GitHub's servers. If the sources table shows it failed, check embl.org/jobs, jnj.com/careers and career.bayer.com directly."],
 ]
 
 
