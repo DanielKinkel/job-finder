@@ -1,3 +1,4 @@
 __pycache__/
 site/
 .env
+email_failed.txt

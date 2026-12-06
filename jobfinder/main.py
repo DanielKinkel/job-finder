@@ -141,7 +141,11 @@ def run():
     if first_run:
         print(f"First run: {len(new_hits)} matches found, not emailing (baseline).")
     elif new_hits:
-        notify.send(new_hits)
+        try:
+            notify.send(new_hits)
+        except Exception as e:  # keep scores and dashboard even if email fails; workflow flags it at the end
+            print(f"EMAIL FAILED: {e}")
+            (ROOT / "email_failed.txt").write_text(str(e), encoding="utf-8")
     else:
         print("No new matches above threshold today.")
 

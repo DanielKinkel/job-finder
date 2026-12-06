@@ -62,3 +62,7 @@ jobs:
         with:
           name: dashboard
           path: site/index.html
+
+      - name: Fail the run if the email could not be sent
+        run: |
+          if [ -f email_failed.txt ]; then echo "Email failed: $(cat email_failed.txt)"; exit 1; fi
