@@ -1,0 +1,155 @@
+{
+ "key": "referent gesundheitsmanagement bgm|agaplesion management und beratungsgesel",
+ "title": "Referent Gesundheitsmanagement / BGM (w/m/d)",
+ "employer": "Agaplesion Management und Beratungsgesellschaft mbH",
+ "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14893-0066006228-S",
+ "score": 82,
+ "generated": "2026-12-06",
+ "language": "de",
+ "model": "claude-opus-5-5",
+ "files": [
+  "Hamilton_Anschreiben_Agaplesion_Management_und_Beratungsgesel.docx",
+  "Hamilton_Anschreiben_Agaplesion_Management_und_Beratungsgesel.pdf",
+  "Hamilton_Lebenslauf_Agaplesion_Management_und_Beratungsgesel.docx",
+  "Hamilton_Lebenslauf_Agaplesion_Management_und_Beratungsgesel.pdf"
+ ],
+ "review": {
+  "fit_summary": "Your MPH, strategy/concept work (CHA/CHIP), network coordination, training delivery and staff wellbeing events map well onto the BGM coordination, concept and advisory tasks. The main gap is that you have no dedicated, multi-year BGM job and no experience with betriebliches Wiedereingliederungsmanagement (BEM).",
+  "keywords_mirrored": [
+   "Betriebliches Gesundheitsmanagement (BGM)",
+   "Referent Gesundheitsmanagement / BGM",
+   "BGM-Netzwerk",
+   "Koordination",
+   "Ansprechpartner:in",
+   "Entwicklung und Umsetzung von Strategien und Konzepten",
+   "Beratung",
+   "Maßnahmen",
+   "Trends",
+   "Projekt- und Prozessmanagement",
+   "Analytisches Denken",
+   "Kommunikationsstärke",
+   "Mitarbeitende",
+   "Gesundheitsförderung"
+  ],
+  "requirements_not_met": [
+   "Several years of professional experience specifically in workplace health management (BGM); your workplace wellbeing experience was a committee role alongside your main job",
+   "No experience with betriebliches Wiedereingliederungsmanagement (BEM)",
+   "Degree is a Master of Public Health rather than Gesundheitsmanagement, Psychologie or Pädagogik (likely accepted as 'vergleichbare Qualifikation', but not guaranteed)"
+  ],
+  "please_check": [
+   "The posting uses 'du'; the letter body uses 'euch/eure' with the formal salutation required by convention – consider changing the salutation to 'Liebes AGAPLESION-Team,' if you prefer a consistent informal tone",
+   "AGAPLESION expects identification with christlich-diakonische Werte – decide whether and how to address this",
+   "Application must be submitted via the AGAPLESION Bewerbungsportal; check whether it asks for start date or salary expectations (AVR.HN tariff) and fill these in yourself",
+   "Verify the Gesundheitslotsin start date (06/2026) is correct",
+   "Consider mentioning any knowledge of German BGM framework (e.g. Präventionsgesetz, BEM under § 167 SGB IX) only if you actually have it"
+  ]
+ },
+ "tailored": {
+  "language": "de",
+  "employer_name": "Agaplesion Management und Beratungsgesellschaft mbH",
+  "employer_address_lines": [
+   "Olof-Palme-Straße 13",
+   "60439 Frankfurt am Main"
+  ],
+  "contact_person": "",
+  "job_reference": "",
+  "cv": {
+   "headline": "Public Health (MPH) | Betriebliches Gesundheitsmanagement (BGM), Gesundheitsförderung und Netzwerkkoordination",
+   "summary": "Master of Public Health (MPH) mit Erfahrung in der Entwicklung und Umsetzung von Gesundheitsstrategien, der Koordination von Netzwerken und der Förderung der Mitarbeitergesundheit für 70+ Beschäftigte. Fundierte Analyse von Gesundheitsdaten, Leitung einer 20-köpfigen Arbeitsgruppe und über 30 Schulungen für interne Abteilungen und Partner. Englisch als Muttersprache, Deutsch auf C1-Niveau seit dem Umzug aus den USA nach Deutschland 2025; derzeit ehrenamtlich als Gesundheitslotsin in Offenbach tätig.",
+   "competencies": [
+    "Betriebliches Gesundheitsmanagement (BGM) und Mitarbeitergesundheit",
+    "Entwicklung und Umsetzung von Strategien und Konzepten",
+    "Netzwerkkoordination und Stakeholder-Management",
+    "Beratung und Schulung von Einrichtungen und Partnern",
+    "Projekt- und Prozessmanagement",
+    "Analytisches Denken: quantitative und qualitative Datenanalyse",
+    "Gesundheitsförderung und Prävention",
+    "Gesundheitscoaching und Verhaltensänderung",
+    "Kommunikationsstärke: verständliche Vermittlung von Daten",
+    "Budgetplanung und Fördermittelberichte"
+   ],
+   "experience": [
+    {
+     "id": "kane",
+     "bullets": [
+      "Verantwortete den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) des Landkreises – von der Bedarfsanalyse bis zur Entwicklung und Umsetzung strategischer Konzepte.",
+      "Organisierte im Employee Involvement Committee jährlich 8+ Veranstaltungen zu Mitarbeiterengagement und Wohlbefinden für 70+ Beschäftigte.",
+      "Koordinierte ein Netzwerk aus 20 internen Führungskräften, Mandatsträger:innen und Partnerorganisationen in monatlichen Sitzungen zu Datenerkenntnissen, Zeitplänen und Umsetzungsstand in vier Handlungsfeldern.",
+      "Analysierte Gesundheitsindikatoren, Trends und Ungleichheiten aus über sieben quantitativen und vier primären Datenquellen und leitete daraus strategische Prioritäten und Maßnahmen des Gesundheitsamts ab.",
+      "Führte 30+ Schulungen für interne Abteilungen und Partnerorganisationen durch; präsentierte Ergebnisse, Implikationen und Grenzen verständlich für Führungsebene und nicht-fachliches Publikum."
+     ]
+    },
+    {
+     "id": "protocall",
+     "bullets": [
+      "Leistete sofortige, empathische Krisenberatung für Menschen unterschiedlicher Herkunft, darunter mehrsprachige und neurodivergente Anrufende, bei Suizidgedanken, Gewalterfahrungen und Substanzkonsum.",
+      "Schätzte Risiken ein, griff in Notfällen ein und dokumentierte alle Gespräche sorgfältig und präzise.",
+      "Vermittelte passgenaue Unterstützungsangebote wie Rechtsberatung, Finanzberatung und langfristige kostengünstige Beratungsprogramme; bot kultursensible Psychoedukation zu psychischen Erkrankungen an."
+     ]
+    },
+    {
+     "id": "mpca",
+     "bullets": [
+      "Setzte mehrere Programme der Gesundheitsförderung um, einschließlich Budgetverantwortung, monatlicher Berichte an Vorgesetzte und Einhaltung der Fördermittelauflagen.",
+      "Begleitete wöchentlich 40+ Patient:innen im Gesundheitscoaching mit individuellen, verhaltenswissenschaftlich fundierten Plänen zu Rauchentwöhnung, Prävention chronischer Erkrankungen und Lebensstiländerung.",
+      "Gestaltete als Mitorganisatorin eine zweitägige Veranstaltung zur psychischen Gesundheit mit 200+ Teilnehmenden, 6 Fachvorträgen und Infoständen von 17 sektorübergreifenden Organisationen."
+     ]
+    }
+   ],
+   "volunteer": [
+    {
+     "id": "lotsin",
+     "bullets": [
+      "Plant und gestaltet monatlich ein Gesundheitscafé zu Ernährung, Bewegung, Stressbewältigung und Wohlbefinden mit.",
+      "Unterstützt die Planung und den Budgetentwurf für einen gemeindeweiten Gesundheitstag.",
+      "Vertrat das Freiwilligenzentrum Offenbach und die Caritas beim Selbsthilfegruppentag in Offenbach."
+     ]
+    }
+   ],
+   "volunteer_first": false
+  },
+  "letter": {
+   "subject": "Bewerbung als Referent Gesundheitsmanagement / BGM (w/m/d)",
+   "salutation": "Sehr geehrte Damen und Herren,",
+   "paragraphs": [
+    "die Position als Referent Gesundheitsmanagement / BGM (w/m/d) verbindet zwei Dinge, die meine bisherige Arbeit prägen: Gesundheitsstrategien auf Basis belastbarer Daten zu entwickeln und ein Netzwerk vieler Beteiligter so zu koordinieren, dass Maßnahmen tatsächlich umgesetzt werden. Ein Gesundheitskonzern mit über 100 Einrichtungen, der sein betriebliches Gesundheitsmanagement aktiv weiterentwickelt, ist genau das Umfeld, in das ich diese Erfahrung einbringen möchte.",
+    "Beim Kane County Health Department (USA) habe ich den dreijährigen Zyklus aus Community Health Assessment und Community Health Improvement Plan verantwortet. Dafür habe ich mehr als sieben quantitative und vier primäre Datenquellen zusammengeführt, Bedarfe und Versorgungslücken herausgearbeitet und daraus strategische Prioritäten und Maßnahmen abgeleitet. Dieser Ansatz – analysieren, konzipieren, umsetzen, weiterentwickeln – lässt sich direkt auf das BGM übertragen. Zusätzlich habe ich im Employee Involvement Committee jährlich mehr als acht Veranstaltungen zu Engagement und Wohlbefinden für über 70 Beschäftigte organisiert.",
+    "Auch die Rolle als Ansprechpartnerin und Netzwerkkoordinatorin ist mir vertraut: Ich habe monatlich eine 20-köpfige Arbeitsgruppe aus Führungskräften, Politik und Partnerorganisationen geleitet und über 30 Schulungen für interne Abteilungen und externe Partner durchgeführt – stets mit dem Ziel, Ergebnisse verständlich und handlungsorientiert zu vermitteln. Praktische Erfahrung in der Gesundheitsförderung bringe ich aus dem Gesundheitscoaching von über 40 Patient:innen und der Umsetzung budgetverantworteter Präventionsprogramme mit; als Krisenberaterin habe ich zudem Menschen in akuten psychischen Belastungssituationen begleitet.",
+    "Englisch ist meine Muttersprache, Deutsch spreche ich auf C1-Niveau. Seit meinem Umzug nach Deutschland 2025 arbeite ich als ehrenamtliche Gesundheitslotsin in Offenbach auf Deutsch, unter anderem bei der Gestaltung eines monatlichen Gesundheitscafés und der Budgetplanung für einen Gesundheitstag. Meine Muttersprache hilft mir außerdem, internationale Entwicklungen und Trends im Gesundheitsmanagement direkt aus englischsprachigen Quellen zu verfolgen.",
+    "Gern zeige ich euch in einem persönlichen Gespräch, wie ich das BGM-Netzwerk bei AGAPLESION mitgestalten kann. Ich freue mich auf eure Rückmeldung."
+   ],
+   "closing": "Mit freundlichen Grüßen"
+  },
+  "review": {
+   "fit_summary": "Your MPH, strategy/concept work (CHA/CHIP), network coordination, training delivery and staff wellbeing events map well onto the BGM coordination, concept and advisory tasks. The main gap is that you have no dedicated, multi-year BGM job and no experience with betriebliches Wiedereingliederungsmanagement (BEM).",
+   "keywords_mirrored": [
+    "Betriebliches Gesundheitsmanagement (BGM)",
+    "Referent Gesundheitsmanagement / BGM",
+    "BGM-Netzwerk",
+    "Koordination",
+    "Ansprechpartner:in",
+    "Entwicklung und Umsetzung von Strategien und Konzepten",
+    "Beratung",
+    "Maßnahmen",
+    "Trends",
+    "Projekt- und Prozessmanagement",
+    "Analytisches Denken",
+    "Kommunikationsstärke",
+    "Mitarbeitende",
+    "Gesundheitsförderung"
+   ],
+   "requirements_not_met": [
+    "Several years of professional experience specifically in workplace health management (BGM); your workplace wellbeing experience was a committee role alongside your main job",
+    "No experience with betriebliches Wiedereingliederungsmanagement (BEM)",
+    "Degree is a Master of Public Health rather than Gesundheitsmanagement, Psychologie or Pädagogik (likely accepted as 'vergleichbare Qualifikation', but not guaranteed)"
+   ],
+   "please_check": [
+    "The posting uses 'du'; the letter body uses 'euch/eure' with the formal salutation required by convention – consider changing the salutation to 'Liebes AGAPLESION-Team,' if you prefer a consistent informal tone",
+    "AGAPLESION expects identification with christlich-diakonische Werte – decide whether and how to address this",
+    "Application must be submitted via the AGAPLESION Bewerbungsportal; check whether it asks for start date or salary expectations (AVR.HN tariff) and fill these in yourself",
+    "Verify the Gesundheitslotsin start date (06/2026) is correct",
+    "Consider mentioning any knowledge of German BGM framework (e.g. Präventionsgesetz, BEM under § 167 SGB IX) only if you actually have it"
+   ]
+  }
+ }
+}

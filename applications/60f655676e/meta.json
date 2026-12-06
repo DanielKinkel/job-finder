@@ -1,0 +1,170 @@
+{
+ "key": "gesundheitskoordination|rheingau taunus kreis",
+ "title": "Gesundheitskoordination (m/w/d)",
+ "employer": "Rheingau-Taunus-Kreis",
+ "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1510517.html",
+ "score": 88,
+ "generated": "2026-12-06",
+ "language": "de",
+ "model": "claude-opus-5-5",
+ "files": [
+  "Hamilton_Anschreiben_Rheingau_Taunus_Kreis.docx",
+  "Hamilton_Anschreiben_Rheingau_Taunus_Kreis.pdf",
+  "Hamilton_Lebenslauf_Rheingau_Taunus_Kreis.docx",
+  "Hamilton_Lebenslauf_Rheingau_Taunus_Kreis.pdf"
+ ],
+ "review": {
+  "fit_summary": "Your CHA/CHIP leadership, working-group facilitation with elected officials and partners, and data-driven planning map well onto the networking, strategy and project-coordination core of this county role, and your MPH matches the preferred degree. The main gaps are German-system specifics: structures and contract law of the German health system, Hessian/federal funding programmes, and work with the KVH and outpatient physician supply.",
+  "keywords_mirrored": [
+   "Gesundheitskoordination",
+   "Gesundheitsförderung",
+   "Public Health",
+   "kommunale Gremien",
+   "Vernetzung",
+   "Informationstransfer",
+   "Politik, Verwaltung",
+   "gemeinsame Ziele",
+   "Strategien",
+   "Prävention",
+   "Versorgung / Gesundheitsversorgung",
+   "Koordination kommunaler Gesundheitsprojekte",
+   "sektorenübergreifend",
+   "Öffentlichkeitsarbeit",
+   "Regionale Gesundheitskonferenz",
+   "Moderation",
+   "Zeugnisbewertung (ZAB)",
+   "Führerschein der Klasse B"
+  ],
+  "requirements_not_met": [
+   "Good knowledge of German health system structures and contract-law foundations of healthcare provision (no proof of activity or training in MASTER)",
+   "Comprehensive knowledge of health funding programmes in Hessen and at federal level",
+   "Own car (required in addition to class B licence) – not stated in MASTER",
+   "Experience with outpatient specialist physician supply, KVH cooperation and rural physician/nursing shortage concepts not evidenced",
+   "German suitable for complex negotiations and legally sound documents: C1 stated; the employer may test this level"
+  ],
+  "please_check": [
+   "Confirm you have your own car for field appointments; the posting requires it",
+   "Application must be submitted via the online form, not by post or email – upload documents there",
+   "Job reference on service.bund.de is a long hash, so no Kennziffer was used; check whether the employer's online form shows its own reference number",
+   "No postal address was given; add Kreisverwaltung address in Bad Schwalbach if your letter template needs one",
+   "Contact person: Frau de Vries (Personalmanagement) – add her first name if known",
+   "Start date is 01.04.2027; confirm your availability and whether you want full-time or part-time",
+   "Attach the ZAB Zeugnisbewertung, as explicitly requested",
+   "Consider mentioning any courses on the German health system or funding programmes if you have completed any (not in MASTER)"
+  ]
+ },
+ "tailored": {
+  "language": "de",
+  "employer_name": "Rheingau-Taunus-Kreis",
+  "employer_address_lines": [],
+  "contact_person": "Frau de Vries",
+  "job_reference": "",
+  "cv": {
+   "headline": "Public Health (MPH) | Gesundheitskoordination und kommunale Gesundheitsplanung",
+   "summary": "Master of Public Health mit Berufserfahrung in kommunaler Gesundheitsplanung: Leitung von Community Health Assessment und Improvement Plan eines US-Landkreises sowie Moderation eines 20-köpfigen Gremiums aus Verwaltung, Politik und Partnern. Stärken in Vernetzung, Moderation und datengestützter Strategieentwicklung zu Versorgungslücken und Prävention. Englisch als Muttersprache und Deutsch auf C1-Niveau nach dem Umzug aus den USA nach Deutschland 2025; seit 2026 ehrenamtlich als Gesundheitslotsin in Offenbach tätig.",
+   "competencies": [
+    "Kommunale Gesundheitsplanung und Strategieentwicklung",
+    "Vernetzung kommunaler Gremien und Institutionen",
+    "Moderation von Gremien und Arbeitsgruppen",
+    "Koordination kommunaler Gesundheitsprojekte",
+    "Analyse von Gesundheitsindikatoren und Versorgungslücken",
+    "Prävention und Gesundheitsförderung",
+    "Austausch mit Politik, Verwaltung und Partnern",
+    "Sektorenübergreifende Zusammenarbeit",
+    "Budgetplanung und Berichtswesen für Fördermittel",
+    "Verständliche Vermittlung von Daten für die Öffentlichkeit"
+   ],
+   "experience": [
+    {
+     "id": "kane",
+     "bullets": [
+      "Leitete den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) des Landkreises – Grundlage für Strategien, Maßnahmen und Politikansätze des Gesundheitsamts.",
+      "Moderierte monatliche Sitzungen eines 20-köpfigen Gremiums aus Führungskräften, gewählten Mandatsträgerinnen und -trägern sowie kommunalen Partnern zu Zugang zur Gesundheitsversorgung, Wohnen, psychischer Gesundheit und Ernährung.",
+      "Analysierte Gesundheitsindikatoren, Bevölkerungstrends und gesundheitliche Ungleichheiten aus über sieben quantitativen und vier Primärdatenquellen; deckte Versorgungslücken und Bedarfe verschiedener Bevölkerungsgruppen auf.",
+      "Führte über 30 Schulungen für Fachbereiche des Gesundheitsamts und kommunale Organisationen zu den CHA-Ergebnissen und zum CHIP durch.",
+      "Präsentierte Daten vor Partnern und Leitungsebene und erläuterte Ergebnisse, Implikationen und Grenzen in verständlicher Sprache für fachfremde Zielgruppen."
+     ]
+    },
+    {
+     "id": "protocall",
+     "bullets": [
+      "Leistete unmittelbare Krisenberatung für Menschen unterschiedlicher Herkunft, darunter mehrsprachige und neurodivergente Anrufende; schätzte Risiken ein und intervenierte in Notfällen.",
+      "Vermittelte passgenaue Hilfsangebote wie Rechtsberatung, Finanzberatung und langfristige kostengünstige Beratungsprogramme.",
+      "Passte die Kommunikation an (einfache Sprache, ruhiges Tempo, Dolmetschende) und dokumentierte alle Kontakte sorgfältig und präzise."
+     ]
+    },
+    {
+     "id": "mpca",
+     "bullets": [
+      "Setzte mehrere Programme der Gesundheitsförderung um, verwaltete Budgets, erstellte monatliche Berichte und stellte die Einhaltung von Förderauflagen sicher.",
+      "Plante einen zweitägigen Aktionstag zur psychischen Gesundheit mit, der über 200 Bürgerinnen und Bürger erreichte – mit 6 Fachvorträgen und Infoständen von 17 sektorenübergreifenden Organisationen.",
+      "Begleitete wöchentlich über 40 Patientinnen und Patienten im Gesundheitscoaching mit individuellen Plänen zur Verhaltensänderung (Rauchentwöhnung, Prävention chronischer Erkrankungen, Lebensstil)."
+     ]
+    }
+   ],
+   "volunteer": [
+    {
+     "id": "lotsin",
+     "bullets": [
+      "Unterstützt Planung und Budgetentwurf für einen öffentlichen Gesundheitstag in Offenbach.",
+      "Plant und gestaltet ein monatliches Gesundheitscafé zu Ernährung, Bewegung, Stressbewältigung und Wohlbefinden mit.",
+      "Vertrat das Freiwilligenzentrum Offenbach und die Caritas beim Selbsthilfegruppentag in Offenbach."
+     ]
+    }
+   ],
+   "volunteer_first": false
+  },
+  "letter": {
+   "subject": "Bewerbung als Gesundheitskoordination (m/w/d)",
+   "salutation": "Sehr geehrte Frau de Vries,",
+   "paragraphs": [
+    "für die Gesundheitskoordination (m/w/d) im Fachdienst II.2 Gesundheitsförderung, Familie und Gleichstellung bringe ich Erfahrung aus genau diesem Umfeld mit: Ich habe in einem US-Landkreis die kommunale Gesundheitsplanung verantwortet und dort Politik, Verwaltung und Partner der Gesundheitsversorgung an einen Tisch gebracht. Ihr Ziel, dass jeder Mensch im Kreis auch künftig wohnortnah gut versorgt wird, ist der Kern dessen, woran ich bisher gearbeitet habe.",
+    "Als Community Health Planner III beim Kane County Health Department leitete ich den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP). Ich moderierte die monatlichen Sitzungen eines 20-köpfigen Gremiums aus Führungskräften, gewählten Mandatsträgerinnen und -trägern sowie kommunalen Partnern, steuerte Zeitpläne und verfolgte die Umsetzung in vier Handlungsfeldern, darunter der Zugang zur Gesundheitsversorgung. Vernetzung, kontinuierlicher Informationstransfer und die Abstimmung gemeinsamer Ziele gehörten damit zu meinem Alltag.",
+    "Strategien habe ich stets datengestützt entwickelt: Aus über sieben quantitativen und vier Primärdatenquellen leitete ich Versorgungslücken und Bedarfe verschiedener Bevölkerungsgruppen ab und übersetzte sie in Prioritäten für Maßnahmen. In über 30 Schulungen und zahlreichen Präsentationen vermittelte ich die Ergebnisse verständlich – eine gute Grundlage für Ihre Öffentlichkeitsarbeit und die Regionale Gesundheitskonferenz. Bei der Michigan Primary Care Association habe ich zudem Programme der Gesundheitsförderung umgesetzt, Budgets verwaltet und die Einhaltung von Förderauflagen sichergestellt.",
+    "Seit meinem Umzug nach Deutschland 2025 habe ich Deutsch auf C1-Niveau erreicht und arbeite als ehrenamtliche Gesundheitslotsin in Offenbach täglich auf Deutsch: Ich gestalte ein monatliches Gesundheitscafé, unterstütze die Budgetplanung eines Gesundheitstags und habe das Freiwilligenzentrum und die Caritas beim Selbsthilfegruppentag vertreten. Als englische Muttersprachlerin erschließe ich außerdem internationale Praxisbeispiele für innovative Versorgungsmodelle. Eine ZAB-Zeugnisbewertung meiner US-Abschlüsse liegt vor, ein Führerschein der Klasse B ebenfalls.",
+    "Über die Einladung zu einem Vorstellungsgespräch, gern am vorgesehenen Termin am 14.01.2027, freue ich mich."
+   ],
+   "closing": "Mit freundlichen Grüßen"
+  },
+  "review": {
+   "fit_summary": "Your CHA/CHIP leadership, working-group facilitation with elected officials and partners, and data-driven planning map well onto the networking, strategy and project-coordination core of this county role, and your MPH matches the preferred degree. The main gaps are German-system specifics: structures and contract law of the German health system, Hessian/federal funding programmes, and work with the KVH and outpatient physician supply.",
+   "keywords_mirrored": [
+    "Gesundheitskoordination",
+    "Gesundheitsförderung",
+    "Public Health",
+    "kommunale Gremien",
+    "Vernetzung",
+    "Informationstransfer",
+    "Politik, Verwaltung",
+    "gemeinsame Ziele",
+    "Strategien",
+    "Prävention",
+    "Versorgung / Gesundheitsversorgung",
+    "Koordination kommunaler Gesundheitsprojekte",
+    "sektorenübergreifend",
+    "Öffentlichkeitsarbeit",
+    "Regionale Gesundheitskonferenz",
+    "Moderation",
+    "Zeugnisbewertung (ZAB)",
+    "Führerschein der Klasse B"
+   ],
+   "requirements_not_met": [
+    "Good knowledge of German health system structures and contract-law foundations of healthcare provision (no proof of activity or training in MASTER)",
+    "Comprehensive knowledge of health funding programmes in Hessen and at federal level",
+    "Own car (required in addition to class B licence) – not stated in MASTER",
+    "Experience with outpatient specialist physician supply, KVH cooperation and rural physician/nursing shortage concepts not evidenced",
+    "German suitable for complex negotiations and legally sound documents: C1 stated; the employer may test this level"
+   ],
+   "please_check": [
+    "Confirm you have your own car for field appointments; the posting requires it",
+    "Application must be submitted via the online form, not by post or email – upload documents there",
+    "Job reference on service.bund.de is a long hash, so no Kennziffer was used; check whether the employer's online form shows its own reference number",
+    "No postal address was given; add Kreisverwaltung address in Bad Schwalbach if your letter template needs one",
+    "Contact person: Frau de Vries (Personalmanagement) – add her first name if known",
+    "Start date is 01.04.2027; confirm your availability and whether you want full-time or part-time",
+    "Attach the ZAB Zeugnisbewertung, as explicitly requested",
+    "Consider mentioning any courses on the German health system or funding programmes if you have completed any (not in MASTER)"
+   ]
+  }
+ }
+}

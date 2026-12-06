@@ -1,0 +1,155 @@
+{
+ "key": "mitarbeiter im betrieblichen gesundheitsmanagement 100|hochschule darmstadt",
+ "title": "Mitarbeiter*in (m/w/d) im Betrieblichen Gesundheitsmanagement (100%)",
+ "employer": "Hochschule Darmstadt",
+ "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01517486-S",
+ "score": 82,
+ "generated": "2026-12-06",
+ "language": "de",
+ "model": "claude-opus-5-5",
+ "files": [
+  "Hamilton_Anschreiben_Hochschule_Darmstadt.docx",
+  "Hamilton_Anschreiben_Hochschule_Darmstadt.pdf",
+  "Hamilton_Lebenslauf_Hochschule_Darmstadt.docx",
+  "Hamilton_Lebenslauf_Hochschule_Darmstadt.pdf"
+ ],
+ "review": {
+  "fit_summary": "Your MPH and hands-on health promotion, staff wellbeing, partner networking and training experience match the core BGM tasks well, and C1 German meets the 'gute Deutschkenntnisse' requirement. Gaps are mainly in the 'von Vorteil' areas (Typo3, social media, university administration) and the public relations task.",
+  "keywords_mirrored": [
+   "Betriebliches Gesundheitsmanagement (BGM)",
+   "Umsetzung",
+   "Weiterentwicklung",
+   "Vernetzung und Zusammenarbeit mit internen und externen Partner*innen",
+   "Gesundheitsförderung",
+   "Prävention",
+   "Projektmanagement",
+   "zielgruppengerechte Kommunikation",
+   "Gender- und Diversitykompetenz",
+   "Health, Safety & Environment",
+   "EUt+",
+   "Lehre, Forschung und Verwaltung"
+  ],
+  "requirements_not_met": [
+   "Experience with Typo3 (advantage)",
+   "Good social media knowledge / public relations via social media and website (task and advantage)",
+   "Knowledge of internal university operations (advantage)",
+   "Confident use of MS Office is not documented in MASTER",
+   "Formal pedagogical/subject-didactic training not documented (only training delivery experience)"
+  ],
+  "please_check": [
+   "The posting asks you to quote the 'o.g. Kennziffer', but none appears in the text; find it in the original h_da posting and add it to the subject line.",
+   "Start date is 28.12.2026 (fixed-term maternity/parental leave cover); confirm you are available and consider stating it.",
+   "Application deadline 04.01.2027; apply only via the h_da application button.",
+   "If you have MS Office, social media, website/CMS or public relations experience, add it to the CV and letter.",
+   "Check that the ZAB evaluation confirms the MPH as comparable to the required degree and attach it."
+  ]
+ },
+ "tailored": {
+  "language": "de",
+  "employer_name": "Hochschule Darmstadt",
+  "employer_address_lines": [
+   "Schöfferstraße 3",
+   "64295 Darmstadt"
+  ],
+  "contact_person": "",
+  "job_reference": "",
+  "cv": {
+   "headline": "Public Health (MPH) | Betriebliches Gesundheitsmanagement (BGM), Gesundheitsförderung und Prävention",
+   "summary": "Master of Public Health mit Praxis in Umsetzung und Weiterentwicklung von Gesundheitsförderung und Prävention – von Angeboten für 70+ Beschäftigte bis zur kreisweiten Gesundheitsplanung. Ausgeprägte Stärken in der Vernetzung mit internen und externen Partner*innen, zielgruppengerechter Kommunikation und Wissensvermittlung. Englisch als Muttersprache, Deutsch auf C1-Niveau nach dem Umzug aus den USA nach Deutschland 2025; derzeit ehrenamtlich als Gesundheitslotsin in Offenbach aktiv.",
+   "competencies": [
+    "Betriebliche Gesundheitsförderung und Mitarbeitendenwohlbefinden",
+    "Umsetzung von Gesundheitsförderungs- und Präventionsprogrammen",
+    "Vernetzung und Zusammenarbeit mit internen und externen Partner*innen",
+    "Zielgruppengerechte Kommunikation",
+    "Schulungen und Wissensvermittlung",
+    "Projektmanagement: Zeit- und Ressourcenplanung",
+    "Bedarfsanalyse und Auswertung von Gesundheitsdaten",
+    "Veranstaltungsplanung",
+    "Budgetverwaltung und Berichtswesen",
+    "Interkulturelle Kompetenz und Diversitykompetenz"
+   ],
+   "experience": [
+    {
+     "id": "kane",
+     "bullets": [
+      "Organisierte als Mitglied des Employee Involvement Committee jährlich 8+ Veranstaltungen zu Mitarbeitendenengagement und Wohlbefinden für 70+ Beschäftigte des Gesundheitsamts.",
+      "Leitete den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP); übersetzte Gesundheitsindikatoren und Versorgungslücken in strategische Prioritäten und Maßnahmen.",
+      "Führte monatliche Sitzungen einer 20-köpfigen Arbeitsgruppe aus internen Führungskräften, Mandatsträger*innen und externen Partner*innen zu Zeitplänen und Umsetzungsstand in vier Handlungsfeldern.",
+      "Konzipierte und hielt 30+ Schulungen für interne Abteilungen und Organisationen vor Ort zu den Ergebnissen des CHA und zum CHIP.",
+      "Präsentierte Daten zielgruppengerecht von Partnerorganisationen bis zur Leitungsebene und erläuterte Ergebnisse, Bedeutung und Grenzen in verständlicher Sprache."
+     ]
+    },
+    {
+     "id": "protocall",
+     "bullets": [
+      "Unterstützte Menschen mit unterschiedlichsten Hintergründen, darunter mehrsprachige und neurodivergente Anrufende, empathisch und unmittelbar in akuten Krisen.",
+      "Passte Kommunikation gezielt an (einfache Sprache, langsameres Tempo, Dolmetschende) und vermittelte passende Hilfsangebote wie Rechts-, Finanz- und Langzeitberatung.",
+      "Vermittelte Psychoedukation zu psychischen Erkrankungen kultursensibel; schätzte Risiken ein, griff in Notfällen ein und dokumentierte alle Kontakte sorgfältig."
+     ]
+    },
+    {
+     "id": "mpca",
+     "bullets": [
+      "Setzte mehrere Programme der Gesundheitsförderung um, verwaltete Budgets, erstellte monatliche Berichte und stellte die Einhaltung von Fördervorgaben sicher.",
+      "Begleitete 40+ Patient*innen wöchentlich im Health Coaching mit individuellen Verhaltensänderungsplänen zu Rauchstopp, Prävention chronischer Erkrankungen und Lebensstil.",
+      "Plante eine zweitägige Veranstaltung zur psychischen Gesundheit mit, die 200+ Menschen erreichte – mit 6 Fachvorträgen und Infoständen von 17 sektorübergreifenden Organisationen."
+     ]
+    }
+   ],
+   "volunteer": [
+    {
+     "id": "lotsin",
+     "bullets": [
+      "Plant und gestaltet ein monatliches Gesundheitscafé zu Ernährung, Bewegung, Stressbewältigung und Wohlbefinden mit.",
+      "Unterstützt Planung und Budgetentwurf für einen stadtweiten Gesundheitstag.",
+      "Vertrat das Freiwilligenzentrum Offenbach und die Caritas beim Selbsthilfegruppentag in Offenbach."
+     ]
+    }
+   ],
+   "volunteer_first": false
+  },
+  "letter": {
+   "subject": "Bewerbung als Mitarbeiter*in (m/w/d) im Betrieblichen Gesundheitsmanagement (100%)",
+   "salutation": "Sehr geehrte Damen und Herren,",
+   "paragraphs": [
+    "für die Stelle als Mitarbeiter*in im Betrieblichen Gesundheitsmanagement (100%) in der Zentralen Organisationseinheit Health, Safety & Environment bringe ich einen Master of Public Health und mehrjährige Praxis in Gesundheitsförderung, Prävention und Gesundheitsplanung mit. Besonders reizt mich, das Betriebliche Gesundheitsmanagement (BGM) an einer großen Hochschule mit so vielfältigen Zielgruppen in Lehre, Forschung und Verwaltung und mit internationaler Ausrichtung in der Allianz EUt+ umzusetzen und weiterzuentwickeln.",
+    "Erfahrung in der betrieblichen Gesundheitsförderung habe ich im Kane County Health Department gesammelt: Im Employee Involvement Committee organisierte ich jährlich mehr als acht Veranstaltungen zu Engagement und Wohlbefinden für über 70 Beschäftigte. Bei der Michigan Primary Care Association setzte ich mehrere Gesundheitsförderungsprogramme um, verwaltete Budgets und berichtete monatlich an die Leitung. Für die Weiterentwicklung eines BGM bringe ich zudem analytisches Handwerkszeug mit: Als Gesundheitsplanerin wertete ich quantitative und qualitative Daten aus, um Bedarfe verschiedener Gruppen sichtbar zu machen und daraus Prioritäten abzuleiten.",
+    "Die Vernetzung mit internen und externen Partner*innen gehört zu meinen Kernaufgaben. Ich leitete eine monatlich tagende Arbeitsgruppe mit 20 Mitgliedern aus Verwaltung, Politik und Partnerorganisationen, hielt über 30 Schulungen und bereitete Ergebnisse für Leitungsebene wie Fachfremde verständlich auf. In der Krisenberatung habe ich gelernt, Kommunikation an Menschen unterschiedlicher Herkunft, Sprache und Bedürfnisse anzupassen – eine Grundlage für gelebte Gender- und Diversitykompetenz.",
+    "Seit meinem Umzug nach Deutschland 2025 habe ich Deutsch auf C1-Niveau erreicht und arbeite bereits auf Deutsch als ehrenamtliche Gesundheitslotsin in Offenbach: Ich gestalte ein monatliches Gesundheitscafé mit, unterstütze die Budgetplanung für einen Gesundheitstag und habe das Freiwilligenzentrum beim Selbsthilfegruppentag vertreten. Als englische Muttersprachlerin kann ich außerdem internationale Beschäftigte und Partner*innen der EUt+-Allianz direkt erreichen.",
+    "Über die Gelegenheit, Ihnen in einem persönlichen Gespräch zu zeigen, wie ich das BGM der h_da unterstützen kann, freue ich mich sehr."
+   ],
+   "closing": "Mit freundlichen Grüßen"
+  },
+  "review": {
+   "fit_summary": "Your MPH and hands-on health promotion, staff wellbeing, partner networking and training experience match the core BGM tasks well, and C1 German meets the 'gute Deutschkenntnisse' requirement. Gaps are mainly in the 'von Vorteil' areas (Typo3, social media, university administration) and the public relations task.",
+   "keywords_mirrored": [
+    "Betriebliches Gesundheitsmanagement (BGM)",
+    "Umsetzung",
+    "Weiterentwicklung",
+    "Vernetzung und Zusammenarbeit mit internen und externen Partner*innen",
+    "Gesundheitsförderung",
+    "Prävention",
+    "Projektmanagement",
+    "zielgruppengerechte Kommunikation",
+    "Gender- und Diversitykompetenz",
+    "Health, Safety & Environment",
+    "EUt+",
+    "Lehre, Forschung und Verwaltung"
+   ],
+   "requirements_not_met": [
+    "Experience with Typo3 (advantage)",
+    "Good social media knowledge / public relations via social media and website (task and advantage)",
+    "Knowledge of internal university operations (advantage)",
+    "Confident use of MS Office is not documented in MASTER",
+    "Formal pedagogical/subject-didactic training not documented (only training delivery experience)"
+   ],
+   "please_check": [
+    "The posting asks you to quote the 'o.g. Kennziffer', but none appears in the text; find it in the original h_da posting and add it to the subject line.",
+    "Start date is 28.12.2026 (fixed-term maternity/parental leave cover); confirm you are available and consider stating it.",
+    "Application deadline 04.01.2027; apply only via the h_da application button.",
+    "If you have MS Office, social media, website/CMS or public relations experience, add it to the CV and letter.",
+    "Check that the ZAB evaluation confirms the MPH as comparable to the required degree and attach it."
+   ]
+  }
+ }
+}

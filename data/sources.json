@@ -1,5 +1,5 @@
 {
- "run": "2026-12-06T17:19+00:00",
+ "run": "2026-12-06T17:48+00:00",
  "sources": {
   "Arbeitsagentur": {
    "ok": true,
@@ -12,9 +12,9 @@
    "error": ""
   },
   "Workday (EMBL, J&J, Bayer)": {
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: EMBL: 429 for https://embl.wd103.myworkdayjobs.com/wday/cxs/embl/EMBL/jobs: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s; J&J: 429"
+   "ok": true,
+   "count": 58,
+   "error": ""
   },
   "BioNTech": {
    "ok": true,
@@ -37,6 +37,6 @@
    "error": ""
   }
  },
- "scored_this_run": 95,
+ "scored_this_run": 347,
  "waiting_for_score": 0
 }

@@ -1,0 +1,159 @@
+{
+ "key": "betrieblicher gesundheitsmanager|betriebskrankenkasse linde",
+ "title": "Betrieblicher Gesundheitsmanager (m/w/d)",
+ "employer": "Betriebskrankenkasse Linde",
+ "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004106762-S",
+ "score": 78,
+ "generated": "2026-12-06",
+ "language": "de",
+ "model": "claude-opus-5-5",
+ "files": [
+  "Hamilton_Anschreiben_Betriebskrankenkasse_Linde.docx",
+  "Hamilton_Anschreiben_Betriebskrankenkasse_Linde.pdf",
+  "Hamilton_Lebenslauf_Betriebskrankenkasse_Linde.docx",
+  "Hamilton_Lebenslauf_Betriebskrankenkasse_Linde.pdf"
+ ],
+ "review": {
+  "fit_summary": "Your MPH covers the required degree in health sciences, and your CHA/CHIP leadership, health promotion programmes, workplace wellbeing events and coaching give strong evidence for prevention, project management and target-group counselling. The main gaps are hands-on experience with German sickness-absence (AU) data, the German statutory health insurance prevention framework and Betriebliches Eingliederungsmanagement (BEM).",
+  "keywords_mirrored": [
+   "Betriebliches Gesundheitsmanagement (BGM)",
+   "Gesundheitsförderung",
+   "Prävention",
+   "Präventionsprojekte",
+   "Handlungsempfehlungen",
+   "Arbeitsunfähigkeitsdaten",
+   "Projektmanagement",
+   "Gesundheitswissenschaften",
+   "zielgruppenorientierte Beratung",
+   "Kommunikationsstärke",
+   "eigenständige, strukturierte Arbeitsweise",
+   "Organisationstalent",
+   "Akteure im Gesundheitswesen",
+   "Mitarbeitende",
+   "Unternehmen und Partner beraten"
+  ],
+  "requirements_not_met": [
+   "No experience with Betriebliches Eingliederungsmanagement (BEM) / return-to-work coordination",
+   "No direct experience analysing German Arbeitsunfähigkeitsdaten (sickness-absence data) or advising companies as a health insurer",
+   "No documented knowledge of reviewing prevention documents under the German GKV framework (e.g. Leitfaden Prävention, §20 SGB V)",
+   "No further training as Fachkraft für Betriebliches Gesundheitsmanagement (only an alternative to the degree, so not strictly required)"
+  ],
+  "please_check": [
+   "Confirm the ZAB evaluation lists your MPH in a way that supports 'Studium im Bereich Gesundheitswissenschaften'.",
+   "Check the volunteer start date (06/2026 – heute) is correct relative to your sending date.",
+   "Be ready to explain in the interview how you would learn BEM and the GKV prevention framework; consider mentioning any planned BGM training if you have one.",
+   "Verify the employer address (Konrad-Adenauer-Ring 33, 65187 Wiesbaden) and whether a named contact person exists on the BKK Linde career page.",
+   "Make sure you are comfortable with the claim that English is useful for internationally oriented client companies."
+  ]
+ },
+ "tailored": {
+  "language": "de",
+  "employer_name": "Betriebskrankenkasse Linde",
+  "employer_address_lines": [
+   "Konrad-Adenauer-Ring 33",
+   "65187 Wiesbaden"
+  ],
+  "contact_person": "",
+  "job_reference": "",
+  "cv": {
+   "headline": "Public Health (MPH) | Betriebliches Gesundheitsmanagement (BGM), Gesundheitsförderung und Prävention",
+   "summary": "Master of Public Health (MPH) mit praktischer Erfahrung in der Entwicklung, Planung und Umsetzung von Maßnahmen der Gesundheitsförderung und Prävention sowie im Ableiten datenbasierter Handlungsempfehlungen. Leitung eines dreijährigen Gesundheitsplanungszyklus mit 20-köpfiger Arbeitsgruppe, Gesundheitscoaching für 40+ Patientinnen und Patienten und Wellbeing-Angebote für 70+ Beschäftigte. Englisch als Muttersprache, Deutsch auf C1-Niveau; seit dem Umzug nach Deutschland 2025 ehrenamtlich als Gesundheitslotsin in Offenbach aktiv.",
+   "competencies": [
+    "Gesundheitsförderung und Prävention",
+    "Entwicklung, Planung und Umsetzung von Präventionsprojekten",
+    "Projektmanagement: Zeit-, Ressourcen- und Budgetplanung",
+    "Analyse von Gesundheitsdaten und Ableitung von Handlungsempfehlungen",
+    "Betriebliche Gesundheitsförderung und Wohlbefinden von Mitarbeitenden",
+    "Zielgruppenorientierte Beratung und Gesundheitscoaching",
+    "Zusammenarbeit mit Akteuren im Gesundheitswesen und sektorübergreifenden Partnern",
+    "Konzeption und Durchführung von Schulungen",
+    "Kommunikationsstärke: verständliche Vermittlung von Daten",
+    "Eigenständige, strukturierte Arbeitsweise und Organisationstalent"
+   ],
+   "experience": [
+    {
+     "id": "kane",
+     "bullets": [
+      "Leitete den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) des Landkreises als zentrales Präventions- und Planungsprojekt.",
+      "Analysierte Gesundheitsindikatoren, Bevölkerungstrends und gesundheitliche Ungleichheiten aus 7+ quantitativen und 4 Primärdatenquellen; leitete daraus strategische Handlungsempfehlungen für Maßnahmen des Gesundheitsamts ab.",
+      "Organisierte als Mitglied des Employee Involvement Committee jährlich 8+ Veranstaltungen zu Engagement und Wohlbefinden für 70+ Beschäftigte.",
+      "Koordinierte und moderierte monatliche Sitzungen einer 20-köpfigen Arbeitsgruppe aus Führungskräften, Mandatsträgerinnen und Mandatsträgern sowie Partnern zu Zeitplänen und Umsetzungsfortschritt in vier Handlungsfeldern.",
+      "Führte 30+ Schulungen für Fachbereiche und Gemeindeorganisationen durch und präsentierte Ergebnisse, Bedeutung und Grenzen der Daten zielgruppengerecht in verständlicher Sprache."
+     ]
+    },
+    {
+     "id": "protocall",
+     "bullets": [
+      "Beriet Menschen unterschiedlicher Herkunft, auch mehrsprachige und neurodivergente Anrufende, in akuten Krisen; schätzte Risiken ein und intervenierte bei Notfällen.",
+      "Passte die Kommunikation zielgruppenorientiert an (einfache Sprache, ruhiges Tempo, Dolmetschende) und vermittelte passgenaue Angebote wie Rechts-, Finanz- und langfristige Beratung.",
+      "Vermittelte Psychoedukation kultursensibel und dokumentierte alle Gespräche sorgfältig und präzise."
+     ]
+    },
+    {
+     "id": "mpca",
+     "bullets": [
+      "Setzte mehrere Programme der Gesundheitsförderung um, verwaltete Budgets, erstellte monatliche Berichte und stellte die Einhaltung von Fördermittelauflagen sicher.",
+      "Begleitete 40+ Patientinnen und Patienten mit wöchentlichem Gesundheitscoaching und individuellen Verhaltensänderungsplänen (Rauchentwöhnung, Prävention chronischer Erkrankungen, Lebensstil).",
+      "Plante gemeinsam eine zweitägige Veranstaltung zu psychischer Gesundheit mit 200+ Teilnehmenden, 6 Fachvorträgen und Infoständen von 17 sektorübergreifenden Organisationen."
+     ]
+    }
+   ],
+   "volunteer": [
+    {
+     "id": "lotsin",
+     "bullets": [
+      "Wirkt an Planung und Durchführung eines monatlichen Gesundheitscafés zu Ernährung, Bewegung, Stressbewältigung und Wohlbefinden mit.",
+      "Unterstützt Planung und Budgetentwurf für einen stadtweiten Gesundheitstag.",
+      "Vertrat das Freiwilligenzentrum Offenbach und die Caritas beim Selbsthilfegruppentag in Offenbach."
+     ]
+    }
+   ],
+   "volunteer_first": false
+  },
+  "letter": {
+   "subject": "Bewerbung als Betrieblicher Gesundheitsmanager (m/w/d)",
+   "salutation": "Sehr geehrte Damen und Herren,",
+   "paragraphs": [
+    "aus Gesundheitsdaten gezielte Handlungsempfehlungen ableiten und daraus gemeinsam mit Partnern wirksame Präventionsprojekte machen – genau diese Verbindung beschreibt Ihre Stelle als Betrieblicher Gesundheitsmanager (m/w/d) bei der BKK Linde, und sie prägt meine bisherige Arbeit. Als Master of Public Health (MPH) bringe ich ein abgeschlossenes Studium der Gesundheitswissenschaften und praktische Erfahrung in Gesundheitsförderung und Prävention mit.",
+    "Beim Kane County Health Department (USA) leitete ich den dreijährigen Planungszyklus aus Community Health Assessment und Community Health Improvement Plan. Ich analysierte Gesundheitsindikatoren aus über sieben quantitativen und vier Primärdatenquellen, leitete daraus strategische Prioritäten ab und steuerte die Umsetzung mit einer 20-köpfigen Arbeitsgruppe aus Verwaltung, Politik und Partnerorganisationen – einschließlich Zeitplänen und Fortschrittskontrolle. Diese Erfahrung im Projektmanagement möchte ich auf die Auswertung von Arbeitsunfähigkeitsdaten und die Beratung von Unternehmen übertragen. Betriebliche Gesundheit kenne ich zudem aus der Praxis: Im Employee Involvement Committee organisierte ich jährlich mehr als acht Veranstaltungen zu Engagement und Wohlbefinden für über 70 Beschäftigte.",
+    "Zielgruppenorientierte Beratung zieht sich durch meine gesamte Laufbahn. Bei der Michigan Primary Care Association begleitete ich über 40 Patientinnen und Patienten mit wöchentlichem Gesundheitscoaching, setzte mehrere Programme der Gesundheitsförderung inklusive Budget und Berichtswesen um und plante eine zweitägige Veranstaltung mit über 200 Teilnehmenden und 17 Partnerorganisationen. Als Krisenberaterin habe ich gelernt, meine Kommunikation an Menschen in sehr unterschiedlichen Situationen anzupassen, und in über 30 Schulungen habe ich komplexe Ergebnisse für Fach- und Führungskräfte verständlich aufbereitet.",
+    "Seit meinem Umzug nach Deutschland 2025 arbeite ich mit Deutsch auf C1-Niveau: Als ehrenamtliche Gesundheitslotsin beim Freiwilligenzentrum Offenbach gestalte ich ein monatliches Gesundheitscafé mit und unterstütze die Budgetplanung für einen Gesundheitstag. Meine Muttersprache Englisch kann ich zusätzlich in der Beratung international aufgestellter Unternehmen und Belegschaften einbringen.",
+    "Gern zeige ich Ihnen in einem persönlichen Gespräch, wie ich die Gesundheitsförderung der BKK Linde und ihrer Partnerunternehmen unterstützen kann."
+   ],
+   "closing": "Mit freundlichen Grüßen"
+  },
+  "review": {
+   "fit_summary": "Your MPH covers the required degree in health sciences, and your CHA/CHIP leadership, health promotion programmes, workplace wellbeing events and coaching give strong evidence for prevention, project management and target-group counselling. The main gaps are hands-on experience with German sickness-absence (AU) data, the German statutory health insurance prevention framework and Betriebliches Eingliederungsmanagement (BEM).",
+   "keywords_mirrored": [
+    "Betriebliches Gesundheitsmanagement (BGM)",
+    "Gesundheitsförderung",
+    "Prävention",
+    "Präventionsprojekte",
+    "Handlungsempfehlungen",
+    "Arbeitsunfähigkeitsdaten",
+    "Projektmanagement",
+    "Gesundheitswissenschaften",
+    "zielgruppenorientierte Beratung",
+    "Kommunikationsstärke",
+    "eigenständige, strukturierte Arbeitsweise",
+    "Organisationstalent",
+    "Akteure im Gesundheitswesen",
+    "Mitarbeitende",
+    "Unternehmen und Partner beraten"
+   ],
+   "requirements_not_met": [
+    "No experience with Betriebliches Eingliederungsmanagement (BEM) / return-to-work coordination",
+    "No direct experience analysing German Arbeitsunfähigkeitsdaten (sickness-absence data) or advising companies as a health insurer",
+    "No documented knowledge of reviewing prevention documents under the German GKV framework (e.g. Leitfaden Prävention, §20 SGB V)",
+    "No further training as Fachkraft für Betriebliches Gesundheitsmanagement (only an alternative to the degree, so not strictly required)"
+   ],
+   "please_check": [
+    "Confirm the ZAB evaluation lists your MPH in a way that supports 'Studium im Bereich Gesundheitswissenschaften'.",
+    "Check the volunteer start date (06/2026 – heute) is correct relative to your sending date.",
+    "Be ready to explain in the interview how you would learn BEM and the GKV prevention framework; consider mentioning any planned BGM training if you have one.",
+    "Verify the employer address (Konrad-Adenauer-Ring 33, 65187 Wiesbaden) and whether a named contact person exists on the BKK Linde career page.",
+    "Make sure you are comfortable with the claim that English is useful for internationally oriented client companies."
+   ]
+  }
+ }
+}
