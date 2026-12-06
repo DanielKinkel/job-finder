@@ -48,15 +48,14 @@ jobs:
           git diff --cached --quiet || git commit -m "Daily run $(date -u +%F)"
           git push
 
-      - name: Publish dashboard to Cloudflare Pages
+      - name: Publish dashboard to Cloudflare (Worker with static assets)
         if: env.HAS_CF == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CF_PROJECT: ${{ vars.CF_PROJECT }}
         run: |
-          npx --yes wrangler@3 pages project create "${CF_PROJECT:-job-finder}" --production-branch main || true
-          npx --yes wrangler@3 pages deploy site --project-name "${CF_PROJECT:-job-finder}" --branch main
+          npx --yes wrangler@4 deploy --name "${CF_PROJECT:-job-finder}" --assets ./site --compatibility-date 2026-12-01
 
       - name: Keep dashboard as a download (when Cloudflare is not set up yet)
         uses: actions/upload-artifact@v4
