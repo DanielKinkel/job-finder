@@ -1,5 +1,5 @@
 {
- "run": "2026-12-06T18:07+00:00",
+ "run": "2026-12-07T16:33+00:00",
  "sources": {
   "Arbeitsagentur": {
    "ok": true,
@@ -7,14 +7,14 @@
    "error": ""
   },
   "bund.de": {
-   "ok": true,
-   "count": 87,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 404 for https://www.service.bund.de/Content/DE/Stellen/Suche/Formular.html: <!DOCTYPE html>\n<html lang=\"de\" class=\"no-js\">\n<head>\n    <meta charset=\"utf-8\">\n\n<!-- \n\t=========================================================================================\n\tUses GSB 11 https://"
   },
   "Workday (EMBL, J&J, Bayer)": {
-   "ok": true,
-   "count": 42,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "RuntimeError: EMBL: 429 for https://embl.wd103.myworkdayjobs.com/wday/cxs/embl/EMBL/jobs: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s; J&J: 429"
   },
   "BioNTech": {
    "ok": true,
@@ -37,6 +37,6 @@
    "error": ""
   }
  },
- "scored_this_run": 23,
+ "scored_this_run": 10,
  "waiting_for_score": 0
 }
