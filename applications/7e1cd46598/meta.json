@@ -1,0 +1,156 @@
+{
+ "key": "consultant public health schwerpunkt gkv transformation|pricewaterhousecoopers gmbh wpg",
+ "title": "Consultant Public Health - Schwerpunkt GKV Transformation (w/m/d)",
+ "employer": "PricewaterhouseCoopers GmbH WPG",
+ "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988990316-S",
+ "score": 72,
+ "generated": "2026-12-09",
+ "language": "de",
+ "model": "claude-opus-5-5",
+ "files": [
+  "Hamilton_Anschreiben_PricewaterhouseCoopers_GmbH_WPG.docx",
+  "Hamilton_Anschreiben_PricewaterhouseCoopers_GmbH_WPG.pdf",
+  "Hamilton_Lebenslauf_PricewaterhouseCoopers_GmbH_WPG.docx",
+  "Hamilton_Lebenslauf_PricewaterhouseCoopers_GmbH_WPG.pdf"
+ ],
+ "review": {
+  "fit_summary": "Your MPH, public-sector strategy-to-implementation work, data analysis and stakeholder facilitation match the consulting and public health side of this role well, and your English plus C1 German meet the language requirement. The main gaps are the lack of direct consulting, GKV/IT-sector experience, project management certifications and GKV software knowledge, so this is a stretch application.",
+  "keywords_mirrored": [
+   "Consultant Public Health",
+   "Public Health",
+   "öffentliches Gesundheitswesen",
+   "von der Strategie bis zur Umsetzung",
+   "Gesetzliche Krankenversicherungen",
+   "Datennutzungsstrategien",
+   "Verantwortung im Projektkontext",
+   "öffentlicher Sektor",
+   "interdisziplinär",
+   "Strukturen des Gesundheitswesens",
+   "Deutsch- und Englischkenntnisse",
+   "überdurchschnittlich (Notendurchschnitt)"
+  ],
+  "requirements_not_met": [
+   "Degree is in Public Health/Biology rather than economics, business informatics, health economics or health care management (MPH may count as 'comparable' but is not certain)",
+   "No direct consulting experience and no IT-sector experience",
+   "No direct experience with German statutory health insurance (GKV) or knowledge of German health system structures documented",
+   "No certifications in classical or agile project management",
+   "No knowledge of Oscare, 21c_ng, TKeasy or comparable GKV systems",
+   "No documented experience with digital transformation, cloud strategies or health economics"
+  ],
+  "please_check": [
+   "The posting uses 'du'; the letter uses 'Sehr geehrte Frau Gryzia' and avoids direct address – consider 'Liebe Frau Gryzia' if you prefer to match PwC's informal tone, and confirm Noemia Gryzia is addressed as 'Frau'",
+   "Confirm your willingness to travel (Reisebereitschaft) and flexibility, which the posting requires, and mention it if true",
+   "Choose your preferred location(s) among the listed PwC offices (e.g. Frankfurt am Main) and add it if the application form asks",
+   "Check whether the online application form asks for start date or salary expectations; none are included",
+   "Consider attaching the ZAB evaluation to show the degree level and grade equivalence"
+  ]
+ },
+ "tailored": {
+  "language": "de",
+  "employer_name": "PricewaterhouseCoopers GmbH WPG",
+  "employer_address_lines": [
+   "60327 Frankfurt am Main"
+  ],
+  "contact_person": "Noemia Gryzia",
+  "job_reference": "",
+  "cv": {
+   "headline": "Public Health (MPH) | Strategie, Datenanalyse und Projektkoordination im öffentlichen Gesundheitswesen",
+   "summary": "Master of Public Health (MPH, Notendurchschnitt ca. 1,1) mit Praxis im öffentlichen Sektor: strategische Gesundheitsplanung auf Kreisebene von der Datenanalyse bis zur Umsetzung, inklusive Leitung einer 20-köpfigen Arbeitsgruppe aus Verwaltung, Politik und Partnerorganisationen. Stark darin, komplexe Daten in klare Prioritäten und verständliche Empfehlungen zu übersetzen. Englisch als Muttersprache, Deutsch auf C1-Niveau seit dem Umzug nach Deutschland 2025. Erfahrung mit Budgetverantwortung, Reporting und Schulungen.",
+   "competencies": [
+    "Begleitung von der Strategie bis zur Umsetzung",
+    "Analyse von Gesundheitsdaten und Datennutzung (quantitativ und qualitativ)",
+    "Bedarfsanalyse und Identifikation von Versorgungslücken",
+    "Projektkoordination: Zeit-, Ressourcen- und Umsetzungsplanung",
+    "Stakeholdermanagement und Moderation interdisziplinärer Gremien",
+    "Präsentation von Ergebnissen für Leitungsebene und Fachfremde",
+    "Konzeption und Durchführung von Schulungen",
+    "Budgetverantwortung und Berichtswesen für Fördermittel",
+    "Prävention und Gesundheitsförderung",
+    "Sehr gute Englischkenntnisse (Muttersprache) und Deutsch C1"
+   ],
+   "experience": [
+    {
+     "id": "kane",
+     "bullets": [
+      "Steuerte den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) des Kreisgesundheitsamts – von der Strategie bis zur Umsetzung.",
+      "Analysierte zentrale Gesundheitsindikatoren, Bevölkerungstrends und gesundheitliche Ungleichheiten und leitete daraus strategische Prioritäten für Initiativen und Maßnahmen des Gesundheitsamts ab.",
+      "Führte mehr als sieben quantitative Sekundär- und vier Primärdatenquellen zu einem Gesamtbild zusammen; identifizierte Versorgungslücken und Bedarfe unterschiedlicher Bevölkerungsgruppen.",
+      "Leitete monatliche Sitzungen einer 20-köpfigen Arbeitsgruppe aus Führungskräften, Mandatsträger:innen und Partnerorganisationen zu Datenerkenntnissen, Zeitplänen und Umsetzungsfortschritt in vier Handlungsfeldern.",
+      "Führte über 30 Schulungen für Fachbereiche und Partnerorganisationen durch; präsentierte Ergebnisse, Implikationen und Limitationen verständlich für Leitungsebene und Fachfremde."
+     ]
+    },
+    {
+     "id": "protocall",
+     "bullets": [
+      "Leistete unmittelbare Krisenintervention für Anrufende mit vielfältigem Hintergrund, einschließlich Risikoeinschätzung und Notfallintervention bei Bedarf.",
+      "Passte die Kommunikation in Stresssituationen gezielt an (einfache Sprache, angepasstes Tempo, Dolmetschende) und vermittelte bedarfsgerechte Angebote wie Rechts- und Finanzberatung.",
+      "Dokumentierte sämtliche Kontakte vollständig und präzise."
+     ]
+    },
+    {
+     "id": "mpca",
+     "bullets": [
+      "Setzte mehrere Programme der Gesundheitsförderung in der Primärversorgung um, inklusive Budgetverantwortung, monatlichem Reporting und Einhaltung von Fördermittelauflagen.",
+      "Plante gemeinsam eine zweitägige Veranstaltung zu psychischer Gesundheit mit über 200 Teilnehmenden, 6 Fachvorträgen und 17 sektorübergreifenden Organisationen.",
+      "Begleitete über 40 Patient:innen wöchentlich im Health Coaching mit individuellen, verhaltenswissenschaftlich fundierten Veränderungsplänen."
+     ]
+    }
+   ],
+   "volunteer": [
+    {
+     "id": "lotsin",
+     "bullets": [
+      "Plant und gestaltet ein monatliches Gesundheitscafé zu Ernährung, Bewegung, Stressbewältigung und Wohlbefinden mit.",
+      "Unterstützt die Planung und den Budgetentwurf eines gemeindeweiten Gesundheitstags.",
+      "Vertrat das Freiwilligenzentrum Offenbach und die Caritas beim Selbsthilfegruppentag in Offenbach."
+     ]
+    }
+   ],
+   "volunteer_first": false
+  },
+  "letter": {
+   "subject": "Bewerbung als Consultant Public Health – Schwerpunkt GKV Transformation (w/m/d)",
+   "salutation": "Sehr geehrte Frau Gryzia,",
+   "paragraphs": [
+    "die Position als Consultant Public Health – Schwerpunkt GKV Transformation verbindet zwei Dinge, die meine bisherige Laufbahn geprägt haben: Projekte im öffentlichen Gesundheitswesen und die Begleitung von der Strategie bis zur Umsetzung. Genau diesen Weg bin ich als Gesundheitsplanerin im Kane County Health Department (USA) gegangen. Diese Erfahrung möchte ich nun in die Beratung von Gesetzlichen Krankenversicherungen und Einrichtungen des öffentlichen Gesundheitswesens bei PwC einbringen.",
+    "Im Kane County habe ich den dreijährigen Zyklus aus Community Health Assessment (CHA) und Community Health Improvement Plan (CHIP) gesteuert. Dafür habe ich mehr als sieben quantitative Sekundär- und vier Primärdatenquellen zusammengeführt, Gesundheitsindikatoren und Versorgungslücken analysiert und daraus strategische Prioritäten für das Gesundheitsamt abgeleitet. Ergebnisse, Implikationen und Limitationen habe ich vor Leitungsebene und Partnern verständlich präsentiert und in über 30 Schulungen vermittelt – eine solide Grundlage für datenbasierte Beratung und Datennutzungsstrategien.",
+    "Verantwortung im Projektkontext habe ich früh übernommen: Ich habe monatlich eine 20-köpfige Arbeitsgruppe aus Führungskräften, Mandatsträger:innen und Partnerorganisationen geleitet und Zeitpläne sowie Umsetzungsfortschritt in vier Handlungsfeldern nachgehalten. Bei der Michigan Primary Care Association habe ich Programme der Gesundheitsförderung umgesetzt, Budgets verwaltet, monatlich berichtet und die Einhaltung von Fördermittelauflagen sichergestellt. Meinen Master of Public Health habe ich mit einem Notendurchschnitt von 3,9/4,0 (entspricht ca. 1,1) abgeschlossen.",
+    "Seit meinem Umzug nach Deutschland 2025 spreche ich Deutsch auf C1-Niveau und arbeite als ehrenamtliche Gesundheitslotsin in Offenbach bereits auf Deutsch, etwa bei der Planung eines Gesundheitscafés und eines Gesundheitstags. Englisch ist meine Muttersprache – ein Vorteil in interdisziplinären und internationalen Teams sowie bei englischsprachigen Projektinhalten. Die Strukturen der GKV möchte ich im Team zügig vertiefen.",
+    "Über die Gelegenheit, mich in einem persönlichen Gespräch vorzustellen, freue ich mich."
+   ],
+   "closing": "Mit freundlichen Grüßen"
+  },
+  "review": {
+   "fit_summary": "Your MPH, public-sector strategy-to-implementation work, data analysis and stakeholder facilitation match the consulting and public health side of this role well, and your English plus C1 German meet the language requirement. The main gaps are the lack of direct consulting, GKV/IT-sector experience, project management certifications and GKV software knowledge, so this is a stretch application.",
+   "keywords_mirrored": [
+    "Consultant Public Health",
+    "Public Health",
+    "öffentliches Gesundheitswesen",
+    "von der Strategie bis zur Umsetzung",
+    "Gesetzliche Krankenversicherungen",
+    "Datennutzungsstrategien",
+    "Verantwortung im Projektkontext",
+    "öffentlicher Sektor",
+    "interdisziplinär",
+    "Strukturen des Gesundheitswesens",
+    "Deutsch- und Englischkenntnisse",
+    "überdurchschnittlich (Notendurchschnitt)"
+   ],
+   "requirements_not_met": [
+    "Degree is in Public Health/Biology rather than economics, business informatics, health economics or health care management (MPH may count as 'comparable' but is not certain)",
+    "No direct consulting experience and no IT-sector experience",
+    "No direct experience with German statutory health insurance (GKV) or knowledge of German health system structures documented",
+    "No certifications in classical or agile project management",
+    "No knowledge of Oscare, 21c_ng, TKeasy or comparable GKV systems",
+    "No documented experience with digital transformation, cloud strategies or health economics"
+   ],
+   "please_check": [
+    "The posting uses 'du'; the letter uses 'Sehr geehrte Frau Gryzia' and avoids direct address – consider 'Liebe Frau Gryzia' if you prefer to match PwC's informal tone, and confirm Noemia Gryzia is addressed as 'Frau'",
+    "Confirm your willingness to travel (Reisebereitschaft) and flexibility, which the posting requires, and mention it if true",
+    "Choose your preferred location(s) among the listed PwC offices (e.g. Frankfurt am Main) and add it if the application form asks",
+    "Check whether the online application form asks for start date or salary expectations; none are included",
+    "Consider attaching the ZAB evaluation to show the degree level and grade equivalence"
+   ]
+  }
+ }
+}

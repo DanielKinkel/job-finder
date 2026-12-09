@@ -1,9 +1,9 @@
 {
- "run": "2026-12-07T16:33+00:00",
+ "run": "2026-12-09T18:38+00:00",
  "sources": {
   "Arbeitsagentur": {
    "ok": true,
-   "count": 451,
+   "count": 456,
    "error": ""
   },
   "bund.de": {
@@ -18,7 +18,7 @@
   },
   "BioNTech": {
    "ok": true,
-   "count": 69,
+   "count": 61,
    "error": ""
   },
   "Sanofi": {
@@ -28,7 +28,7 @@
   },
   "Phorms": {
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": ""
   },
   "Watched pages (Fintosch, Erasmus)": {
@@ -37,6 +37,6 @@
    "error": ""
   }
  },
- "scored_this_run": 10,
+ "scored_this_run": 35,
  "waiting_for_score": 0
 }
