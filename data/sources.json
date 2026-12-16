@@ -1,9 +1,9 @@
 {
- "run": "2026-12-16T00:53+00:00",
+ "run": "2026-12-16T15:45+00:00",
  "sources": {
   "Arbeitsagentur": {
    "ok": true,
-   "count": 450,
+   "count": 451,
    "error": ""
   },
   "bund.de": {
@@ -18,7 +18,7 @@
   },
   "BioNTech": {
    "ok": true,
-   "count": 71,
+   "count": 73,
    "error": ""
   },
   "Sanofi": {
@@ -37,6 +37,6 @@
    "error": ""
   }
  },
- "scored_this_run": 13,
+ "scored_this_run": 8,
  "waiting_for_score": 0
 }
