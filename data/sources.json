@@ -1,9 +1,9 @@
 {
- "run": "2026-12-16T15:45+00:00",
+ "run": "2026-12-17T11:24+00:00",
  "sources": {
   "Arbeitsagentur": {
    "ok": true,
-   "count": 451,
+   "count": 452,
    "error": ""
   },
   "bund.de": {
@@ -28,7 +28,7 @@
   },
   "Phorms": {
    "ok": true,
-   "count": 12,
+   "count": 22,
    "error": ""
   },
   "Watched pages (Fintosch, Erasmus)": {
@@ -37,6 +37,6 @@
    "error": ""
   }
  },
- "scored_this_run": 8,
+ "scored_this_run": 11,
  "waiting_for_score": 0
 }
