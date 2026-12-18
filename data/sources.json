@@ -1,9 +1,9 @@
 {
- "run": "2026-12-17T11:24+00:00",
+ "run": "2026-12-18T10:56+00:00",
  "sources": {
   "Arbeitsagentur": {
    "ok": true,
-   "count": 452,
+   "count": 451,
    "error": ""
   },
   "bund.de": {
@@ -18,7 +18,7 @@
   },
   "BioNTech": {
    "ok": true,
-   "count": 73,
+   "count": 78,
    "error": ""
   },
   "Sanofi": {
@@ -28,15 +28,15 @@
   },
   "Phorms": {
    "ok": true,
-   "count": 22,
+   "count": 11,
    "error": ""
   },
   "Watched pages (Fintosch, Erasmus)": {
-   "ok": true,
-   "count": 2,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.erasmus-schule.eu', port=443): Read timed out. (read timeout=30)"
   }
  },
- "scored_this_run": 11,
+ "scored_this_run": 15,
  "waiting_for_score": 0
 }
